@@ -1,0 +1,24 @@
+# 依赖与构建产物
+node_modules/
+dist/
+releases/
+docs/manual/preview/
+
+# 运行时数据（不提交个人学习数据与授权）
+data/app.db
+data/app.db-*
+data/uploads/*
+!data/uploads/.gitkeep
+data/backups/
+data/updates/
+data/license-secret.txt
+data/update-config.json
+data/update-state.json
+data/server*.log
+data/*.log
+
+# 临时文件
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

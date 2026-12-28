@@ -1,0 +1,35 @@
+== 安装包出厂验收 ==
+安装包：D:\高考百日逆袭\安装包\高考百日逆袭（化学）安装包.exe (37.45 MB)
+  ✓ 静默安装成功（/S /DIR=…）
+  ✓ 安装文件存在：node.exe
+  ✓ 安装文件存在：百日逆袭.exe
+  ✓ 安装文件存在：卸载.exe
+  ✓ 安装文件存在：server/index.js
+  ✓ 安装文件存在：dist/index.html
+  ✓ 安装文件存在：data/app.db
+  ✓ 安装文件存在：data/uploads
+  ✓ 安装文件存在：node_modules/express/package.json
+  ✓ 安装文件存在：node_modules/multer/package.json
+  ✓ 安装文件存在：data/knowledge-graph.json
+  ✓ 安装文件存在：data/corpus/beijing-2025.json
+  ✓ 安装文件存在：data/region-exam-seed.json
+  ✓ 安装文件存在：data/bridge-seed.json
+  ✓ 安装文件存在：docs/化学百日逆袭策划方案.md
+  ✓ 安装文件存在：README.md
+  ✓ 安装版服务启动：题库 183 真题 + 360 练习
+  ✓ 安装版默认账号登录成功
+  ✓ 安装版 bootstrap 正常（北京 133 / 全部 183）
+  ✓ 安装版 2025 北京卷 19 题 / 100 分 / 90 分钟
+  ✓ 安装版备份导出接口正常
+  ✓ 安装版更新中心版本 v1.0.0
+  ✓ 安装版初高衔接 12 专题 / 36 道自测
+  ✓ 安装版衔接专题内容完整且不下发自测答案
+  ✓ 安装版知识图谱正常（7 得分位）
+  ✓ 安装版知识点内容完整
+-- 启动器验证 --
+  ✓ 启动器成功拉起本地服务（http://127.0.0.1:8791）
+-- 卸载验证 --
+  ✓ 静默卸载成功（exit=0）
+  ✓ 卸载后安装目录已删除（--all，延迟自清理）
+
+== 安装包验收结果：29 通过 / 0 失败 ==

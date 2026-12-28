@@ -1,0 +1,379 @@
+{
+  "region": "guizhou",
+  "year": 2025,
+  "paper": "2025年贵州省普通高中学业水平选择性考试 化学",
+  "sourceUrls": [
+    "https://app.gaokaozhitongche.com/newsexam/h/Pgv61qWg",
+    "https://m.renrendoc.com/paper/511232989.html"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "2025 贵州卷（新高考）首套化学真题，14 单选×3 + 4 非选择（14/14/15/15），满分 100 / 75 分钟。原卷附答案与解析。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 19,
+    "got": 18
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-matter-classify",
+        "kp-atomic-structure-basic",
+        "kp-metal-materials"
+      ],
+      "slot": "gz-choice-basic",
+      "stem": "化学推动科技进步和社会发展。下列说法错误的是",
+      "options": [
+        "“烛龙一号”核电池原料中的$^{14}\\mathrm{C}$是碳元素的一种核素",
+        "最新研发的双燃料船舶主机中使用的甲醇是有机高分子化合物",
+        "最新投产的光量子通信芯片中所含的铌酸锂是一种无机盐",
+        "深地塔科1井钻机套管使用的超高强度钢是合金"
+      ],
+      "answer": "B",
+      "explanation": "A项：$^{14}\\mathrm{C}$具有确定的质子数和中子数，是碳元素的一种核素，正确。B项：甲醇（$\\mathrm{CH_3OH}$）是相对分子质量很小的有机小分子，不属于有机高分子化合物，错误。C项：铌酸锂（$\\mathrm{LiNbO_3}$）由金属阳离子和酸根阴离子构成，属于无机盐，正确。D项：钢是铁碳合金，超高强度钢属于合金，正确。故选B。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-matter-classify",
+        "kp-iron"
+      ],
+      "slot": "gz-choice-basic",
+      "stem": "“走遍大地神州，醉美多彩贵州。”下列说法错误的是",
+      "options": [
+        "赤水佛光岩色若渥丹、灿若明霞，因岩层中富含$\\mathrm{Fe_3O_4}$而呈红色",
+        "兴义万峰林奇峰林立、光影交错，因气溶胶产生丁达尔现象",
+        "铜仁梵净山峰高林茂、碎瀑群飞，空气中富含负氧离子",
+        "毕节织金洞万玉争辉、瑰奇多姿，钟乳石中含有$\\mathrm{CaCO_3}$"
+      ],
+      "answer": "A",
+      "explanation": "A项：$\\mathrm{Fe_3O_4}$呈黑色或深灰色，岩石呈红色主要因含$\\mathrm{Fe_2O_3}$（赤铁矿），错误。B项：气溶胶属于胶体，能产生丁达尔现象，正确。C项：瀑布水流破碎、植物光合作用等可产生负氧离子，正确。D项：钟乳石主要成分为$\\mathrm{CaCO_3}$，正确。故选A。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-experiment-apparatus"
+      ],
+      "slot": "gz-choice-basic",
+      "stem": "下列实验操作规范的是",
+      "options": [
+        "向容量瓶中转移溶液时，用玻璃棒引流",
+        "用胶头滴管向试管中滴加溶液时，将胶头滴管伸入试管内",
+        "将浓$\\mathrm{HNO_3}$倒入浓$\\mathrm{H_2SO_4}$中混合",
+        "用蒸馏水润湿pH试纸后测定待测溶液的pH"
+      ],
+      "answer": "A",
+      "explanation": "A项：向容量瓶转移液体必须用玻璃棒引流，操作规范，正确。B项：胶头滴管应垂直悬空于试管口上方，不能伸入试管内，错误。C项：浓硫酸密度大且混合放热，应将浓硫酸缓慢倒入浓硝酸中并搅拌，错误。D项：pH试纸不能预先润湿，否则稀释待测液导致误差，错误。故选A。",
+      "figureNote": "原题为四幅实验操作示意图：A为用玻璃棒引流向容量瓶转移溶液；B为胶头滴管伸入试管内滴加液体；C为向盛浓硫酸的烧杯中倒入浓硝酸；D为用蒸馏水润湿pH试纸后测溶液pH。"
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-organic-structure",
+        "kp-alcohol-phenol"
+      ],
+      "slot": "gz-choice-basic",
+      "stem": "四奎烷（±）-Crinipellin B是一种具有潜在生物活性的天然产物，分子结构如图。下列说法错误的是",
+      "options": [
+        "通过X射线衍射可测定分子的空间结构",
+        "分子中有8个手性碳原子",
+        "与足量$\\mathrm{H_2}$反应后分子的水溶性增强",
+        "在NaOH的乙醇溶液中加热，羟基五元环上可形成$\\pi$键"
+      ],
+      "answer": "D",
+      "explanation": "A项：X射线衍射可测定晶体及分子的空间结构，正确。B项：分子中连接四个不同基团的饱和碳原子为手性碳，该分子含8个手性碳原子，正确。C项：与足量$\\mathrm{H_2}$加成后羰基转化为羟基，羟基数目增加、极性增强，水溶性增强，正确。D项：NaOH的乙醇溶液加热是卤代烃消去反应的条件；该分子含醇羟基而不含碳卤键，醇羟基消去需浓硫酸、加热，且与羟基相连碳的邻位碳上无氢原子，不能消去形成$\\pi$键，错误。故选D。",
+      "figureNote": "原图给出（±）-Crinipellin B的键线式结构：含多个稠合环（包括一个带羟基的五元环）、羰基及碳碳双键，分子中标注有8个手性碳原子。"
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-redox-basic"
+      ],
+      "slot": "gz-choice-basic",
+      "stem": "化学变化五彩纷呈。下列颜色变化涉及氧化还原反应的是",
+      "options": [
+        "向$\\mathrm{CuBr_2}$固体中加入蒸馏水，深褐色固体变为天蓝色溶液",
+        "将$\\mathrm{Na_2O_2}$置于空气中，淡黄色固体逐渐变为白色",
+        "向$\\mathrm{K_2CrO_4}$溶液中加入稀硫酸，溶液由黄色变为橙色",
+        "将白磷在真空中加热到260℃，白色固体变为暗红色粉末"
+      ],
+      "answer": "B",
+      "explanation": "A项：$\\mathrm{CuBr_2}$溶解为物理过程，无化合价变化，不涉及氧化还原反应。B项：$\\mathrm{Na_2O_2}$与空气中$\\mathrm{CO_2}$或$\\mathrm{H_2O}$反应生成$\\mathrm{Na_2CO_3}$或NaOH并放出$\\mathrm{O_2}$，氧元素由-1价变为0价和-2价，涉及氧化还原反应。C项：$2\\mathrm{CrO_4^{2-}}+2\\mathrm{H^+}\\rightleftharpoons \\mathrm{Cr_2O_7^{2-}}+\\mathrm{H_2O}$，铬元素均为+6价，不涉及氧化还原反应。D项：白磷转化为红磷是同素异形体转变，无化合价变化。故选B。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-nitrogen",
+        "kp-mole-concept",
+        "kp-gas-mole"
+      ],
+      "slot": "gz-choice-basic",
+      "stem": "NaOH溶液可吸收硝酸工业尾气中的$\\mathrm{NO_x}$，$N_A$为阿伏加德罗常数的值。下列说法错误的是",
+      "options": [
+        "NaOH的电子式：$\\mathrm{Na^+[\\,:\\ddot{O}:H\\,]^-}$",
+        "NO和$\\mathrm{NO_2}$在一定条件下可以相互转化",
+        "标准状况下，11.2 L $\\mathrm{NO_2}$和$\\mathrm{N_2O_4}$混合物中原子总数为$1.5N_A$",
+        "尾气处理中涉及的反应有：$\\mathrm{NO+NO_2+2OH^-=2NO_2^-+H_2O}$"
+      ],
+      "answer": "C",
+      "explanation": "A项：NaOH为离子化合物，电子式$\\mathrm{Na^+[\\,:\\ddot{O}:H\\,]^-}$书写正确。B项：NO可被$\\mathrm{O_2}$氧化为$\\mathrm{NO_2}$，$\\mathrm{NO_2}$与水反应生成NO和$\\mathrm{HNO_3}$，二者可相互转化，正确。C项：标准状况下$\\mathrm{NO_2}$和$\\mathrm{N_2O_4}$均不是气体，不能用22.4 L/mol计算其物质的量，错误。D项：NO与$\\mathrm{NO_2}$在碱性条件下发生归中反应生成$\\mathrm{NO_2^-}$，方程式符合守恒，正确。故选C。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-vsepr-hybridization",
+        "kp-molecular-polarity",
+        "kp-coordination"
+      ],
+      "slot": "gz-choice-basic",
+      "stem": "某离子液体可作为制备质子交换膜的关键材料，结构如图。下列说法错误的是",
+      "options": [
+        "$\\mathrm{SO_3}$的空间结构为平面三角形",
+        "阳离子侧链的立体构型为顺式",
+        "该化合物中存在氢键",
+        "该化合物具有良好的导电性"
+      ],
+      "answer": "B",
+      "explanation": "A项：$\\mathrm{SO_3}$中S的孤电子对数为0、$\\sigma$键数为3，采取$sp^2$杂化，空间结构为平面三角形，正确。B项：阳离子侧链含碳碳双键，双键两端碳各连不同基团，仅凭结构不能确定其一定为顺式（也可能为反式），错误。C项：阳离子中$\\mathrm{-NH}$的H与阴离子中电负性大的O之间可形成氢键，正确。D项：该化合物为离子液体，存在可自由移动的离子，导电性良好，正确。故选B。",
+      "figureNote": "原图给出离子液体结构：阳离子为含咪唑环的季铵型阳离子，侧链含碳碳双键及烷基；阴离子为含$\\mathrm{SO_3}$（磺酸根/磺酰亚胺类）基团的阴离子，阴离子中O可与阳离子$\\mathrm{-NH}$的H形成氢键。"
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-chlorine",
+        "kp-experiment-apparatus"
+      ],
+      "slot": "gz-choice-basic",
+      "stem": "实验室制备 $\\mathrm{Cl_2}$ 并验证其性质的装置及试剂正确的是",
+      "options": [
+        "制备 $\\mathrm{Cl_2}$：$\\mathrm{MnO_2}$ 与浓盐酸在常温下反应，用分液漏斗滴加",
+        "除去 $\\mathrm{HCl}$ 杂质：将气体通入盛水的洗气瓶",
+        "验证 $\\mathrm{Cl_2}$ 的氧化性：将气体通入淀粉 $\\mathrm{KI}$ 溶液",
+        "收集及尾气处理：用向下排空气法收集，尾气直接排入空气"
+      ],
+      "answer": "C",
+      "explanation": "A项：$\\mathrm{MnO_2}$ 与浓盐酸制 $\\mathrm{Cl_2}$ 需加热，常温不反应，错误；B项：除去 $\\mathrm{Cl_2}$ 中的 $\\mathrm{HCl}$ 应用饱和食盐水，用水会使 $\\mathrm{Cl_2}$ 大量溶解，错误；C项：$\\mathrm{Cl_2+2I^-=I_2+2Cl^-}$，淀粉变蓝，可验证 $\\mathrm{Cl_2}$ 的氧化性，正确；D项：$\\mathrm{Cl_2}$ 密度比空气大，应用向上排空气法收集，尾气须用 $\\mathrm{NaOH}$ 溶液吸收，错误。故选C。",
+      "figureNote": "原题给出四组装置图：A为分液漏斗+圆底烧瓶（无加热装置）制气；B为洗气瓶盛水；C为试管盛淀粉KI溶液通入气体；D为集气瓶（短管进长管出）并接尾气导管直排。依据解析还原为上述文字条件。"
+    },
+    {
+      "no": 9,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-electrolysis",
+        "kp-redox-basic"
+      ],
+      "slot": "gz-choice-basic",
+      "stem": "以 $\\mathrm{Co_3O_4/SiC}$ 为阴极反应的催化剂，在 $\\mathrm{KHCO_3}$ 溶液中电解 $\\mathrm{CH_3CH_2CH_2OH}$ 和 $\\mathrm{KNO_3}$，两极协同合成 $\\mathrm{CH_3CH_2CONH_2}$（丙酰胺）的原理如图。下列说法正确的是",
+      "options": [
+        "b极与电源负极相连，发生氧化反应",
+        "a极涉及的反应有：$\\mathrm{NO_3^-+6e^-+7H^+=NH_2OH+2H_2O}$",
+        "当电路中转移 $2\\,\\mathrm{mol}$ 电子时，理论上合成 $1\\,\\mathrm{mol}\\,\\mathrm{CH_3CH_2CONH_2}$",
+        "合成 $\\mathrm{CH_3CH_2CONH_2}$ 时会生成 $\\mathrm{CH_3CH_2COOK}$ 副产物"
+      ],
+      "answer": "D",
+      "explanation": "a极上 $\\mathrm{NO_3^-}$ 得电子被还原为 $\\mathrm{NH_2OH}$、$\\mathrm{NH_3}$，为阴极，接电源负极；b极上 $\\mathrm{CH_3CH_2CH_2OH}$ 失电子被氧化为 $\\mathrm{CH_3CH_2CHO}$，为阳极，接电源正极，故A错误。溶液为 $\\mathrm{KHCO_3}$ 弱碱性体系，不能出现 $\\mathrm{H^+}$，正确写法为 $\\mathrm{NO_3^-+6e^-+7HCO_3^-=NH_2OH+7CO_3^{2-}+2H_2O}$，B错误。由 $\\mathrm{NH_2OH+CH_3CH_2CHO\\rightarrow CH_3CH_2CONH_2+H_2O}$ 可知每生成 $1\\,\\mathrm{mol}$ 丙酰胺需转移 $4\\,\\mathrm{mol}$ 电子（若经 $\\mathrm{NH_3}$ 路径则需 $8\\,\\mathrm{mol}$），故转移 $2\\,\\mathrm{mol}$ 电子不能合成 $1\\,\\mathrm{mol}$ 丙酰胺，C错误。阳极生成的 $\\mathrm{CH_3CH_2CHO}$ 在碱性 $\\mathrm{KHCO_3}$ 溶液中可继续被氧化为 $\\mathrm{CH_3CH_2COO^-}$，与 $\\mathrm{K^+}$ 形成 $\\mathrm{CH_3CH_2COOK}$ 副产物，D正确。故选D。",
+      "figureNote": "原图为电解原理示意图：左侧a极（阴极）通入 $\\mathrm{KNO_3}$ 与 $\\mathrm{KHCO_3}$ 溶液，催化剂为 $\\mathrm{Co_3O_4/SiC}$，生成 $\\mathrm{NH_2OH/NH_3}$；右侧b极（阳极）通入 $\\mathrm{CH_3CH_2CH_2OH}$，生成 $\\mathrm{CH_3CH_2CHO}$；两极产物在溶液中反应生成 $\\mathrm{CH_3CH_2CONH_2}$。"
+    },
+    {
+      "no": 10,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-periodic-table",
+        "kp-periodic-properties"
+      ],
+      "slot": "gz-choice-basic",
+      "stem": "贵州矿产资源丰富，以某矿石为原料制备一种化工产品涉及的主要化学反应：$3\\mathrm{W_2ZX_4}+\\mathrm{Q_3(YX_4)_2}=3\\mathrm{QZX_4}+2\\mathrm{W_3YX_4}$。$\\mathrm{W、X、Y、Z、Q}$ 是原子序数依次增大的前20号主族元素，只有 $\\mathrm{Q}$ 为金属元素且其基态原子核外无单电子，$\\mathrm{X}$ 原子的最外层电子数是内层电子数的3倍，$\\mathrm{Z}$ 和 $\\mathrm{X}$ 同主族。下列说法正确的是",
+      "options": [
+        "$\\mathrm{W}$ 能分别与 $\\mathrm{X、Y、Z、Q}$ 形成简单化合物",
+        "最高价氧化物对应的水化物的酸性：$\\mathrm{Y>Z}$",
+        "简单离子半径：$\\mathrm{Z>Y>X}$",
+        "第一电离能：$\\mathrm{Z>Y>Q}$"
+      ],
+      "answer": "A",
+      "explanation": "$\\mathrm{X}$ 最外层电子数是内层电子数的3倍，内层为2，最外层为6，故 $\\mathrm{X}$ 为 $\\mathrm{O}$；$\\mathrm{Z}$ 与 $\\mathrm{X}$ 同主族且原子序数更大，为 $\\mathrm{S}$；$\\mathrm{Q}$ 为金属且基态无单电子，原子序数大于16，为 $\\mathrm{Ca}$；由 $\\mathrm{Q_3(YX_4)_2}$ 中 $\\mathrm{Q}$ 为 $+2$ 价、$\\mathrm{YX_4}$ 为 $-3$ 价，得 $\\mathrm{Y}$ 为 $+5$ 价，$\\mathrm{Y}$ 为 $\\mathrm{P}$；$\\mathrm{W}$ 原子序数最小，由 $\\mathrm{W_2ZX_4}$（$\\mathrm{H_2SO_4}$）知 $\\mathrm{W}$ 为 $\\mathrm{H}$。反应为 $3\\mathrm{H_2SO_4}+\\mathrm{Ca_3(PO_4)_2}=3\\mathrm{CaSO_4}+2\\mathrm{H_3PO_4}$。A项：$\\mathrm{H}$ 可分别与 $\\mathrm{O、P、S、Ca}$ 形成 $\\mathrm{H_2O、PH_3、H_2S、CaH_2}$，正确；B项：酸性 $\\mathrm{H_3PO_4<H_2SO_4}$，即 $\\mathrm{Y<Z}$，错误；C项：离子半径 $\\mathrm{P^{3-}>S^{2-}>O^{2-}}$，即 $\\mathrm{Y>Z>X}$，错误；D项：第一电离能 $\\mathrm{P>S>Ca}$，即 $\\mathrm{Y>Z>Q}$，错误。故选A。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-experiment-design",
+        "kp-organic-structure"
+      ],
+      "slot": "gz-choice-hard",
+      "stem": "下列实验操作及现象得出的结论正确的是",
+      "options": [
+        "常温下，浓硫酸中加入 $\\mathrm{Al}$ 片无明显气泡生成，稀硫酸中加入 $\\mathrm{Al}$ 片产生大量气泡——氧化性：稀 $\\mathrm{H_2SO_4}>$ 浓 $\\mathrm{H_2SO_4}$",
+        "向溴的四氯化碳溶液中通入 $\\mathrm{C_2H_6}$ 溶液不褪色；向溴的四氯化碳溶液中通入 $\\mathrm{C_2H_4}$ 溶液褪色——键能：$\\mathrm{C-C>C=C}$",
+        "常温下，分别向等体积等 $\\mathrm{pH}$ 的苯甲酸和对硝基苯甲酸溶液中加蒸馏水稀释至等体积，测得 $\\mathrm{pH}$：对硝基苯甲酸 $>$ 苯甲酸——酸性：苯甲酸 $>$ 对硝基苯甲酸",
+        "向 $\\mathrm{CuSO_4}$ 溶液与过量氨水反应后的深蓝色溶液中加入乙醇，析出深蓝色晶体——分子的极性：$\\mathrm{H_2O>CH_3CH_2OH}$"
+      ],
+      "answer": "D",
+      "explanation": "A项：铝在浓硫酸中钝化，不能说明稀硫酸氧化性更强，浓硫酸氧化性更强，错误；B项：乙烯褪色是加成反应，不能由反应现象比较 $\\mathrm{C-C}$ 与 $\\mathrm{C=C}$ 键能（且 $\\mathrm{C=C}$ 总键能大于 $\\mathrm{C-C}$），错误；C项：等 $\\mathrm{pH}$ 的弱酸稀释相同倍数，酸性越强 $\\mathrm{pH}$ 变化越大；测得对硝基苯甲酸 $\\mathrm{pH}$ 更大，说明其酸性更强，结论相反，错误；D项：乙醇极性小于水，加入后降低配合物溶解度而析出深蓝色晶体，说明 $\\mathrm{H_2O}$ 极性大于 $\\mathrm{CH_3CH_2OH}$，正确。故选D。",
+      "figureNote": ""
+    },
+    {
+      "no": 12,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-ionization-equilibrium",
+        "kp-aqueous-equilibrium-comp"
+      ],
+      "slot": "gz-choice-hard",
+      "stem": "$25\\,^\\circ\\mathrm{C}$ 时，向 $20.00\\,\\mathrm{mL}\\,0.1000\\,\\mathrm{mol\\cdot L^{-1}}\\,\\mathrm{ClCH_2COOH}$ 溶液中滴入 $0.1000\\,\\mathrm{mol\\cdot L^{-1}}\\,\\mathrm{NaOH}$ 溶液，溶液的 $\\mathrm{pH}$ 及 $\\mathrm{pM}=-\\lg\\dfrac{c(\\mathrm{ClCH_2COO^-})}{c(\\mathrm{ClCH_2COOH})}$ 随 $\\mathrm{NaOH}$ 溶液体积的变化关系如图。下列说法错误的是",
+      "options": [
+        "$25\\,^\\circ\\mathrm{C}$ 时，$K_a(\\mathrm{ClCH_2COOH})=10^{-2.86}$",
+        "P点溶液的 $\\mathrm{pH}=\\mathrm{pM}=1.43$",
+        "当 $V(\\mathrm{NaOH})=10.00\\,\\mathrm{mL}$ 时，$c(\\mathrm{ClCH_2COOH})>c(\\mathrm{ClCH_2COO^-})$",
+        "当 $V(\\mathrm{NaOH})=15.00\\,\\mathrm{mL}$ 时，$4c(\\mathrm{Na^+})=3c(\\mathrm{ClCH_2COO^-})+3c(\\mathrm{ClCH_2COOH})$"
+      ],
+      "answer": "C",
+      "explanation": "由 $K_a=\\dfrac{c(\\mathrm{ClCH_2COO^-})\\cdot c(\\mathrm{H^+})}{c(\\mathrm{ClCH_2COOH})}$，当 $\\mathrm{pM}=0$ 即 $\\dfrac{c(\\mathrm{ClCH_2COO^-})}{c(\\mathrm{ClCH_2COOH})}=1$ 时，$K_a=c(\\mathrm{H^+})=10^{-2.86}$，A正确。P点 $\\mathrm{pH}=\\mathrm{pM}$，即 $-\\lg c(\\mathrm{H^+})=-\\lg\\dfrac{c(\\mathrm{ClCH_2COO^-})}{c(\\mathrm{ClCH_2COOH})}$，得 $\\dfrac{c(\\mathrm{ClCH_2COO^-})}{c(\\mathrm{ClCH_2COOH})}=c(\\mathrm{H^+})$，代入 $K_a$ 得 $c^2(\\mathrm{H^+})=10^{-2.86}$，$c(\\mathrm{H^+})=10^{-1.43}$，故 $\\mathrm{pH}=\\mathrm{pM}=1.43$，B正确。$V=10.00\\,\\mathrm{mL}$ 时溶质为等物质的量的 $\\mathrm{ClCH_2COOH}$ 与 $\\mathrm{ClCH_2COONa}$，由图知此时溶液呈酸性，说明酸的电离程度大于盐的水解程度，故 $c(\\mathrm{ClCH_2COO^-})>c(\\mathrm{ClCH_2COOH})$，C错误。$V=15.00\\,\\mathrm{mL}$ 时溶质为 $\\mathrm{ClCH_2COOH}$ 与 $\\mathrm{ClCH_2COONa}$ 且物质的量之比为 $1:3$，由物料守恒得 $4c(\\mathrm{Na^+})=3c(\\mathrm{ClCH_2COO^-})+3c(\\mathrm{ClCH_2COOH})$，D正确。故选C。",
+      "figureNote": "原图为双纵轴曲线图：横轴为 $V(\\mathrm{NaOH})/\\mathrm{mL}$（0～20），实线为溶液 $\\mathrm{pH}$ 随体积增大而上升，虚线为 $\\mathrm{pM}$ 随体积变化；$V=0$ 处虚线纵坐标为2.86（Q点），两曲线交于P点（$\\mathrm{pH}=\\mathrm{pM}=1.43$）。"
+    },
+    {
+      "no": 13,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-reaction-rate",
+        "kp-reaction-energy-basic"
+      ],
+      "slot": "gz-choice-hard",
+      "stem": "用 $\\mathrm{PdCu}$ 和 $\\mathrm{PdZn}$ 催化甲醇重整制氢的反应有 $\\mathrm{CH_3OH(g)+H_2O(g)=CO_2(g)+3H_2(g)}$，部分反应机理如图（TS表示过渡态，*表示吸附态）。依据图示信息，下列说法正确的是",
+      "options": [
+        "$\\mathrm{H_2O}$ 在 $\\mathrm{PdZn}$ 催化剂表面解离的速率更快",
+        "在 $\\mathrm{PdCu}$ 催化剂表面的 $*\\mathrm{CO}$ 更容易脱附",
+        "消耗相同质量的 $\\mathrm{CH_3OH}$，选择 $\\mathrm{PdZn}$ 催化剂有利于生成更多 $\\mathrm{H_2}$",
+        "若原料更换为 $\\mathrm{CD_3OH}$，经历TS3后可生成 $*\\mathrm{HD}$"
+      ],
+      "answer": "D",
+      "explanation": "A项：$\\mathrm{H_2O}$ 解离达TS4所需活化能 $\\mathrm{PdZn}$ 为 $1.0\\,\\mathrm{eV}$，$\\mathrm{PdCu}$ 为 $0.93\\,\\mathrm{eV}$，活化能越小速率越快，故 $\\mathrm{PdCu}$ 表面解离更快，错误。B项：$*\\mathrm{CO}$ 脱附所需能量 $\\mathrm{PdZn}$ 为 $0.20\\,\\mathrm{eV}$，$\\mathrm{PdCu}$ 为 $0.83\\,\\mathrm{eV}$，$\\mathrm{PdCu}$ 表面更难脱附，错误。C项：$\\mathrm{PdCu}$ 上 $\\mathrm{H_2O}$ 解离快、$*\\mathrm{CO}$ 难脱附，对主反应选择性更强，消耗相同质量甲醇时 $\\mathrm{PdCu}$ 更有利于生成更多 $\\mathrm{H_2}$，错误。D项：$\\mathrm{CD_3OH}$ 吸附后转化为 $*\\mathrm{CD_2O}+*\\mathrm{D}+*\\mathrm{HO}$，经历TS3后 $*\\mathrm{D}$ 与 $*\\mathrm{HO}$ 结合生成 $*\\mathrm{HD}$，正确。故选D。",
+      "figureNote": "原图为反应历程能量图：主反应历程中 $\\mathrm{H_2O}$ 解离经TS4，$\\mathrm{PdZn}$ 活化能 $1.0\\,\\mathrm{eV}$、$\\mathrm{PdCu}$ 为 $0.93\\,\\mathrm{eV}$；副反应历程中 $*\\mathrm{CO}$ 脱附，$\\mathrm{PdZn}$ 需 $0.20\\,\\mathrm{eV}$、$\\mathrm{PdCu}$ 需 $0.83\\,\\mathrm{eV}$；TS3为 $*\\mathrm{CH_2O}+*\\mathrm{H}+*\\mathrm{HO}\\rightarrow *\\mathrm{CH_2O}+*\\mathrm{H_2O}$ 的过渡态。"
+    },
+    {
+      "no": 14,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-crystal-structure-detail",
+        "kp-unit-cell"
+      ],
+      "slot": "gz-choice-hard",
+      "stem": "常温常压下，$\\mathrm{Li}$ 和 $\\mathrm{N_2}$ 反应生成红棕色、具有高度离子导电性的 $\\alpha\\text{-}\\mathrm{Li_3N}$。$\\alpha\\text{-}\\mathrm{Li_3N}$ 由a、b两层构成，其a、b层及晶体结构如图。下列说法正确的是",
+      "options": [
+        "每生成 $1\\,\\mathrm{mol}\\,\\alpha\\text{-}\\mathrm{Li_3N}$，转移 $1\\,\\mathrm{mol}$ 电子",
+        "相邻 $\\mathrm{Li}$ 与 $\\mathrm{N}$ 间的作用力：层间 $>$ 层内",
+        "$\\mathrm{N}$ 周围最近且等核间距的 $\\mathrm{Li}$ 数目为6",
+        "$\\alpha\\text{-}\\mathrm{Li_3N}$ 的晶体类型为共价晶体"
+      ],
+      "answer": "B",
+      "explanation": "A项：$\\mathrm{Li}$ 由0价升至 $+1$ 价，$\\mathrm{N}$ 由0价降至 $-3$ 价，生成 $1\\,\\mathrm{mol}\\,\\mathrm{Li_3N}$ 转移 $3\\,\\mathrm{mol}$ 电子，错误。B项：由图数据，层内最近 $\\mathrm{Li}$ 到 $\\mathrm{N}$ 距离为 $365\\,\\mathrm{pm}\\times\\dfrac{\\sqrt{3}}{3}\\approx210.7\\,\\mathrm{pm}$，层间最近 $\\mathrm{Li}$ 到 $\\mathrm{N}$ 距离为 $388\\,\\mathrm{pm}\\times\\dfrac{1}{2}=194\\,\\mathrm{pm}$，层间距离更短，作用力更强，正确。C项：层间距离更短，故 $\\mathrm{N}$ 周围最近且等距的 $\\mathrm{Li}$ 数目为2，错误。D项：$\\alpha\\text{-}\\mathrm{Li_3N}$ 由 $\\mathrm{Li^+}$、$\\mathrm{N^{3-}}$ 构成且具离子导电性，属离子晶体，错误。故选B。",
+      "figureNote": "原图给出a、b两层结构及晶体结构：层内 $\\mathrm{N}$ 与 $\\mathrm{Li}$ 构成六元环状排布，标注层内 $\\mathrm{N-Li}$ 距离 $365\\,\\mathrm{pm}$；层间标注 $\\mathrm{N-Li}$ 距离 $388\\,\\mathrm{pm}$；晶体沿c轴呈层状堆叠。"
+    },
+    {
+      "no": 15,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-experiment-design",
+        "kp-experiment-data",
+        "kp-iron"
+      ],
+      "slot": "gz-15",
+      "stem": "纳米 $\\mathrm{Fe_3O_4@MnO_2}$ 可用于痕量酚类物质的快速检测。\n\nⅠ、制备纳米 $\\mathrm{Fe_3O_4@MnO_2}$ 并测定其活性成分 $\\mathrm{MnO_2}$ 的质量（装置如图，夹持等装置已略）。\n\n将 $\\mathrm{KMnO_4}$ 和纳米 $\\mathrm{Fe_3O_4}$ 加入装有超纯水的仪器 a 中，搅拌，缓慢加入稳定剂后，加入缓冲液调节溶液 pH 为 6.0，继续搅拌 12 h。转移至烧杯中静置，磁分离、洗涤、干燥，制得纳米 $\\mathrm{Fe_3O_4@MnO_2}$。\n\n（1）仪器 a 的名称是______。\n\n（2）调节溶液 pH 为 6.0 的原因是______。\n\n（3）磁分离获得纳米 $\\mathrm{Fe_3O_4@MnO_2}$ 的原理为______。\n\n（4）$\\mathrm{MnO_2}$ 质量的测定：向一定量的纳米 $\\mathrm{Fe_3O_4@MnO_2}$ 样品中加入稀 $\\mathrm{H_2SO_4}$ 和 $\\mathrm{H_2O_2}$ 溶液充分反应，加热，冷却至室温后，调节溶液 pH 为 5.0，过滤；向滤液中加入指示剂和掩蔽剂，用 $c\\ \\mathrm{mol\\cdot L^{-1}}$ EDTA 标准溶液滴定滤液中 $\\mathrm{Mn^{2+}}$，平行滴定三次，平均消耗 EDTA 标准溶液体积 $V\\ \\mathrm{mL}$（EDTA 与 $\\mathrm{Mn^{2+}}$ 反应的化学计量数之比为 $1:1$）。\n\n① $\\mathrm{MnO_2}$ 转化为 $\\mathrm{Mn^{2+}}$ 的化学方程式为______。\n\n② 纳米 $\\mathrm{Fe_3O_4@MnO_2}$ 样品中 $\\mathrm{MnO_2}$ 的质量为______$\\mathrm{mg}$（用含 $c$、$V$ 的代数式表示）。\n\nⅡ、检测酚类物质\n\n向 TMB 溶液中加入纳米 $\\mathrm{Fe_3O_4@MnO_2}$，得到检测液；向检测液中加入酚类物质，溶液变色，激光照射溶液 $2\\ \\mathrm{min}$，通过照射前后温度变化检测酚类物质的浓度。\n\n变色原理为：\n\n$$\\mathrm{TMB(无色)}\\xrightarrow[\\text{酚类物质}]{O_2,\\ \\mathrm{Fe_3O_4@MnO_2}}\\mathrm{氧化态TMB(蓝色)}$$\n\n（5）当检测液中加入酚类物质时，溶液颜色的变化是______，该过程体现了酚类物质的______性。\n\n（6）温度变化与酚类物质的浓度关系如图，该检测液能定量检测酚类物质的浓度范围为______$\\mu\\mathrm{mol\\cdot L^{-1}}$。",
+      "answer": "(1) 三颈烧瓶（或三口烧瓶）；(2) 保证 $\\mathrm{KMnO_4}$ 的还原产物主要为 $\\mathrm{MnO_2}$（pH 过低易被还原为 $\\mathrm{Mn^{2+}}$，pH 过高易生成 $\\mathrm{MnO_4^{2-}}$ 等副产物）；(3) $\\mathrm{Fe_3O_4}$ 具有磁性，可被磁铁吸引而分离；(4) ① $\\mathrm{MnO_2+H_2SO_4+H_2O_2\\xlongequal{\\Delta}MnSO_4+O_2\\uparrow+2H_2O}$；② $87cV$；(5) 蓝色逐渐变浅（变为无色）；还原；(6) $2.67\\sim100$",
+      "explanation": "（1）由装置图可知仪器 a 为三颈烧瓶（三口烧瓶）。\n\n（2）$\\mathrm{KMnO_4}$ 被 $\\mathrm{Fe_3O_4}$ 还原时，产物随 pH 变化：pH 过低时 $\\mathrm{MnO_4^-}$ 易被还原为 $\\mathrm{Mn^{2+}}$，pH 过高时易生成 $\\mathrm{MnO_4^{2-}}$ 等副产物，控制 pH=6.0 可使还原产物主要为 $\\mathrm{MnO_2}$。\n\n（3）$\\mathrm{Fe_3O_4}$ 具有铁磁性，$\\mathrm{Fe_3O_4@MnO_2}$ 可被磁铁吸引，从而与溶液分离。\n\n（4）① $\\mathrm{MnO_2}$ 在酸性条件下被 $\\mathrm{H_2O_2}$ 还原为 $\\mathrm{Mn^{2+}}$，$\\mathrm{H_2O_2}$ 被氧化为 $\\mathrm{O_2}$：$\\mathrm{MnO_2+H_2SO_4+H_2O_2\\xlongequal{\\Delta}MnSO_4+O_2\\uparrow+2H_2O}$。\n\n② $n(\\mathrm{Mn^{2+}})=n(\\mathrm{EDTA})=c\\ \\mathrm{mol\\cdot L^{-1}}\\times V\\times10^{-3}\\ \\mathrm{L}=cV\\times10^{-3}\\ \\mathrm{mol}$，由锰守恒 $n(\\mathrm{MnO_2})=n(\\mathrm{Mn^{2+}})$，$m(\\mathrm{MnO_2})=cV\\times10^{-3}\\ \\mathrm{mol}\\times87\\ \\mathrm{g\\cdot mol^{-1}}=87cV\\times10^{-3}\\ \\mathrm{g}=87cV\\ \\mathrm{mg}$。\n\n（5）TMB（无色）被氧化为蓝色氧化态 TMB；加入酚类物质后，酚类将氧化态 TMB 还原为无色 TMB，故溶液蓝色逐渐变浅（变为无色），体现酚类物质的还原性。\n\n（6）由温度变化—浓度图可知：浓度低于 $2.67\\ \\mu\\mathrm{mol\\cdot L^{-1}}$ 时温度变化无明显响应，无法定量；$2.67\\sim100\\ \\mu\\mathrm{mol\\cdot L^{-1}}$ 范围内温度变化随浓度升高呈规律性变化，可定量；高于 $100\\ \\mu\\mathrm{mol\\cdot L^{-1}}$ 时温度变化趋于稳定，无法区分浓度差异。故定量检测范围为 $2.67\\sim100\\ \\mu\\mathrm{mol\\cdot L^{-1}}$。",
+      "figureNote": "装置图：三颈烧瓶（仪器 a）中盛有超纯水、稳定剂，瓶口插入搅拌装置，并加入 $\\mathrm{KMnO_4}$ 和纳米 $\\mathrm{Fe_3O_4}$，用于搅拌反应。温度变化—浓度关系图：横坐标为酚类物质浓度（$\\mu\\mathrm{mol\\cdot L^{-1}}$），纵坐标为激光照射前后温度变化；浓度低于约 $2.67\\ \\mu\\mathrm{mol\\cdot L^{-1}}$ 时温度变化几乎无响应，$2.67\\sim100\\ \\mu\\mathrm{mol\\cdot L^{-1}}$ 区间温度变化随浓度增大呈规律性下降，高于 $100\\ \\mu\\mathrm{mol\\cdot L^{-1}}$ 后趋于平缓。"
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-industrial-process",
+        "kp-iron",
+        "kp-precipitation-equilibrium"
+      ],
+      "slot": "gz-16",
+      "stem": "某铜浮渣主要成分为 $\\mathrm{Pb}$、$\\mathrm{PbS}$、$\\mathrm{Cu_2S}$、$\\mathrm{SnS}$，分离和回收铅、锡、铜的工艺流程如图。\n\n流程：铜浮渣 $\\xrightarrow{\\text{粉碎、研磨}}$ 分选 $\\rightarrow$ 粗 $\\mathrm{PbS}$（粗铅）；其余物料 $\\xrightarrow{\\text{浸出（FeCl}_3\\text{溶液、盐酸，80℃）}}$ 分离出 $\\mathrm{S}$，浸出液 $\\xrightarrow{\\text{冷却结晶}}$ $\\mathrm{PbCl_2}$；母液 $\\xrightarrow{\\text{调pH}}$ 得 $\\mathrm{SnO_2\\cdot xH_2O}$ 和含铁物质；滤液 $\\xrightarrow{\\text{置换}}$ 得 $\\mathrm{Cu}$，置换后滤液经系列操作返回浸出。\n\n已知：\n\n① 部分物质的密度如表：\n\n| 物质 | Pb | PbS | Cu₂S | SnS |\n|---|---|---|---|---|\n| 密度/$\\mathrm{g\\cdot cm^{-3}}$ | 11.3 | 7.5 | 5.6 | 5.2 |\n\n② $\\mathrm{PbCl_2}$ 在冷水中溶解度很小，但易溶于热水；$\\mathrm{PbCl_2+2Cl^-\\rightleftharpoons[PbCl_4]^{2-}}$。\n\n③ $25\\ ^\\circ\\mathrm{C}$ 时，$K_{sp}[\\mathrm{Fe(OH)_3}]=2.8\\times10^{-39}$，$10^{0.03}\\approx1.07$。\n\n回答下列问题：\n\n（1）“分选”得到粗 Pb 的原因是______。\n\n（2）“浸出”时按一定比例加入 $\\mathrm{FeCl_3}$ 和盐酸的混合溶液，控制温度为 $80\\ ^\\circ\\mathrm{C}$，其中 $\\mathrm{Cu_2S}$、$\\mathrm{SnS}$ 被氧化为 $\\mathrm{CuS}$ 和 $\\mathrm{SnCl_4}$，则 $\\mathrm{Cu_2S}$ 被氧化的离子方程式为______；“浸出”时分离 S 的操作是______。\n\n（3）$25\\ ^\\circ\\mathrm{C}$ 时，$\\mathrm{PbCl_2}$ 在不同浓度 HCl 溶液中的溶解度曲线如图，当 $c(\\mathrm{HCl})=1\\ \\mathrm{mol\\cdot L^{-1}}$ 时，$\\mathrm{PbCl_2}$ 溶解度最小的原因是______。\n\n（4）$25\\ ^\\circ\\mathrm{C}$ 时，“调 pH”控制 pH=1.5，则生成 $\\mathrm{SnO_2\\cdot xH_2O}$ 的化学方程式为______，此时溶液中 $c(\\mathrm{Fe^{3+}})$ 的最大值约为______$\\mathrm{mol\\cdot L^{-1}}$。\n\n（5）“置换”后滤液中溶质的主要成分为______（填化学式），滤液进行“系列操作”后返回“浸出”操作循环利用并达到原浸出率，则“系列操作”为______。",
+      "answer": "(1) Pb 的密度最大，且与其他物质的密度相差很大，可借密度差异分选；(2) $\\mathrm{Cu_2S+4Fe^{3+}=2Cu^{2+}+S+4Fe^{2+}}$；趁热过滤；(3) 体系中存在 $\\mathrm{PbCl_2(s)\\rightleftharpoons Pb^{2+}(aq)+2Cl^-(aq)}$ 与 $\\mathrm{PbCl_2(s)+2Cl^-(aq)\\rightleftharpoons[PbCl_4]^{2-}(aq)}$ 两个平衡：$c(\\mathrm{HCl})<1\\ \\mathrm{mol\\cdot L^{-1}}$ 时增大 $c(\\mathrm{Cl^-})$ 以平衡①逆向移动为主，抑制 $\\mathrm{PbCl_2}$ 溶解；$c(\\mathrm{HCl})>1\\ \\mathrm{mol\\cdot L^{-1}}$ 时增大 $c(\\mathrm{Cl^-})$ 以平衡②正向移动为主，促进 $\\mathrm{PbCl_2}$ 溶解，故 $c(\\mathrm{HCl})=1\\ \\mathrm{mol\\cdot L^{-1}}$ 时溶解度最小；(4) $\\mathrm{SnCl_4+(x+2)H_2O=SnO_2\\cdot xH_2O\\downarrow+4HCl}$；$0.084$；(5) $\\mathrm{FeCl_2}$；通入空气（或加入 $\\mathrm{H_2O_2}$ 等氧化剂）并补充适量盐酸",
+      "explanation": "（1）由密度表可知 Pb 的密度（$11.3\\ \\mathrm{g\\cdot cm^{-3}}$）远大于 PbS、$\\mathrm{Cu_2S}$、SnS，且与其他物质密度相差很大，故可通过密度差异分选得到粗 Pb。\n\n（2）$\\mathrm{Cu_2S}$ 中 Cu 为 +1 价、S 为 -2 价，被 $\\mathrm{Fe^{3+}}$ 氧化为 $\\mathrm{Cu^{2+}}$ 和 S：$\\mathrm{Cu_2S+4Fe^{3+}=2Cu^{2+}+S+4Fe^{2+}}$（Cu 共失 2e⁻，S 失 2e⁻，共失 4e⁻，4 个 $\\mathrm{Fe^{3+}}$ 得 4e⁻）。浸出温度为 $80\\ ^\\circ\\mathrm{C}$，$\\mathrm{PbCl_2}$ 易溶于热水，为防止其析出损失，分离 S 时应趁热过滤。\n\n（3）$\\mathrm{PbCl_2}$ 在盐酸中同时存在溶解平衡 $\\mathrm{PbCl_2(s)\\rightleftharpoons Pb^{2+}(aq)+2Cl^-(aq)}$ 和络合平衡 $\\mathrm{PbCl_2(s)+2Cl^-(aq)\\rightleftharpoons[PbCl_4]^{2-}(aq)}$。$c(\\mathrm{HCl})$ 小于 $1\\ \\mathrm{mol\\cdot L^{-1}}$ 时，增大 $c(\\mathrm{Cl^-})$ 使溶解平衡逆向移动为主，抑制 $\\mathrm{PbCl_2}$ 溶解；$c(\\mathrm{HCl})$ 大于 $1\\ \\mathrm{mol\\cdot L^{-1}}$ 时，增大 $c(\\mathrm{Cl^-})$ 使络合平衡正向移动为主，促进 $\\mathrm{PbCl_2}$ 溶解。故 $c(\\mathrm{HCl})=1\\ \\mathrm{mol\\cdot L^{-1}}$ 时溶解度最小。\n\n（4）$\\mathrm{SnCl_4}$ 水解生成 $\\mathrm{SnO_2\\cdot xH_2O}$：$\\mathrm{SnCl_4+(x+2)H_2O=SnO_2\\cdot xH_2O\\downarrow+4HCl}$。pH=1.5 时 $c(\\mathrm{H^+})=10^{-1.5}\\ \\mathrm{mol\\cdot L^{-1}}$，$c(\\mathrm{OH^-})=\\dfrac{10^{-14}}{10^{-1.5}}=10^{-12.5}\\ \\mathrm{mol\\cdot L^{-1}}$。由 $K_{sp}[\\mathrm{Fe(OH)_3}]=c(\\mathrm{Fe^{3+}})\\cdot c^3(\\mathrm{OH^-})=2.8\\times10^{-39}$，得 $c(\\mathrm{Fe^{3+}})=\\dfrac{2.8\\times10^{-39}}{(10^{-12.5})^3}=\\dfrac{2.8\\times10^{-39}}{10^{-37.5}}=2.8\\times10^{-1.5}\\approx2.8\\times0.03=0.084\\ \\mathrm{mol\\cdot L^{-1}}$。\n\n（5）浸出时 $\\mathrm{Fe^{3+}}$ 被还原为 $\\mathrm{Fe^{2+}}$，调 pH 后滤液中主要含 $\\mathrm{FeCl_2}$；用 Fe 置换出 Cu 后，滤液中溶质主要为 $\\mathrm{FeCl_2}$。要循环返回浸出并保持原浸出率，需将 $\\mathrm{Fe^{2+}}$ 重新氧化为 $\\mathrm{Fe^{3+}}$ 并补充消耗的盐酸，故系列操作为通入空气（或加入 $\\mathrm{H_2O_2}$ 等氧化剂）并补充适量盐酸。",
+      "figureNote": "工艺流程图：铜浮渣经粉碎、研磨后分选，得到粗 Pb（粗 PbS）；其余物料用 FeCl₃ 溶液和盐酸在 80 ℃ 浸出，分离出 S，浸出液冷却结晶得 PbCl₂；母液调 pH 后得 SnO₂·xH₂O 和含铁物质，滤液经置换得 Cu，置换后滤液经系列操作返回浸出。溶解度曲线图：横坐标为 c(HCl)/(mol·L⁻¹)，纵坐标为 PbCl₂ 溶解度，曲线在 c(HCl)=1 mol·L⁻¹ 处出现最低点，两侧溶解度均增大。"
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-hess-law",
+        "kp-chemical-equilibrium",
+        "kp-reaction-principle-comp"
+      ],
+      "slot": "gz-17",
+      "stem": "TiC是一种极具潜力的超高温结构材料，其制备总反应为：\n$$\\mathrm{TiO_2(s)+3C(s)=TiC(s)+2CO(g)}\\quad \\Delta H$$\n反应步骤如下：\nⅠ. $3\\mathrm{TiO_2(s)+C(s)=Ti_3O_5(s)+CO(g)}\\quad \\Delta H_1=+168.3\\ \\mathrm{kJ\\cdot mol^{-1}}$\nⅡ. $2\\mathrm{Ti_3O_5(s)+C(s)=3Ti_2O_3(s)+CO(g)}\\quad \\Delta H_2=+251.7\\ \\mathrm{kJ\\cdot mol^{-1}}$\nⅢ. $\\mathrm{Ti_2O_3(s)+5C(s)=2TiC(s)+3CO(g)}\\quad \\Delta H_3=+734.9\\ \\mathrm{kJ\\cdot mol^{-1}}$\n回答下列问题：\n(1) $\\Delta H=$______$\\mathrm{kJ\\cdot mol^{-1}}$；总反应的$\\Delta G$随温度$T$的变化关系如图，则总反应自发进行的温度条件为______。\n(2) 在恒容密闭容器中，加入$1\\ \\mathrm{mol}\\ \\mathrm{TiO_2}$、$5\\ \\mathrm{mol}\\ \\mathrm{C}$和$8.4\\ \\mathrm{mol}$氩气，以$10\\ ^\\circ\\mathrm{C\\cdot min^{-1}}$从$20\\ ^\\circ\\mathrm{C}$升温至$1500\\ ^\\circ\\mathrm{C}$后保持恒温进行反应，测得剩余固体质量分数随时间$t$变化关系如图。已知：剩余固体质量分数$=\\dfrac{m(\\text{剩余固体})}{m(\\text{初始固体})}\\times100\\%$。\n① $148\\ \\mathrm{min}$之前反应速率逐渐加快的原因是______。\n② $M$、$N$点的反应速率$v(M)$______$v(N)$（选填“>”“=”或“<”），其原因是______。\n③ 设$Q$点达平衡，总压为$p\\ \\mathrm{kPa}$，则$1500\\ ^\\circ\\mathrm{C}$时总反应的$K_p=$______$(\\mathrm{kPa})^2$（分压$=$总压$\\times$物质的量分数，用含$p$的代数式表示）。\n(3) 高温下，向$\\mathrm{TiO_2}$和$\\mathrm{C}$反应体系中加入$\\mathrm{NaF}$，可形成$\\mathrm{TiC-NaF(l)}$（$\\mathrm{TiC}$与$\\mathrm{NaF}$共熔体），最终获得$\\mathrm{TiC}$，原理如下：\nⅰ. $\\mathrm{NaF(s)\\to NaF(l)}$\nⅱ. ______\nⅲ. $\\mathrm{TiC-NaF(l)\\to TiC(s)+NaF(l)}$\n过程ⅱ的化学方程式为______；加入$\\mathrm{NaF}$有利于生成更多$\\mathrm{TiC}$的原因是______。",
+      "answer": "(1) $+465.5$；$T>1258\\ \\mathrm{K}$\n(2) ①温度升高，反应速率加快；②$>$；随着反应进行，$N$点反应物$\\mathrm{TiO_2}$更少、生成物$\\mathrm{TiC}$更多，附着在反应物表面也更多，反应物$\\mathrm{TiO_2}$与$\\mathrm{C}$的接触面积更小，反应速率减慢；③$0.0256p^2$\n(3) $\\mathrm{TiO_2(s)+3C(s)+NaF(l)=TiC-NaF(l)+2CO(g)}$；加入$\\mathrm{NaF}$后得到液态$\\mathrm{TiC-NaF}$和气态$\\mathrm{CO}$，使固体反应物之间接触更充分，同时$\\mathrm{CO}$逸出，促使反应正向进行",
+      "explanation": "(1) 由盖斯定律，将Ⅰ$\\times\\frac{1}{3}$、Ⅱ$\\times\\frac{1}{6}$、Ⅲ$\\times\\frac{1}{2}$相加：$\\Delta H=\\frac{1}{3}\\times168.3+\\frac{1}{6}\\times251.7+\\frac{1}{2}\\times734.9=56.1+41.95+367.45=+465.5\\ \\mathrm{kJ\\cdot mol^{-1}}$。总反应$\\Delta H>0$、$\\Delta S>0$（气体分子数增加），自发条件为$\\Delta G=\\Delta H-T\\Delta S<0$，即$T>\\frac{\\Delta H}{\\Delta S}$。由图中$\\Delta G=0$时$T=1258\\ \\mathrm{K}$，故$T>1258\\ \\mathrm{K}$时自发。\n(2) ①升温阶段温度升高使反应速率加快，故$148\\ \\mathrm{min}$前速率逐渐增大。②$M$点温度较低、反应物接触面积较大，$N$点温度虽高但$\\mathrm{TiO_2}$减少、$\\mathrm{TiC}$覆盖增多，接触面积减小，综合比较$v(M)>v(N)$。③设平衡时生成$2x\\ \\mathrm{mol}\\ \\mathrm{CO}$，则消耗$x\\ \\mathrm{mol}\\ \\mathrm{TiO_2}$、$3x\\ \\mathrm{mol}\\ \\mathrm{C}$，生成$x\\ \\mathrm{mol}\\ \\mathrm{TiC}$。由$Q$点剩余固体质量分数可求得$x$，平衡时气体为$2x\\ \\mathrm{mol}\\ \\mathrm{CO}$和$8.4\\ \\mathrm{mol}$氩气，总物质的量为$2x+8.4$。$K_p=\\dfrac{p^2(\\mathrm{CO})}{1}=\\left(\\dfrac{2x}{2x+8.4}p\\right)^2=0.0256p^2$。\n(3) 过程ⅱ为$\\mathrm{TiO_2}$、$\\mathrm{C}$与液态$\\mathrm{NaF}$反应生成$\\mathrm{TiC-NaF(l)}$和$\\mathrm{CO}$：$\\mathrm{TiO_2(s)+3C(s)+NaF(l)=TiC-NaF(l)+2CO(g)}$。加入$\\mathrm{NaF}$形成液态共熔体，增大固体反应物接触面积，且$\\mathrm{CO}$不断逸出使平衡正向移动，有利于生成更多$\\mathrm{TiC}$。",
+      "figureNote": "图1：$\\Delta G-T$关系图，横轴$T/\\mathrm{K}$（1000~1800），纵轴$\\Delta G/(\\mathrm{kJ\\cdot mol^{-1}})$，直线与横轴交于$(1258,0)$，$\\Delta G$随温度升高而减小。图2：剩余固体质量分数随时间$t$变化曲线，横轴$t/\\mathrm{min}$，纵轴剩余固体质量分数，曲线先下降后趋于平缓，标有$M$、$N$、$Q$点，$Q$点为平衡点。"
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-organic-synthesis",
+        "kp-organic-spectroscopy",
+        "kp-organic-structure"
+      ],
+      "slot": "gz-18",
+      "stem": "喹啉酮衍生物（化合物G）可作为OLED（有机发光二极管）发光层材料，一种合成路线如图。\n回答下列问题：\n(1) 化合物B的官能团名称为______。\n(2) 化合物C在核磁共振氢谱上有______组吸收峰。\n(3) 化合物D中碳原子的杂化类型为______。\n(4) 化合物D→E分两步进行，第①步的化学方程式为______（此处可用-PTZ表示）。\n(5) 化合物E→F反应中，$(\\mathrm{CF_3CO})_2\\mathrm{O}$转化为______（写结构简式）。从分子设计角度考虑，F转化为G，性质如何变化？（答两点）______。\n(6) H为C的同系物，以化合物H为起始原料合成K，合成路线与C→G反应类似，H的结构简式为______。同等条件下，该路线中化合物I转化为J的产率比E转化为F的产率高，分析可能的原因是______。",
+      "answer": "(1) 羰基、碳溴键（或溴原子）\n(2) 4\n(3) $\\mathrm{sp^2}$、$\\mathrm{sp^3}$\n(4) 含$\\mathrm{-COOC_2H_5}$的中间体与$\\mathrm{NaOH}$反应：$\\mathrm{R-COOC_2H_5+2NaOH\\to R-COONa+C_2H_5OH+H_2O}$（或相应酯基水解并脱去$\\mathrm{C_2H_5OH}$的方程式）\n(5) $\\mathrm{CF_3COOH}$；稳定性增强、极性增强\n(6) H为含羰基和溴原子的同系物（如$\\mathrm{CH_3COCH_2Br}$类结构）；I为反式结构，空间位阻更小，产率更高",
+      "explanation": "(1) 由B的结构可知其含羰基和碳溴键（溴原子）。\n(2) C分子中不同化学环境的氢原子有4种，故核磁共振氢谱有4组吸收峰。\n(3) D中苯环及羰基碳为$\\mathrm{sp^2}$杂化，饱和碳（如亚甲基、乙基碳）为$\\mathrm{sp^3}$杂化。\n(4) D→E分两步，第①步为酯基在$\\mathrm{NaOH}$作用下水解并脱去乙醇，生成羧酸钠，化学方程式为$\\mathrm{R-COOC_2H_5+2NaOH\\to R-COONa+C_2H_5OH+H_2O}$（以-PTZ表示相应基团）。\n(5) $(\\mathrm{CF_3CO})_2\\mathrm{O}$作为酰化剂，反应后转化为$\\mathrm{CF_3COOH}$。F转化为G后引入喹啉酮环，共轭体系增大，分子稳定性增强、极性增强。\n(6) H为C的同系物，结构相似但碳链增加，如含羰基和溴原子的$\\mathrm{CH_3COCH_2Br}$类结构。I转化为J时I为反式结构，空间位阻更小，反应更易进行，故产率比E→F高。",
+      "figureNote": "合成路线图：以$\\mathrm{C_{12}H_{12}O}$类化合物为起始原料，经$\\mathrm{Cl_2CH_2CH_2OH}$、$\\mathrm{Pd(dba)_2/dppf}$、$\\mathrm{K_2CO_3/PhMe}$、浓$\\mathrm{H_2SO_4}/\\Delta$等条件，依次得到B（含羰基、碳溴键）、C（$\\mathrm{C_{12}H_{12}O}$类）、D（含酯基）、E（含-PTZ基团）、F（经$(\\mathrm{CF_3CO})_2\\mathrm{O}$处理）、G（喹啉酮衍生物）。H为C的同系物，经类似路线合成K。"
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "region": "beijing",
+  "year": "2023",
+  "paper": "2023年北京市普通高中学业水平等级性考试 化学",
+  "sourceUrls": [
+    "https://static-gkcx.gaokao.cn/upload/zhenti/20230704/1688434760_3455.pdf",
+    "https://m.51jiaoxi.com/doc-15069682.html"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "2023 北京卷，14 单选×3 + 5 非选择（15 10 分、16 9 分、17 12 分、18 13 分、19 14 分），满分 100。原卷附答案与解析。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 19,
+    "got": 19
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-chemical-bond-basic",
+        "kp-crystal-types"
+      ],
+      "slot": "choice-basic",
+      "stem": "中国科学家首次成功制得大面积单晶石墨炔，是碳材料科学的一大进步。下列关于金刚石、石墨、石墨炔的说法正确的是",
+      "options": [
+        "三种物质中均有碳碳原子间的 $\\sigma$ 键",
+        "三种物质中的碳原子都是 $sp^{3}$ 杂化",
+        "三种物质的晶体类型相同",
+        "三种物质均能导电"
+      ],
+      "answer": "A",
+      "explanation": "A项：三种物质中碳原子之间均以共价键相连，均含碳碳 $\\sigma$ 键，正确。B项：金刚石中碳原子为 $sp^{3}$ 杂化，石墨中为 $sp^{2}$ 杂化，石墨炔中碳原子有 $sp$ 和 $sp^{2}$ 杂化，错误。C项：金刚石、石墨为共价晶体（混合型晶体），石墨炔为分子晶体，晶体类型不同，错误。D项：金刚石不导电，错误。",
+      "figureNote": "原题配图依次为金刚石、石墨、石墨炔的结构示意图：金刚石为空间网状结构；石墨为层状结构；石墨炔为含苯环与炔键的平面网状结构。"
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-chemical-bond-basic",
+        "kp-vsepr-hybridization",
+        "kp-electron-config"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列化学用语或图示表达正确的是",
+      "options": [
+        "NaCl的电子式为 $Na:\\ddot{Cl}:$",
+        "$NH_{3}$ 的 VSEPR 模型为三角锥形",
+        "基态 $_{24}Cr$ 原子的价层电子轨道表示式为 $3d^{5}4s^{1}$ 的轨道表示式（3d轨道5个单电子、4s轨道1个单电子）",
+        "$2p_{z}$ 电子云轮廓图为球形"
+      ],
+      "answer": "C",
+      "explanation": "A项：NaCl为离子化合物，电子式应写为 $Na^{+}[:\\ddot{Cl}:]^{-}$，错误。B项：$NH_{3}$ 的VSEPR模型为四面体形（三角锥形是其空间结构），错误。C项：基态Cr原子价层电子排布为 $3d^{5}4s^{1}$，符合洪特规则特例，轨道表示式正确。D项：$2p_{z}$ 电子云为哑铃形（纺锤形），球形为s电子云，错误。",
+      "figureNote": "原题选项B配图为 $NH_{3}$ 的VSEPR模型（四面体形）；选项C配图为基态 $_{24}Cr$ 原子价层电子轨道表示式（3d轨道5个单电子、4s轨道1个单电子）；选项D配图为 $2p_{z}$ 电子云轮廓图（哑铃形）。"
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-salt-hydrolysis",
+        "kp-organic-basic"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列过程与水解反应无关的是",
+      "options": [
+        "热的纯碱溶液去除油脂",
+        "重油在高温、高压和催化剂作用下转化为小分子烃",
+        "蛋白质在酶的作用下转化为氨基酸",
+        "向沸水中滴入饱和 $FeCl_{3}$ 溶液制备 $\\mathrm{Fe(OH)}_{3}$ 胶体"
+      ],
+      "answer": "B",
+      "explanation": "A项：纯碱溶液中 $CO_{3}^{2-}$ 水解使溶液呈碱性，促进油脂水解，与水解有关。B项：重油裂化为小分子烃是碳链断裂的裂化反应，与水解无关。C项：蛋白质在酶催化下水解为氨基酸，与水解有关。D项：$Fe^{3+}$ 水解生成 $\\mathrm{Fe(OH)}_{3}$ 胶体，与水解有关。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-equilibrium-shift",
+        "kp-chemical-equilibrium"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列事实能用平衡移动原理解释的是",
+      "options": [
+        "$H_{2}O_{2}$ 溶液中加入少量 $MnO_{2}$ 固体，促进 $H_{2}O_{2}$ 分解",
+        "密闭烧瓶内的 $NO_{2}$ 和 $N_{2}O_{4}$ 的混合气体，受热后颜色加深",
+        "铁钢放入浓 $HNO_{3}$ 中，待不再变化后，加热能产生大量红棕色气体",
+        "锌片与稀 $H_{2}SO_{4}$ 反应过程中，加入少量 $CuSO_{4}$ 固体，促进 $H_{2}$ 的产生"
+      ],
+      "answer": "B",
+      "explanation": "A项：$MnO_{2}$ 作催化剂，改变反应速率，不能用平衡移动原理解释。B项：$2NO_{2}(g)\\rightleftharpoons N_{2}O_{4}(g)$ 为放热反应，受热平衡逆向移动，$NO_{2}$ 浓度增大，颜色加深，可用平衡移动原理解释。C项：浓硝酸使铁钝化，加热后钝化膜被破坏，铁与浓硝酸反应生成 $NO_{2}$，属于化学反应而非平衡移动。D项：Zn置换出Cu形成原电池，加快反应速率，不能用平衡移动原理解释。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-salt-hydrolysis",
+        "kp-electrolysis",
+        "kp-sulfur"
+      ],
+      "slot": "choice-basic",
+      "stem": "回收利用工业废气中的 $CO_{2}$ 和 $SO_{2}$，实验原理示意图如下。下列说法不正确的是",
+      "options": [
+        "废气中 $SO_{2}$ 排放到大气中会形成酸雨",
+        "装置 a 中溶液显碱性的原因是 $HCO_{3}^{-}$ 的水解程度大于 $HCO_{3}^{-}$ 的电离程度",
+        "装置 a 中溶液的作用是吸收废气中的 $CO_{2}$ 和 $SO_{2}$",
+        "装置 b 中的总反应为 $SO_{3}^{2-}+CO_{2}+H_{2}O\\xlongequal{电解}HCOOH+SO_{4}^{2-}$"
+      ],
+      "answer": "C",
+      "explanation": "A项：$SO_{2}$ 排放到大气中会形成硫酸型酸雨，正确。B项：$HCO_{3}^{-}$ 水解程度大于电离程度，溶液显碱性，正确。C项：装置a中溶液吸收 $SO_{2}$ 生成 $SO_{3}^{2-}$，而 $CO_{2}$ 在碱性溶液中也会被吸收，但装置a的作用是吸收 $SO_{2}$ 并转化为 $SO_{3}^{2-}$ 供装置b电解，不能同时吸收 $CO_{2}$（$CO_{2}$ 需通入装置b参与电解），故C错误。D项：装置b中 $SO_{3}^{2-}$ 被氧化为 $SO_{4}^{2-}$，$CO_{2}$ 被还原为HCOOH，总反应正确。",
+      "figureNote": "流程：工业废气（含 $CO_{2}$、$SO_{2}$）通入装置a（含 $Na_{2}CO_{3}$ 溶液），吸收 $SO_{2}$ 生成 $SO_{3}^{2-}$；装置a所得溶液进入装置b电解，$SO_{3}^{2-}$ 转化为 $SO_{4}^{2-}$，同时通入 $CO_{2}$ 被还原为HCOOH。"
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-ionic-reaction"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列离子方程式与所给事实不相符的是",
+      "options": [
+        "$\\mathrm{Cl_2}$ 制备 84 消毒液（主要成分是 $\\mathrm{NaClO}$）：$\\mathrm{Cl_2+2OH^-=Cl^-+ClO^-+H_2O}$",
+        "食醋去除水垢中的 $\\mathrm{CaCO_3}$：$\\mathrm{CaCO_3+2H^+=Ca^{2+}+H_2O+CO_2\\uparrow}$",
+        "利用覆铜板制作印刷电路板：$\\mathrm{2Fe^{3+}+Cu=2Fe^{2+}+Cu^{2+}}$",
+        "$\\mathrm{Na_2S}$ 去除废水中的 $\\mathrm{Hg^{2+}}$：$\\mathrm{Hg^{2+}+S^{2-}=HgS\\downarrow}$"
+      ],
+      "answer": "B",
+      "explanation": "食醋中的主要成分是醋酸（$\\mathrm{CH_3COOH}$），属于弱酸，在离子方程式中应写化学式，不能拆成 $\\mathrm{H^+}$，正确写法为 $\\mathrm{CaCO_3+2CH_3COOH=Ca^{2+}+2CH_3COO^-+H_2O+CO_2\\uparrow}$，故 B 不相符。A 中 $\\mathrm{Cl_2}$ 与 $\\mathrm{NaOH}$ 反应生成 $\\mathrm{NaCl}$、$\\mathrm{NaClO}$ 和水，正确；C 中 $\\mathrm{Fe^{3+}}$ 氧化 $\\mathrm{Cu}$ 生成 $\\mathrm{Fe^{2+}}$ 和 $\\mathrm{Cu^{2+}}$，正确；D 中 $\\mathrm{HgS}$ 难溶，正确。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-sulfur"
+      ],
+      "slot": "choice-basic",
+      "stem": "蔗糖与浓硫酸发生作用的过程如图所示：过程①白色固体变黑；过程②固体体积膨胀，并产生大量气体。下列关于该过程的分析不正确的是",
+      "options": [
+        "过程①白色固体变黑，主要体现了浓硫酸的脱水性",
+        "过程②固体体积膨胀，与产生的大量气体有关",
+        "过程中产生能使品红溶液褪色的气体，体现了浓硫酸的酸性",
+        "过程中蔗糖分子发生了化学键的断裂"
+      ],
+      "answer": "C",
+      "explanation": "浓硫酸使蔗糖脱水炭化（过程①），体现脱水性；炭化后浓硫酸被还原生成 $\\mathrm{SO_2}$、$\\mathrm{CO_2}$ 等气体，使固体体积膨胀（过程②），其中 $\\mathrm{SO_2}$ 能使品红溶液褪色，体现的是浓硫酸的强氧化性而非酸性，故 C 不正确。D 中蔗糖分子转化为碳和气体，发生了化学键的断裂，正确。",
+      "figureNote": "图示：蔗糖中加入浓硫酸，过程①白色固体变黑（炭化）；过程②固体体积膨胀，产生大量气体。"
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-experiment-apparatus",
+        "kp-chlorine"
+      ],
+      "slot": "choice-basic",
+      "stem": "完成下述实验，装置或试剂不正确的是",
+      "options": [
+        "实验室制 $\\mathrm{Cl_2}$",
+        "实验室收集 $\\mathrm{C_2H_4}$",
+        "验证 $\\mathrm{NH_3}$ 易溶于水且溶液呈碱性",
+        "除去 $\\mathrm{CO_2}$ 中混有的少量 $\\mathrm{HCl}$"
+      ],
+      "answer": "D",
+      "explanation": "D 中除去 $\\mathrm{CO_2}$ 中混有的少量 $\\mathrm{HCl}$ 应使用饱和 $\\mathrm{NaHCO_3}$ 溶液，而图中试剂为 $\\mathrm{Na_2CO_3}$ 溶液，$\\mathrm{CO_2}$ 也会与 $\\mathrm{Na_2CO_3}$ 反应而被吸收，故 D 不正确。A 中 $\\mathrm{MnO_2}$ 与浓盐酸加热制 $\\mathrm{Cl_2}$ 装置正确；B 中 $\\mathrm{C_2H_4}$ 密度与空气接近，用排水法收集正确；C 中喷泉实验可验证 $\\mathrm{NH_3}$ 易溶于水，滴有酚酞的溶液变红说明溶液呈碱性，正确。",
+      "figureNote": "A：$\\mathrm{MnO_2}$ 与浓盐酸在圆底烧瓶中加热制 $\\mathrm{Cl_2}$，经洗气、收集、尾气处理；B：排水法收集 $\\mathrm{C_2H_4}$；C：$\\mathrm{NH_3}$ 喷泉实验，烧瓶内充满 $\\mathrm{NH_3}$，烧杯中为滴有酚酞的水；D：洗气瓶内盛 $\\mathrm{Na_2CO_3}$ 溶液，气体从长导管通入。"
+    },
+    {
+      "no": 9,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-polymer",
+        "kp-organic-structure"
+      ],
+      "slot": "choice-basic",
+      "stem": "一种聚合物 PHA 的结构简式如下：$\\mathrm{[-O-CH(CH_3)-CH_2-C(=O)-]_n}$。下列说法不正确的是",
+      "options": [
+        "PHA 的重复单元中有两种官能团",
+        "PHA 可由 $\\mathrm{CH_3CH(OH)CH_2COOH}$ 缩聚合成",
+        "PHA 在碱性条件下可发生降解",
+        "PHA 中存在手性碳原子"
+      ],
+      "answer": "A",
+      "explanation": "PHA 的重复单元为 $\\mathrm{-O-CH(CH_3)-CH_2-C(=O)-}$，其中只含酯基（$\\mathrm{-COO-}$）一种官能团，故 A 不正确。该聚合物由 $\\mathrm{CH_3CH(OH)CH_2COOH}$ 分子间缩聚（酯化）形成，B 正确；酯基在碱性条件下水解，可发生降解，C 正确；重复单元中 $\\mathrm{-CH(CH_3)-}$ 的碳原子连有 $\\mathrm{-H}$、$\\mathrm{-CH_3}$、$\\mathrm{-O-}$、$\\mathrm{-CH_2-}$ 四个不同基团，为手性碳原子，D 正确。",
+      "figureNote": "PHA 结构简式：$\\mathrm{[-O-CH(CH_3)-CH_2-C(=O)-]_n}$，重复单元含酯基。"
+    },
+    {
+      "no": 10,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-periodic-properties",
+        "kp-molecular-polarity"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列事实不能通过比较氟元素和氯元素的电负性进行解释的是",
+      "options": [
+        "$\\mathrm{F-F}$ 键的键能小于 $\\mathrm{Cl-Cl}$ 键的键能",
+        "三氟乙酸的 $K_a$ 大于三氯乙酸的 $K_a$",
+        "氟化氢分子的极性强于氯化氢分子的极性",
+        "气态氟化氢中存在 $(\\mathrm{HF})_2$，而气态氯化氢中是 $\\mathrm{HCl}$ 分子"
+      ],
+      "answer": "A",
+      "explanation": "$\\mathrm{F-F}$ 键键能小于 $\\mathrm{Cl-Cl}$ 键键能，是由于 F 原子半径小、孤电子对间斥力大，与电负性大小无关，不能用电负性解释，故 A 符合题意。B 中 F 电负性大于 Cl，$\\mathrm{-CF_3}$ 吸电子能力强于 $\\mathrm{-CCl_3}$，使三氟乙酸酸性更强；C 中 F 电负性大，H—F 键极性更强，分子极性更强；D 中 F 电负性大，HF 分子间能形成氢键而缔合，均可由电负性解释。",
+      "figureNote": ""
+    },
+    {
+      "no": 11,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-organic-structure",
+        "kp-aldehyde-ketone",
+        "kp-organic-synthesis"
+      ],
+      "slot": "choice-hard",
+      "stem": "化合物 K 与 L 反应可合成药物中间体 M，转化关系如下：K（分子式 $\\mathrm{C_3H_6O}$，结构简式为丙酮 $\\mathrm{CH_3COCH_3}$）与 L 反应生成 M（分子式 $\\mathrm{C_5H_{10}O_2}$，结构简式为 $\\mathrm{CH_3COCH_2CH(OH)CH_3}$）。已知 L 能发生银镜反应，下列说法正确的是",
+      "options": [
+        "K 的核磁共振氢谱有两组峰",
+        "L 是乙醛",
+        "M 完全水解可得到 K 和 I",
+        "反应物 K 与 L 的化学计量比是 1:1"
+      ],
+      "answer": "D",
+      "explanation": "K 为丙酮 $\\mathrm{CH_3COCH_3}$，分子中有两种氢（甲基氢与羰基两侧甲基等价），核磁共振氢谱只有一组峰，A 错误；L 能发生银镜反应，且与丙酮反应生成 $\\mathrm{CH_3COCH_2CH(OH)CH_3}$，L 应为乙醛 $\\mathrm{CH_3CHO}$，B 错误；M 为 $\\beta$-羟基酮，不是酯，不能水解得到 K 和 I，C 错误；反应为 $\\mathrm{CH_3COCH_3+CH_3CHO\\rightarrow CH_3COCH_2CH(OH)CH_3}$，K 与 L 按 1:1 计量比反应，D 正确。",
+      "figureNote": "转化关系：K（$\\mathrm{C_3H_6O}$，丙酮）与 L（能发生银镜反应）反应生成 M（$\\mathrm{C_5H_{10}O_2}$，结构简式 $\\mathrm{CH_3COCH_2CH(OH)CH_3}$）。"
+    },
+    {
+      "no": 12,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-redox-basic",
+        "kp-sodium",
+        "kp-chemical-bond-basic"
+      ],
+      "slot": "choice-hard",
+      "stem": "离子化合物 $\\mathrm{Na_2O_2}$ 和 $\\mathrm{CaH_2}$ 与水的反应分别为 ① $2\\mathrm{Na_2O_2}+2\\mathrm{H_2O}=4\\mathrm{NaOH}+\\mathrm{O_2}\\uparrow$；② $\\mathrm{CaH_2}+2\\mathrm{H_2O}=\\mathrm{Ca(OH)_2}+2\\mathrm{H_2}\\uparrow$。下列说法正确的是",
+      "options": [
+        "$\\mathrm{Na_2O_2}$、$\\mathrm{CaH_2}$ 中均有非极性共价键",
+        "①中水发生氧化反应，②中水发生还原反应",
+        "$\\mathrm{Na_2O_2}$ 中阴、阳离子个数比为 1:2，$\\mathrm{CaH_2}$ 中阴、阳离子个数比为 2:1",
+        "当反应①和②中转移的电子数相同时，产生的 $\\mathrm{O_2}$ 和 $\\mathrm{H_2}$ 的物质的量相同"
+      ],
+      "answer": "C",
+      "explanation": "$\\mathrm{Na_2O_2}$ 由 $\\mathrm{Na^+}$ 和 $\\mathrm{O_2^{2-}}$ 构成，$\\mathrm{O_2^{2-}}$ 中含非极性共价键；$\\mathrm{CaH_2}$ 由 $\\mathrm{Ca^{2+}}$ 和 $\\mathrm{H^-}$ 构成，只含离子键，A 错误。反应①中 $\\mathrm{Na_2O_2}$ 自身发生歧化，水既未被氧化也未被还原；反应②中 $\\mathrm{H^-}$ 被氧化为 $\\mathrm{H_2}$，水中的 H 被还原为 $\\mathrm{H_2}$，B 错误。$\\mathrm{Na_2O_2}$ 中阴、阳离子个数比为 1:2；$\\mathrm{CaH_2}$ 中阴、阳离子个数比为 2:1，C 正确。反应①每转移 2 mol 电子生成 1 mol $\\mathrm{O_2}$；反应②每转移 2 mol 电子生成 2 mol $\\mathrm{H_2}$，电子数相同时二者物质的量之比为 1:2，D 错误。",
+      "figureNote": ""
+    },
+    {
+      "no": 13,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-inorganic-comp",
+        "kp-thermochemistry",
+        "kp-chemical-equilibrium"
+      ],
+      "slot": "choice-hard",
+      "stem": "一种分解氯化铵实现产物分离的物质转化关系如下：反应① $\\mathrm{NH_4Cl}+\\mathrm{MgO}\\rightarrow \\mathrm{NH_3}+\\mathrm{Mg(OH)Cl}$；反应② $\\mathrm{Mg(OH)Cl}\\rightarrow \\mathrm{MgO}+\\mathrm{HCl}$。其中 b、d 代表 MgO 或 $\\mathrm{Mg(OH)Cl}$ 中的一种。下列说法正确的是",
+      "options": [
+        "a、c 分别是 HCl、$\\mathrm{NH_3}$",
+        "d 既可以是 MgO，也可以是 $\\mathrm{Mg(OH)Cl}$",
+        "已知 $\\mathrm{MgCl_2}$ 为副产物，则通入水蒸气可减少 $\\mathrm{MgCl_2}$ 的产生",
+        "等压条件下，反应①、②的反应热之和，小于氯化铵直接分解的反应热"
+      ],
+      "answer": "C",
+      "explanation": "由转化关系，$\\mathrm{NH_4Cl}$ 与 MgO 反应生成 $\\mathrm{NH_3}$ 和 $\\mathrm{Mg(OH)Cl}$，$\\mathrm{Mg(OH)Cl}$ 分解生成 MgO 和 HCl，故 a 为 $\\mathrm{NH_3}$、c 为 HCl，A 错误；b、d 中一个为 MgO、一个为 $\\mathrm{Mg(OH)Cl}$，不能互换，B 错误；副产物 $\\mathrm{MgCl_2}$ 由 $\\mathrm{Mg(OH)Cl}$ 与 HCl 反应生成，通入水蒸气可抑制该反应（或使 $\\mathrm{MgCl_2}$ 水解），减少 $\\mathrm{MgCl_2}$ 产生，C 正确；由盖斯定律，反应①+②的总反应热等于 $\\mathrm{NH_4Cl}$ 直接分解的反应热，D 错误。",
+      "figureNote": "转化关系：$\\mathrm{NH_4Cl}$ 与 b 反应生成 a 和 d；d 分解生成 b 和 c；b、d 为 MgO 或 $\\mathrm{Mg(OH)Cl}$ 中的一种。"
+    },
+    {
+      "no": 14,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-precipitation-equilibrium",
+        "kp-aqueous-equilibrium-comp",
+        "kp-water-ph"
+      ],
+      "slot": "choice-hard",
+      "stem": "利用平衡移动原理，分析一定温度下 $\\mathrm{Mg^{2+}}$ 在不同 pH 的 $\\mathrm{Na_2CO_3}$ 体系中的可能产物。已知：i. 图1中曲线表示 $\\mathrm{Na_2CO_3}$ 体系中各含碳粒子的物质的量分数与 pH 的关系。ii. 图2中曲线 I 的离子浓度关系符合 $c(\\mathrm{Mg^{2+}})\\cdot c^2(\\mathrm{OH^-})=K_{sp}[\\mathrm{Mg(OH)_2}]$；曲线 II 的离子浓度关系符合 $c(\\mathrm{Mg^{2+}})\\cdot c(\\mathrm{CO_3^{2-}})=K_{sp}(\\mathrm{MgCO_3})$ [注：起始 $c(\\mathrm{Na_2CO_3})=0.1\\,\\mathrm{mol\\cdot L^{-1}}$，不同 pH 下 $c(\\mathrm{CO_3^{2-}})$ 由图1得到]。下列说法不正确的是",
+      "options": [
+        "由图1，pH=10.25 时，$c(\\mathrm{HCO_3^-})=c(\\mathrm{CO_3^{2-}})$",
+        "由图2，初始状态 pH=11、$\\lg[c(\\mathrm{Mg^{2+}})]=-6$，无沉淀生成",
+        "由图2，初始状态 pH=9、$\\lg[c(\\mathrm{Mg^{2+}})]=-2$，平衡后溶液中存在 $c(\\mathrm{H_2CO_3})+c(\\mathrm{HCO_3^-})+c(\\mathrm{CO_3^{2-}})=0.1\\,\\mathrm{mol\\cdot L^{-1}}$",
+        "由图1和图2，初始状态 pH=8、$\\lg[c(\\mathrm{Mg^{2+}})]=-1$，发生反应：$\\mathrm{Mg^{2+}}+2\\mathrm{HCO_3^-}=\\mathrm{MgCO_3}\\downarrow+\\mathrm{CO_2}\\uparrow+\\mathrm{H_2O}$"
+      ],
+      "answer": "C",
+      "explanation": "由图1，pH=10.25 时 $\\mathrm{HCO_3^-}$ 与 $\\mathrm{CO_3^{2-}}$ 的物质的量分数曲线相交，二者浓度相等，A 正确。pH=11、$\\lg[c(\\mathrm{Mg^{2+}})]=-6$ 的点位于曲线 I、II 下方（离子积小于相应 $K_{sp}$），无沉淀生成，B 正确。pH=9、$\\lg[c(\\mathrm{Mg^{2+}})]=-2$ 时，$\\mathrm{Mg^{2+}}$ 与 $\\mathrm{CO_3^{2-}}$ 生成 $\\mathrm{MgCO_3}$ 沉淀，消耗部分含碳粒子，故平衡后溶液中含碳粒子总浓度小于 0.1 mol/L，C 错误。pH=8、$\\lg[c(\\mathrm{Mg^{2+}})]=-1$ 时，$\\mathrm{Mg^{2+}}$ 与 $\\mathrm{HCO_3^-}$ 反应生成 $\\mathrm{MgCO_3}$ 沉淀并放出 $\\mathrm{CO_2}$，D 正确。",
+      "figureNote": "图1：横轴为 pH，纵轴为含碳粒子物质的量分数，三条曲线分别表示 $\\mathrm{H_2CO_3}$、$\\mathrm{HCO_3^-}$、$\\mathrm{CO_3^{2-}}$，其中 $\\mathrm{HCO_3^-}$ 与 $\\mathrm{CO_3^{2-}}$ 曲线在 pH=10.25 处相交。图2：横轴为 pH，纵轴为 $\\lg[c(\\mathrm{Mg^{2+}})]$，曲线 I 为 $\\mathrm{Mg(OH)_2}$ 沉淀溶解平衡线，曲线 II 为 $\\mathrm{MgCO_3}$ 沉淀溶解平衡线。"
+    },
+    {
+      "no": 15,
+      "type": "solution",
+      "score": 10,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-atomic-structure-basic",
+        "kp-periodic-properties",
+        "kp-vsepr-hybridization"
+      ],
+      "slot": "nc-15",
+      "stem": "硫代硫酸盐是一类具有应用前景的浸金试剂。硫代硫酸根 $\\left(\\mathrm{S_2O_3^{2-}}\\right)$ 可看作是 $\\mathrm{SO_4^{2-}}$ 中的一个 O 原子被 S 原子取代的产物。\n\n（1）基态 S 原子价层电子排布式是 ___。\n\n（2）比较 S 原子和 O 原子的第一电离能大小，从原子结构的角度说明理由：___。\n\n（3）$\\mathrm{S_2O_3^{2-}}$ 的空间结构是 ___。\n\n（4）同位素示踪实验可证实 $\\mathrm{S_2O_3^{2-}}$ 中两个 S 原子的化学环境不同，实验过程为 $\\mathrm{SO_3^{2-}}\\xrightarrow{\\mathrm{S}}\\mathrm{S_2O_3^{2-}}\\xrightarrow{\\mathrm{Ag^+}}\\mathrm{Ag_2S}+\\mathrm{SO_4^{2-}}$。过程 ii 中，$\\mathrm{S_2O_3^{2-}}$ 断裂的只有硫硫键，若过程 i 所用试剂是 $\\mathrm{Na_2{}^{32}SO_3}$ 和 ${}^{35}\\mathrm{S}$，过程 ii 含硫产物是 ___。\n\n（5）$\\mathrm{MgS_2O_3\\cdot 6H_2O}$ 的晶胞形状为长方体，边长分别为 $a\\,\\mathrm{nm}$、$b\\,\\mathrm{nm}$、$c\\,\\mathrm{nm}$，结构如图所示。晶胞中的 $\\left[\\mathrm{Mg(H_2O)_6}\\right]^{2+}$ 个数为 ___。已知 $\\mathrm{MgS_2O_3\\cdot 6H_2O}$ 的摩尔质量是 $M\\,\\mathrm{g\\cdot mol^{-1}}$，阿伏加德罗常数为 $N_A$，该晶体的密度为 ___ $\\mathrm{g\\cdot cm^{-3}}$。（$1\\,\\mathrm{nm}=10^{-7}\\,\\mathrm{cm}$）\n\n（6）浸金时，$\\mathrm{S_2O_3^{2-}}$ 作为配体可提供孤电子对与 $\\mathrm{Au^+}$ 形成 $\\left[\\mathrm{Au(S_2O_3)_2}\\right]^{3-}$。分别判断 $\\mathrm{S_2O_3^{2-}}$ 中的中心 S 原子和端基 S 原子能否做配位原子并说明理由：___。",
+      "answer": "(1) $3s^23p^4$；(2) $I_1(\\mathrm{O})>I_1(\\mathrm{S})$，氧原子半径小，原子核对最外层电子的吸引力大，不易失去一个电子；(3) 四面体形；(4) $\\mathrm{Na_2{}^{32}SO_4}$ 和 $\\mathrm{Ag_2{}^{35}S}$；(5) 4；$\\dfrac{4M}{N_Aabc}\\times10^{21}$；(6) 中心 S 原子价层电子对数为 4、无孤电子对，不能做配位原子；端基 S 原子含孤电子对，能做配位原子。",
+      "explanation": "(1) S 为 16 号元素，基态价层电子排布式为 $3s^23p^4$。\n(2) O 与 S 同主族，O 原子半径小，原子核对最外层电子吸引强，第一电离能 $I_1(\\mathrm{O})>I_1(\\mathrm{S})$。\n(3) $\\mathrm{S_2O_3^{2-}}$ 中中心 S 的价层电子对数为 $\\frac{6+2}{2}=4$，无孤电子对，VSEPR 模型与空间结构均为四面体形。\n(4) 过程 i 中 ${}^{35}\\mathrm{S}$ 与 $\\mathrm{SO_3^{2-}}$ 结合成 $\\mathrm{S_2O_3^{2-}}$，其中中心 S 来自 $\\mathrm{Na_2{}^{32}SO_3}$，端基 S 为 ${}^{35}\\mathrm{S}$；过程 ii 只断裂 S—S 键，故 $\\mathrm{Ag^+}$ 与端基 ${}^{35}\\mathrm{S}$ 生成 $\\mathrm{Ag_2{}^{35}S}$，中心 ${}^{32}\\mathrm{S}$ 保留在 $\\mathrm{SO_4^{2-}}$ 中生成 $\\mathrm{Na_2{}^{32}SO_4}$。\n(5) 晶胞中 $\\left[\\mathrm{Mg(H_2O)_6}\\right]^{2+}$ 位于 8 个顶点，个数为 $8\\times\\frac{1}{8}=1$？按图示 $\\left[\\mathrm{Mg(H_2O)_6}\\right]^{2+}$ 位于晶胞的 8 个顶点和 6 个面心，个数为 $8\\times\\frac{1}{8}+6\\times\\frac{1}{2}=4$。晶胞体积 $V=abc\\times10^{-21}\\,\\mathrm{cm^3}$，密度 $\\rho=\\frac{4M}{N_A\\cdot abc\\times10^{-21}}=\\frac{4M}{N_Aabc}\\times10^{21}\\,\\mathrm{g\\cdot cm^{-3}}$。\n(6) 中心 S 价层电子对数为 4 且无孤电子对，不能提供孤电子对；端基 S 有孤电子对，可作配位原子。",
+      "figureNote": "晶胞图：长方体晶胞，边长 $a\\,\\mathrm{nm}$、$b\\,\\mathrm{nm}$、$c\\,\\mathrm{nm}$；$\\left[\\mathrm{Mg(H_2O)_6}\\right]^{2+}$ 位于晶胞的 8 个顶点和 6 个面心，$\\mathrm{S_2O_3^{2-}}$ 位于晶胞内部（共 4 个）。"
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 9,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-reaction-energy-basic",
+        "kp-electrolysis",
+        "kp-experiment-data"
+      ],
+      "slot": "nc-16",
+      "stem": "尿素 $\\left[\\mathrm{CO(NH_2)_2}\\right]$ 合成的发展体现了化学科学与技术的不断进步。\n\n（1）十九世纪初，用氰酸银 $\\left(\\mathrm{AgOCN}\\right)$ 与 $\\mathrm{NH_4Cl}$ 在一定条件下反应制得 $\\mathrm{CO(NH_2)_2}$，实现了由无机物到有机物的合成。该反应的化学方程式是 ___。\n\n（2）二十世纪初，工业上以 $\\mathrm{CO_2}$ 和 $\\mathrm{NH_3}$ 为原料在一定温度和压强下合成尿素。反应分两步：\n\ni. $\\mathrm{CO_2}$ 和 $\\mathrm{NH_3}$ 生成 $\\mathrm{NH_2COONH_4}$；\n\nii. $\\mathrm{NH_2COONH_4}$ 分解生成尿素。\n\n结合反应过程中能量变化示意图，下列说法正确的是 ___（填序号）。\n\na. 活化能：反应 i < 反应 ii\n\nb. i 为放热反应，ii 为吸热反应\n\nc. $\\mathrm{CO_2(l)+2NH_3(l)=CO(NH_2)_2(l)+H_2O(l)}\\quad\\Delta H=E_1-E_4$\n\n（3）近年研究发现，电催化 $\\mathrm{CO_2}$ 和含氮物质 $\\left(\\mathrm{NO_3^-}\\right)$ 等在常温常压下合成尿素，有助于实现碳中和及解决含氮废水污染问题。向一定浓度的 $\\mathrm{KNO_3}$ 溶液通 $\\mathrm{CO_2}$ 至饱和，在电极上反应生成 $\\mathrm{CO(NH_2)_2}$，电解原理如图所示。\n\n①电极 b 是电解池的 ___ 极。\n\n②电解过程中生成尿素的电极反应式是 ___。\n\n（4）尿素样品含氮量的测定方法如下。\n\n已知：溶液中 $c(\\mathrm{NH_4^+})$ 不能直接用 NaOH 溶液准确滴定。\n\n①消化液中的含氮粒子是 ___。\n\n②步骤 iv 中标准 NaOH 溶液的浓度和消耗的体积分别为 $c$ 和 $V$，计算样品含氮量还需要的实验数据有 ___。",
+      "answer": "(1) $\\mathrm{AgOCN+NH_4Cl=CO(NH_2)_2+AgCl}$；(2) ab；(3) ①阳 ②$2\\mathrm{NO_3^-}+16e^-+\\mathrm{CO_2}+18\\mathrm{H^+}=\\mathrm{CO(NH_2)_2}+7\\mathrm{H_2O}$；(4) ①$\\mathrm{NH_4^+}$ ②样品的质量、步骤 iii 所加入 $\\mathrm{H_2SO_4}$ 溶液的体积和浓度。",
+      "explanation": "(1) 由原子守恒，$\\mathrm{AgOCN+NH_4Cl=CO(NH_2)_2+AgCl}$。\n(2) 由能量图：反应 i 的活化能（峰高）小于反应 ii，a 正确；反应 i 生成 $\\mathrm{NH_2COONH_4}$ 时能量降低，为放热反应，反应 ii 能量升高，为吸热反应，b 正确；总反应 $\\Delta H$ 应为生成物与反应物能量差 $E_1-E_4$ 的符号需按图判断，图中 $E_1$ 为反应物能量、$E_4$ 为生成物能量，总反应放热，$\\Delta H=E_4-E_1$，故 c 错误。\n(3) ①电极 b 处 $\\mathrm{NO_3^-}$ 得电子被还原为 $\\mathrm{CO(NH_2)_2}$，为阴极，则电极 b 是电解池的阳极？按装置图：电极 a 为阴极（$\\mathrm{CO_2}$、$\\mathrm{NO_3^-}$ 得电子生成尿素），电极 b 为阳极，故 b 是阳极。②阴极反应：$2\\mathrm{NO_3^-}+16e^-+\\mathrm{CO_2}+18\\mathrm{H^+}=\\mathrm{CO(NH_2)_2}+7\\mathrm{H_2O}$（N 由 +5 降至 -3，共得 16e⁻，C 由 +4 降至 +4 不变，O、H 守恒）。\n(4) ①消化后氮元素以 $\\mathrm{NH_4^+}$ 形式存在。②步骤 iv 用 NaOH 滴定过量的 $\\mathrm{H_2SO_4}$，需知加入 $\\mathrm{H_2SO_4}$ 的浓度和体积，结合样品质量才能算出与 $\\mathrm{NH_4^+}$ 反应的 $\\mathrm{H_2SO_4}$ 量，进而求含氮量。",
+      "figureNote": "（2）能量变化示意图：纵轴为能量，横轴为反应进程；反应物 $\\mathrm{CO_2(l)+2NH_3(l)}$ 能量为 $E_1$，经反应 i 生成中间体 $\\mathrm{NH_2COONH_4}$（能量较低，峰高较小），再经反应 ii 生成 $\\mathrm{CO(NH_2)_2(l)+H_2O(l)}$（能量为 $E_4$，峰高较大）。（3）电解装置图：电解池中间为质子交换膜，左侧电极 a 通入 $\\mathrm{CO_2}$ 和 $\\mathrm{KNO_3}$ 溶液生成尿素，右侧电极 b 为阳极，$\\mathrm{H^+}$ 经质子交换膜由阳极移向阴极。"
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 12,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-organic-synthesis",
+        "kp-aldehyde-ketone",
+        "kp-organic-structure"
+      ],
+      "slot": "nc-17",
+      "stem": "化合物 P 是合成抗病毒药物普拉那韦的原料，其合成路线如下。\n\n流程：A（含羧基）$\\xrightarrow{CH_3CH_2OH/浓H_2SO_4,\\Delta}$ B $\\rightarrow$ C $\\rightarrow$ D（含醛基）$\\xrightarrow{一定条件}$ E；F $\\rightarrow$ G $\\rightarrow$ H $\\rightarrow$ I $\\rightarrow$ J $\\rightarrow$ K；L（含两个六元环）与 M 反应得到 P。\n\n（1）A 中含有羧基，$A\\rightarrow B$ 的化学方程式是 ___。\n\n（2）D 中含有的官能团是 ___。\n\n（3）关于 $D\\rightarrow E$ 的反应：\n① 羰基相邻碳原子上的 C—H 键极性强，易断裂，原因是 ___。\n② 该条件下还可能生成一种副产物，与 E 互为同分异构体。该副产物的结构简式是 ___。\n\n（4）下列说法正确的是 ___（填序号）。\na. F 存在顺反异构体\nb. J 和 K 互为同系物\nc. 在加热和 Cu 催化条件下，J 不能被 $O_2$ 氧化\n\n（5）L 分子中含有两个六元环。L 的结构简式是 ___。\n\n（6）已知：$R^1\\!-\\!\\overset{\\overset{O}{\\parallel}}{C}\\!-\\!R^2 + R^3\\!-\\!\\overset{\\overset{OH}{\\mid}}{CH}\\!-\\!R^4 \\rightarrow$ 缩合产物（羟醛缩合型反应），依据 $D\\rightarrow E$ 的原理，L 和 M 反应得到了 P。M 的结构简式是 ___。",
+      "answer": "(1) $CH_2BrCOOH+CH_3CH_2OH\\xlongequal[\\Delta]{浓H_2SO_4}CH_2BrCOOCH_2CH_3+H_2O$；(2) 醛基；(3) ① 羰基为强吸电子基团，使相邻碳原子上的电子偏向羰基碳，相邻碳原子上的 C—H 键极性增强，易断裂；② 副产物为 $\\alpha,\\beta$-不饱和醛（与 E 互为同分异构体的烯醛结构）；(4) ac；(5) L 为含两个六元环的 $\\beta$-羟基酮类结构（由两分子环己酮类经羟醛缩合形成）；(6) M 为含醛基的链状化合物，与 L 经羟醛缩合生成 P。",
+      "explanation": "(1) A 含羧基且含 Br，与乙醇在浓硫酸加热下发生酯化：$CH_2BrCOOH+CH_3CH_2OH\\xlongequal[\\Delta]{浓H_2SO_4}CH_2BrCOOCH_2CH_3+H_2O$。\n(2) 由后续 $D\\rightarrow E$ 为羟醛缩合型反应可知 D 含醛基。\n(3) ① 羰基碳带部分正电荷、为强吸电子基，使 $\\alpha$-C 上电子云偏向羰基，$\\alpha$-C—H 极性增强易断裂形成烯醇负离子。② 羟醛缩合产物 E 可脱水生成 $\\alpha,\\beta$-不饱和醛，与 E 互为同分异构体。\n(4) a. F 含碳碳双键且双键两端碳各连不同基团，存在顺反异构，正确；b. J 与 K 官能团或碳数不同，不互为同系物，错误；c. J 为叔醇（羟基碳无 H），不能被 Cu 催化氧化，正确。\n(5) L 含两个六元环，由两分子环己酮类经羟醛缩合形成 $\\beta$-羟基酮结构。\n(6) 依据羟醛缩合原理，M 提供醛基与 L 的 $\\alpha$-H 缩合生成 P。",
+      "figureNote": "合成路线图：A（含羧基、Br）→B（酯）→C→D（含醛基）→E；F→G→H→I→J→K；L（含两个六元环）与 M 反应得 P。第(6)问给出羟醛缩合通式：$R^1CO R^2 + R^3CH(OH)R^4 \\rightarrow$ 缩合产物。"
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-industrial-process",
+        "kp-redox-basic",
+        "kp-precipitation-equilibrium"
+      ],
+      "slot": "nc-18",
+      "stem": "以银锰精矿（主要含 $Ag_2S$、MnS、$FeS_2$）和氧化锰矿（主要含 $MnO_2$）为原料联合提取银和锰的一种流程示意图如下。\n\n流程：银锰精矿 + 氧化锰矿 $\\xrightarrow{H_2SO_4溶液}$ 浸锰（得浸锰液含 $Mn^{2+}$、$Fe^{3+}$，浸锰渣含 $Ag_2S$）→ 浸银（$FeCl_3$、HCl、$CaCl_2$ 混合液，银以 $[AgCl_2]^-$ 浸出）→ 沉银（过量铁粉还原）→ 得 Ag。\n\n已知：酸性条件下，$MnO_2$ 的氧化性强于 $Fe^{3+}$。\n\n（1）“浸锰”过程是在 $H_2SO_4$ 溶液中使矿石中的锰元素浸出，同时去除 $FeS_2$，有利于后续银的浸出；矿石中的银以 $Ag_2S$ 的形式残留于浸锰渣中。\n① “浸锰”过程中，发生反应 $MnS+2H^+=Mn^{2+}+H_2S\\uparrow$，则可推断：$K_{sp}(MnS)$ ___（填“>”或“<”）$K_{sp}(Ag_2S)$。\n② 在 $H_2SO_4$ 溶液中，银锰精矿中的 $FeS_2$ 和氧化锰矿中的 $MnO_2$ 发生反应，则浸锰液中主要的金属阳离子有 ___。\n\n（2）“浸银”时，使用过量 $FeCl_3$、HCl 和 $CaCl_2$ 的混合液作为浸出剂，将 $Ag_2S$ 中的银以 $[AgCl_2]^-$ 形式浸出。\n① 将“浸银”反应的离子方程式补充完整：$Fe^{3+}+Ag_2S+\\underline{\\quad}\\rightarrow\\underline{\\quad}$。\n② 结合平衡移动原理，解释浸出剂中 $Cl^-$、$H^+$ 的作用：___。\n\n（3）“沉银”过程中需要过量的铁粉作为还原剂。\n① 该步反应的离子方程式有 ___。\n② 一定温度下，Ag 的沉淀率随反应时间的变化如图所示（曲线先升后降，t 分钟后逐渐减小）。解释 t 分钟后 Ag 的沉淀率逐渐减小的原因：___。\n\n（4）结合“浸锰”过程，从两种矿石中各物质利用的角度，分析联合提取银和锰的优势：___。",
+      "answer": "(1) ① >；② $Fe^{3+}$、$Mn^{2+}$；(2) ① $2Fe^{3+}+Ag_2S+4Cl^-=2Fe^{2+}+2[AgCl_2]^-+S$；② $Cl^-$ 与 $Ag_2S$ 电离出的 $Ag^+$ 结合生成 $[AgCl_2]^-$，使溶解平衡正向移动，提高 $Ag_2S$ 浸出率；$H^+$ 抑制 $Fe^{3+}$ 水解，防止生成 $Fe(OH)_3$ 沉淀；(3) ① $2[AgCl_2]^-+Fe=Fe^{2+}+2Ag+4Cl^-$，$2Fe^{3+}+Fe=3Fe^{2+}$；② $Fe^{2+}$ 被空气中 $O_2$ 氧化为 $Fe^{3+}$，$Fe^{3+}$ 将 Ag 氧化为 $Ag^+$，使 Ag 沉淀率减小；(4) 可将两种矿石中的锰元素同时提取到浸锰液中得到 $MnSO_4$，同时将银、锰分离；生成的 $Fe^{3+}$ 还可用于浸银，节约氧化剂。",
+      "explanation": "(1) ① MnS 能溶于酸放出 $H_2S$ 而 $Ag_2S$ 不溶，说明 MnS 溶解度大，$K_{sp}(MnS)>K_{sp}(Ag_2S)$。② $FeS_2$ 被 $MnO_2$ 氧化，$MnO_2$ 被还原为 $Mn^{2+}$，$FeS_2$ 中 Fe 氧化为 $Fe^{3+}$，故主要阳离子为 $Fe^{3+}$、$Mn^{2+}$。\n(2) ① $Fe^{3+}$ 氧化 $Ag_2S$ 中 $-2$ 价 S 为 S 单质，自身还原为 $Fe^{2+}$，$Ag^+$ 与 $Cl^-$ 配位成 $[AgCl_2]^-$：$2Fe^{3+}+Ag_2S+4Cl^-=2Fe^{2+}+2[AgCl_2]^-+S$。② $Cl^-$ 降低 $Ag^+$ 浓度促进溶解；$H^+$ 抑制 $Fe^{3+}$ 水解。\n(3) ① 过量铁粉还原 $[AgCl_2]^-$ 得 Ag，同时还原过量 $Fe^{3+}$。② 时间延长，$Fe^{2+}$ 被 $O_2$ 氧化为 $Fe^{3+}$，$Fe^{3+}$ 又把 Ag 氧化溶解，沉淀率下降。\n(4) 联合提取实现锰、银分离并循环利用 $Fe^{3+}$。",
+      "figureNote": "流程图：银锰精矿+氧化锰矿→（$H_2SO_4$ 溶液）浸锰→浸锰液（$Mn^{2+}$、$Fe^{3+}$）与浸锰渣（$Ag_2S$）；浸锰渣→（$FeCl_3$、HCl、$CaCl_2$）浸银→（过量铁粉）沉银→Ag。第(3)②配图：Ag 沉淀率随反应时间先升后降，t 分钟后逐渐减小。"
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-redox-basic",
+        "kp-experiment-design",
+        "kp-coordination"
+      ],
+      "slot": "nc-19",
+      "stem": "资料显示，$I_2$ 可以将 Cu 氧化为 $Cu^{2+}$。某小组同学设计实验探究 Cu 被 $I_2$ 氧化的产物及铜元素的价态。已知：$I_2$ 易溶于 KI 溶液，发生反应 $I_2+I^-\\rightleftharpoons I_3^-$（红棕色）；$I_2$ 和 $I_3^-$ 氧化性几乎相同。\n\nI. 将等体积的 KI 溶液加入到 $m\\,\\mathrm{mol}$ 铜粉和 $n\\,\\mathrm{mol}\\,I_2$（$n>m$）的固体混合物中，振荡。实验记录如下：\n\n| 实验 | $c(KI)$ | 实验现象 |\n|---|---|---|\n| 实验Ⅰ | $0.01\\,\\mathrm{mol\\cdot L^{-1}}$ | 极少量 $I_2$ 溶解，溶液为淡红色；充分反应后，红色的铜粉转化为白色沉淀，溶液仍为淡红色 |\n| 实验Ⅱ | $0.1\\,\\mathrm{mol\\cdot L^{-1}}$ | 部分 $I_2$ 溶解，溶液为红棕色；充分反应后，红色的铜粉转化为白色沉淀，溶液仍为红棕色 |\n| 实验Ⅲ | $4\\,\\mathrm{mol\\cdot L^{-1}}$ | $I_2$ 完全溶解，溶液为深红棕色；充分反应后，红色的铜粉完全溶解，溶液为深红棕色 |\n\n（1）初始阶段，Cu 被氧化的反应速率：实验Ⅰ ___（填“>”“<”或“=”）实验Ⅱ。\n\n（2）实验Ⅲ所得溶液中，被氧化的铜元素的可能存在形式有 $[Cu(H_2O)_4]^{2+}$（蓝色）或 $[CuI_2]^-$（无色），进行以下实验探究：\n步骤 a．取实验Ⅲ的深红棕色溶液，加入 $CCl_4$，多次萃取、分液。\n步骤 b．取分液后的无色水溶液，滴入浓氨水。溶液颜色变浅蓝色，并逐渐变深。\ni．步骤 a 的目的是 ___。\nii．查阅资料，$2Cu^{2+}+4I^-=2CuI\\downarrow+I_2$，$[Cu(NH_3)_2]^+$（无色）容易被空气氧化。用离子方程式解释步骤 b 的溶液中发生的变化：___。\n\n（3）结合实验Ⅲ，推测实验Ⅰ和Ⅱ中的白色沉淀可能是 CuI，实验Ⅰ中铜被氧化的化学方程式是 ___。分别取实验Ⅰ和Ⅱ充分反应后的固体，洗涤后得到白色沉淀，加入浓 KI 溶液，___（填实验现象），观察到少量红色的铜。分析铜未完全反应的原因是 ___。\n\n（4）上述实验结果，$I_2$ 仅将 Cu 氧化为 +1 价。在隔绝空气的条件下进行电化学实验，证实了 $I_2$ 能将 Cu 氧化为 $Cu^{2+}$。装置如图所示，a、b 分别是 ___。\n\n（5）运用氧化还原反应规律，分析在上述实验中 Cu 被 $I_2$ 氧化的产物中价态不同的原因：___。",
+      "answer": "(1) <；(2) i. 除去 $I_3^-$（及过量 $I_2$），防止干扰后续实验；ii. $[CuI_2]^-+2NH_3\\cdot H_2O=[Cu(NH_3)_2]^++2H_2O+2I^-$，$4[Cu(NH_3)_2]^++O_2+8NH_3\\cdot H_2O=4[Cu(NH_3)_4]^{2+}+4OH^-+6H_2O$；(3) $2Cu+I_2=2CuI$（或 $2Cu+KI_3=2CuI+KI$）；白色沉淀逐渐溶解；铜与碘的反应为可逆反应（或 $I_3^-$ 浓度小未能氧化全部 Cu）；(4) a 为铜（Cu 电极），b 为含 $n\\,\\mathrm{mol}\\,I_2$ 的 $4\\,\\mathrm{mol\\cdot L^{-1}}$ KI 溶液；(5) 实验Ⅰ、Ⅱ、Ⅲ中 $Cu^+$ 与 $I^-$ 结合生成 CuI 沉淀或 $[CuI_2]^-$，使 $Cu^+$ 浓度减小，$Cu^{2+}$ 氧化性增强，发生 $2Cu^{2+}+4I^-=2CuI\\downarrow+I_2$ 和 $2Cu^{2+}+6I^-=2[CuI_2]^-+I_2$，故产物为 +1 价；而电化学实验中无 $I^-$ 沉淀/配位作用，$I_2$ 将 Cu 氧化为 $Cu^{2+}$。",
+      "explanation": "(1) 实验Ⅰ中 $c(KI)$ 小，$I_2$ 溶解少、$I_3^-$ 浓度低，反应速率小于实验Ⅱ。\n(2) i. $CCl_4$ 萃取除去红棕色 $I_3^-$/$I_2$，避免干扰对水溶液中铜物种的观察。ii. 无色 $[CuI_2]^-$ 与氨水反应生成 $[Cu(NH_3)_2]^+$ 并释放 $I^-$；$[Cu(NH_3)_2]^+$ 被空气氧化为蓝色 $[Cu(NH_3)_4]^{2+}$，颜色逐渐变深。\n(3) 白色沉淀为 CuI，反应 $2Cu+I_2=2CuI$；加浓 KI 后 CuI 溶解生成 $[CuI_2]^-$，白色沉淀逐渐溶解，剩余红色铜。铜未完全反应因反应可逆或 $I_3^-$ 浓度不足。\n(4) 电化学实验：Cu 作负极（a），含 $I_2$ 的 KI 溶液作正极电解质（b），$I_2$ 得电子，Cu 失电子生成 $Cu^{2+}$。\n(5) 氧化还原规律：$Cu^+$ 与 $I^-$ 生成沉淀/配离子使 $c(Cu^+)$ 降低，$Cu^{2+}$ 氧化性增强，$Cu^{2+}$ 被 $I^-$ 还原为 CuI，故最终产物为 +1 价；无 $I^-$ 时 $I_2$ 将 Cu 氧化为 $Cu^{2+}$。",
+      "figureNote": "第(4)问装置图：电化学装置，a、b 两电极浸于 $K_2SO_4$ 溶液（或盐桥连接），a 为 Cu 电极，b 为含 $n\\,\\mathrm{mol}\\,I_2$ 的 $4\\,\\mathrm{mol\\cdot L^{-1}}$ KI 溶液。"
+    }
+  ]
+}

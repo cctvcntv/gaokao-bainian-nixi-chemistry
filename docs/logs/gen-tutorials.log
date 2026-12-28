@@ -1,0 +1,76 @@
+待生成通俗教程：60 / 60
+[tutorial 1/60] kp-redox-basic 氧化还原反应概念与电子转移 ✓
+[tutorial 2/60] kp-sodium 钠及其化合物 ✓
+[tutorial 3/60] kp-ionic-reaction 离子反应与离子方程式 ✓
+[tutorial 4/60] kp-matter-classify 物质的分类、转化与分散系 ✓
+[tutorial 5/60] kp-gas-mole 气体摩尔体积与阿伏加德罗定律 ✓
+[tutorial 6/60] kp-mole-concept 物质的量、摩尔质量与阿伏加德罗常数 ✓
+[tutorial] kp-chlorine 失败: JSON 解析失败
+[tutorial 7/60] kp-solution-concentration 物质的量浓度与溶液配制 ✓
+[tutorial 8/60] kp-metal-materials 金属材料、铝及其化合物 ✓
+[tutorial 9/60] kp-iron 铁及其化合物 ✓
+[tutorial 10/60] kp-atomic-structure-basic 原子结构、核素与同位素 ✓
+[tutorial 11/60] kp-periodic-table 元素周期表与元素周期律 ✓
+[tutorial] kp-chemical-bond-basic 失败: JSON 解析失败
+[tutorial 12/60] kp-sulfur 硫及其化合物 ✓
+[tutorial 13/60] kp-reaction-energy-basic 化学反应与能量变化初步 ✓
+[tutorial 14/60] kp-organic-basic 有机化合物初步：甲烷、乙烯、乙醇与乙酸 ✓
+[tutorial 15/60] kp-inorganic-materials 无机非金属材料：硅、陶瓷、玻璃与新型材料 ✓
+[tutorial 16/60] kp-nitrogen 氮及其化合物 ✓
+[tutorial 17/60] kp-thermochemistry 反应热、热化学方程式与燃烧热 ✓
+[tutorial 18/60] kp-hess-law 盖斯定律与反应热计算 ✓
+[tutorial 19/60] kp-reaction-rate 化学反应速率及影响因素 ✓
+[tutorial 20/60] kp-chemical-equilibrium 化学平衡状态与平衡常数 ✓
+[tutorial 21/60] kp-equilibrium-shift 化学平衡移动与图像 ✓
+[tutorial 22/60] kp-ionization-equilibrium 弱电解质的电离平衡 ✓
+[tutorial 23/60] kp-salt-hydrolysis 盐类的水解及应用 ✓
+[tutorial 24/60] kp-water-ph 水的电离与溶液的 pH ✓
+[tutorial 25/60] kp-precipitation-equilibrium 沉淀溶解平衡与 Ksp ✓
+[tutorial 26/60] kp-galvanic-cell 原电池与化学电源 ✓
+[tutorial 27/60] kp-electrolysis 电解池与金属腐蚀防护 ✓
+[tutorial 28/60] kp-electron-config 能层、能级、电子排布式与轨道表示式 ✓
+[tutorial 29/60] kp-neutralization-titration 酸碱中和滴定及误差分析 ✓
+[tutorial 30/60] kp-periodic-properties 电离能、电负性与元素周期律深化 ✓
+[tutorial 31/60] kp-vsepr-hybridization VSEPR模型、杂化轨道与分子空间结构 ✓
+[tutorial 32/60] kp-coordination 配位键与配合物 ✓
+[tutorial 33/60] kp-crystal-types 晶体类型与常见晶体性质 ✓
+[tutorial 34/60] kp-unit-cell 晶胞结构与晶体密度计算 ✓
+[tutorial 35/60] kp-molecular-polarity 分子极性、分子间作用力与氢键 ✓
+[tutorial 36/60] kp-crystal-structure-detail 典型晶体结构与性质 ✓
+[tutorial 37/60] kp-organic-structure 有机物的分类、命名与同分异构 ✓
+[tutorial 38/60] kp-organic-research 研究有机物的一般方法：分离提纯与波谱 ✓
+[tutorial 39/60] kp-alkane 烷烃的结构与性质 ✓
+[tutorial 40/60] kp-alkene 烯烃与二烯烃 ✓
+[tutorial 41/60] kp-alkyne 炔烃与乙炔 ✓
+[tutorial 42/60] kp-haloalkane 卤代烃 ✓
+[tutorial 43/60] kp-aromatic 芳香烃 ✓
+[tutorial 44/60] kp-aldehyde-ketone 醛与酮 ✓
+[tutorial 45/60] kp-alcohol-phenol 醇与酚 ✓
+[tutorial 46/60] kp-carboxylic-acid 羧酸、酯与油脂 ✓
+[tutorial 47/60] kp-bio-macromolecule 糖类、蛋白质与核酸 ✓
+[tutorial 48/60] kp-polymer 合成高分子 ✓
+[tutorial 49/60] kp-inorganic-comp 无机元素化合物综合推断与转化 ✓
+[tutorial] kp-organic-synthesis 失败: JSON 解析失败
+[tutorial 50/60] kp-industrial-process 化学工艺流程题 ✓
+[tutorial 51/60] kp-organic-spectroscopy 有机结构推断与波谱综合 ✓
+[tutorial 52/60] kp-experiment-design 实验方案设计与探究 ✓
+[tutorial 53/60] kp-experiment-apparatus 化学实验基本操作、仪器与装置 ✓
+[tutorial 54/60] kp-experiment-data 实验数据处理、滴定计算与误差分析 ✓
+[tutorial 55/60] kp-reaction-principle-comp 化学反应原理综合 ✓
+[tutorial 56/60] kp-exam-strategy 规范答题与化学应考策略 ✓
+[tutorial 57/60] kp-aqueous-equilibrium-comp 水溶液中的离子平衡综合与图像 ✓
+通俗教程生成完成：57/60
+待生成通俗教程：3 / 60
+[tutorial] kp-organic-synthesis 失败: JSON 解析失败
+[tutorial 1/3] kp-chemical-bond-basic 化学键与物质构成 ✓
+[tutorial 2/3] kp-chlorine 氯及其化合物与氯气制备 ✓
+通俗教程生成完成：59/60
+待生成通俗教程：1 / 60
+通俗教程生成完成：59/60
+[tutorial] kp-organic-synthesis 失败: JSON 解析失败
+待生成通俗教程：1 / 60
+通俗教程生成完成：59/60
+[tutorial] kp-organic-synthesis 失败: JSON 解析失败
+待生成通俗教程：1 / 60
+[tutorial 1/1] kp-organic-synthesis 有机合成路线的设计与分析 ✓
+通俗教程生成完成：60/60

@@ -1,0 +1,362 @@
+{
+  "kp-matter-classify": {
+    "title": "物质的分类与分散系",
+    "caption": "分类看组成与性质；分散系按分散质粒径分：溶液<1 nm、胶体1–100 nm、浊液>100 nm，胶体有丁达尔效应",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-matter-classify.svg"
+  },
+  "kp-ionic-reaction": {
+    "title": "离子反应与离子方程式",
+    "caption": "写→拆→删→查：难溶、弱电解质、气体、氧化物不拆；少量/过量按“少者定 1”配系数",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-ionic-reaction.svg"
+  },
+  "kp-redox-basic": {
+    "title": "氧化还原反应与电子转移",
+    "caption": "化合价升高→失电子→被氧化→作还原剂；化合价降低→得电子→被还原→作氧化剂；得失电子总数守恒",
+    "accent": "#E0705A",
+    "file": "/diagrams/kp-redox-basic.svg"
+  },
+  "kp-sodium": {
+    "title": "钠及其化合物",
+    "caption": "Na 与 O2 常温生成 Na2O、加热生成 Na2O2；Na2O2 与 H2O/CO2 放出 O2；Na2CO3 稳定、NaHCO3 受热分解",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-sodium.svg"
+  },
+  "kp-chlorine": {
+    "title": "氯及其化合物：Cl2 制备与净化",
+    "caption": "发生（MnO2+浓盐酸加热）→饱和食盐水除 HCl→浓硫酸干燥→向上排空气收集→NaOH 吸收尾气（防倒吸）",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-chlorine.svg"
+  },
+  "kp-mole-concept": {
+    "title": "物质的量：化学计算的“中央车站”",
+    "caption": "所有换算先化到 n（mol）：n = m/M = N/NA = V/Vm = c·V；NA 判断题查状态、条件、可逆与电子转移",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-mole-concept.svg"
+  },
+  "kp-gas-mole": {
+    "title": "气体摩尔体积与阿伏加德罗定律",
+    "caption": "标况（0 ℃、101 kPa）Vm ≈ 22.4 L/mol，只适用于气体；同温同压 V∝n、ρ∝M",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-gas-mole.svg"
+  },
+  "kp-solution-concentration": {
+    "title": "一定物质的量浓度溶液的配制",
+    "caption": "步骤：计算→称量/量取→溶解→冷却→转移→洗涤→定容→摇匀；误差用 c = n/V 逐个判断",
+    "accent": "#2F8F8A",
+    "file": "/diagrams/kp-solution-concentration.svg"
+  },
+  "kp-iron": {
+    "title": "铁三角：Fe、Fe²⁺、Fe³⁺ 的转化",
+    "caption": "Fe 被 Cl2 氧化到 +3、被 H⁺/Cu²⁺ 氧化到 +2；Fe³⁺ 用 KSCN 变红；Fe²⁺ 用氯水+KSCN 或 K3[Fe(CN)6] 检验",
+    "accent": "#E0705A",
+    "file": "/diagrams/kp-iron.svg"
+  },
+  "kp-metal-materials": {
+    "title": "铝及其化合物：两性与铝热反应",
+    "caption": "Al2O3、Al(OH)3 既溶于强酸又溶于强碱；Al³⁺ 与 OH⁻ 少量生成沉淀、过量生成 AlO2⁻；铝热反应用于焊接钢轨",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-metal-materials.svg"
+  },
+  "kp-atomic-structure-basic": {
+    "title": "原子结构、核素与同位素",
+    "caption": "质子数 Z = 核电荷数 = 核外电子数；质量数 A = 质子数 Z + 中子数 N；同位素：质子数相同、中子数不同",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-atomic-structure-basic.svg"
+  },
+  "kp-periodic-table": {
+    "title": "元素周期表与周期律：位—构—性",
+    "caption": "周期序数 = 电子层数，主族序数 = 最外层电子数；同周期左→右金属性减弱、非金属性增强；同主族上→下相反",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-periodic-table.svg"
+  },
+  "kp-chemical-bond-basic": {
+    "title": "化学键：离子键、共价键与电子式",
+    "caption": "离子键：活泼金属 + 活泼非金属；共价键：原子间共用电子对；极性键与非极性键看电子对是否偏移",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-chemical-bond-basic.svg"
+  },
+  "kp-sulfur": {
+    "title": "硫及其化合物：SO2 与浓硫酸",
+    "caption": "SO2：酸性氧化物 + 漂白性（可逆）+ 还原性；浓硫酸：吸水性、脱水性、强氧化性；SO4²⁻ 检验先加盐酸再加 BaCl2",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-sulfur.svg"
+  },
+  "kp-nitrogen": {
+    "title": "氮及其化合物：氨、氮氧化物与硝酸",
+    "caption": "NH3 实验室制备：NH4Cl + Ca(OH)2 加热、碱石灰干燥、向下排空气、防倒吸；NO→NO2→HNO3 转化",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-nitrogen.svg"
+  },
+  "kp-inorganic-materials": {
+    "title": "无机非金属材料：硅及其化合物",
+    "caption": "SiO2 是酸性氧化物（与 NaOH、HF 反应，不与一般酸反应）；硅酸弱于碳酸；芯片用高纯硅、光导纤维用 SiO2",
+    "accent": "#2F8F8A",
+    "file": "/diagrams/kp-inorganic-materials.svg"
+  },
+  "kp-reaction-energy-basic": {
+    "title": "化学反应与能量：吸放热与原电池",
+    "caption": "放热：燃烧、中和、活泼金属与酸；吸热：大多数分解、C+CO2、Ba(OH)2·8H2O+NH4Cl；原电池：负极氧化、正极还原",
+    "accent": "#E0705A",
+    "file": "/diagrams/kp-reaction-energy-basic.svg"
+  },
+  "kp-organic-basic": {
+    "title": "有机化合物初步：甲烷、乙烯、乙醇与乙酸",
+    "caption": "甲烷：取代；乙烯：加成、加聚；乙醇：与 Na 置换、催化氧化、酯化；乙酸：弱酸性、酯化",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-organic-basic.svg"
+  },
+  "kp-thermochemistry": {
+    "title": "反应热、热化学方程式与燃烧热",
+    "caption": "ΔH = 生成物总能量 − 反应物总能量 = 反应物总键能 − 生成物总键能；热化学方程式标状态、系数与 ΔH",
+    "accent": "#E0705A",
+    "file": "/diagrams/kp-thermochemistry.svg"
+  },
+  "kp-hess-law": {
+    "title": "盖斯定律：反应热只与始态终态有关",
+    "caption": "目标反应 = 已知反应线性组合；ΔH 同步加减；循环路径中分步反应热之和 = 总反应热",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-hess-law.svg"
+  },
+  "kp-reaction-rate": {
+    "title": "化学反应速率及影响因素",
+    "caption": "v = Δc/Δt；同一反应用不同物质表示时，速率之比 = 化学计量数之比；升温、加催化剂、增大浓度/接触面积加快反应",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-reaction-rate.svg"
+  },
+  "kp-chemical-equilibrium": {
+    "title": "化学平衡状态与平衡常数 K",
+    "caption": "平衡标志：正逆速率相等且各组分浓度不再变化；K 只随温度改变；Q<K 正向移动、Q>K 逆向移动、Q=K 平衡",
+    "accent": "#2F8F8A",
+    "file": "/diagrams/kp-chemical-equilibrium.svg"
+  },
+  "kp-equilibrium-shift": {
+    "title": "化学平衡移动与图像",
+    "caption": "勒夏特列原理：改变条件，平衡向减弱这种改变的方向移动；图像“先拐先平数值大、定一议二”；催化剂不改平衡",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-equilibrium-shift.svg"
+  },
+  "kp-ionization-equilibrium": {
+    "title": "弱电解质的电离平衡",
+    "caption": "弱电解质部分电离、存在平衡；Ka 只随温度变化；稀释时电离度增大；同离子效应抑制电离",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-ionization-equilibrium.svg"
+  },
+  "kp-water-ph": {
+    "title": "水的电离与溶液的 pH",
+    "caption": "Kw = c(H⁺)·c(OH⁻)，只随温度升高而增大；pH = −lg c(H⁺)；酸抑制水电离，盐类水解促进水电离",
+    "accent": "#2F8F8A",
+    "file": "/diagrams/kp-water-ph.svg"
+  },
+  "kp-salt-hydrolysis": {
+    "title": "盐类的水解及应用",
+    "caption": "有弱才水解、越弱越水解、谁强显谁性、同强显中性；Kh = Kw / Ka；三大守恒：电荷、物料、质子",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-salt-hydrolysis.svg"
+  },
+  "kp-precipitation-equilibrium": {
+    "title": "沉淀溶解平衡与 Ksp",
+    "caption": "Qc > Ksp 生成沉淀；Qc = Ksp 平衡；Qc < Ksp 不饱和；同离子效应使溶解度减小；沉淀向更难溶方向转化",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-precipitation-equilibrium.svg"
+  },
+  "kp-neutralization-titration": {
+    "title": "酸碱中和滴定及误差分析",
+    "caption": "酸式滴定管盛酸/强氧化性溶液，碱式盛碱；指示剂选酚酞或甲基橙；c待 = c标·V标 / V待，误差看 V标",
+    "accent": "#E0705A",
+    "file": "/diagrams/kp-neutralization-titration.svg"
+  },
+  "kp-galvanic-cell": {
+    "title": "原电池与化学电源",
+    "caption": "负极失电子（氧化）、正极得电子（还原）；电子由负极经外电路流向正极；阳离子移向正极，阴离子移向负极",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-galvanic-cell.svg"
+  },
+  "kp-electrolysis": {
+    "title": "电解池与金属腐蚀防护",
+    "caption": "阳极接正极（氧化）：活性电极先失电子；阴极接负极（还原）：阳离子得电子；离子交换膜分隔阴阳极",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-electrolysis.svg"
+  },
+  "kp-electron-config": {
+    "title": "能层、能级、电子排布式与轨道表示式",
+    "caption": "构造原理：1s→2s→2p→3s→3p→4s→3d→4p…；每轨道最多 2 个自旋相反电子；Cr、Cu 半满/全满更稳定",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-electron-config.svg"
+  },
+  "kp-periodic-properties": {
+    "title": "电离能、电负性与周期律深化",
+    "caption": "第一电离能：同周期总体增大，但 IIA>IIIA、VA>VIA（半满/全满）；电负性 F 最大；简单离子半径看层、核、电子数",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-periodic-properties.svg"
+  },
+  "kp-vsepr-hybridization": {
+    "title": "VSEPR 模型、杂化轨道与分子空间结构",
+    "caption": "价层电子对数 = σ 键电子对数 + 孤电子对数；2→sp、3→sp²、4→sp³；孤对斥力 > 双键/三键 > 单键",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-vsepr-hybridization.svg"
+  },
+  "kp-molecular-polarity": {
+    "title": "分子极性、分子间作用力与氢键",
+    "caption": "极性键是否形成极性分子看空间对称；氢键（N/O/F—H…N/O/F）使熔沸点反常升高（H2O>H2S、HF>HCl）",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-molecular-polarity.svg"
+  },
+  "kp-coordination": {
+    "title": "配位键与配合物",
+    "caption": "一方提供孤电子对、另一方提供空轨道；内界稳定、外界可电离；[Cu(NH3)4]²⁺ 深蓝、[Fe(SCN)]²⁺ 红、[FeF6]³⁻ 无色",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-coordination.svg"
+  },
+  "kp-crystal-types": {
+    "title": "晶体类型与常见晶体性质",
+    "caption": "分子晶体（分子间作用力）< 离子晶体（离子键）< 共价晶体（共价键）；金属晶体有自由电子，能导电",
+    "accent": "#2F8F8A",
+    "file": "/diagrams/kp-crystal-types.svg"
+  },
+  "kp-unit-cell": {
+    "title": "晶胞结构与晶体密度计算",
+    "caption": "均摊法：顶点 1/8、棱 1/4、面 1/2、体内 1；ρ = Z·M / (NA·a³)，注意 nm = 10⁻⁷ cm、pm = 10⁻¹⁰ cm",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-unit-cell.svg"
+  },
+  "kp-crystal-structure-detail": {
+    "title": "典型晶体结构：NaCl、金刚石、石墨与干冰",
+    "caption": "NaCl 配位数 6；金刚石 sp³、配位数 4；石墨层内 sp² + 大 π 键、层间范德华力，能导电；干冰是分子晶体",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-crystal-structure-detail.svg"
+  },
+  "kp-organic-structure": {
+    "title": "有机物的分类、命名与同分异构",
+    "caption": "官能团决定性质；命名：最长主链、离支链近端编号、位次最小；同分异构：碳链、位置、官能团、顺反、手性",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-organic-structure.svg"
+  },
+  "kp-organic-research": {
+    "title": "研究有机物的一般方法：分离提纯与波谱",
+    "caption": "质谱测相对分子质量；红外看官能团；核磁共振氢谱看等效氢种类与面积比；X 射线衍射测空间结构",
+    "accent": "#2F8F8A",
+    "file": "/diagrams/kp-organic-research.svg"
+  },
+  "kp-alkane": {
+    "title": "烷烃的结构与性质",
+    "caption": "碳原子 sp³ 杂化、四面体、单键可旋转；化学性质稳定，光照下发生取代；随碳数增多熔沸点升高",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-alkane.svg"
+  },
+  "kp-alkene": {
+    "title": "烯烃与二烯烃：碳碳双键的性质",
+    "caption": "C=C 含 1 个 σ 键 + 1 个 π 键（π 键易断）；加成（Br2、H2、HX、H2O）、加聚、氧化；注意顺反异构",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-alkene.svg"
+  },
+  "kp-alkyne": {
+    "title": "炔烃与乙炔的制备、性质",
+    "caption": "C≡C 为直线形（sp 杂化）；CaC2 + 2H2O → Ca(OH)2 + C2H2↑；用饱和食盐水减缓反应、CuSO4 溶液除 H2S/PH3",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-alkyne.svg"
+  },
+  "kp-aromatic": {
+    "title": "芳香烃：苯的结构与性质",
+    "caption": "苯为平面正六边形，6 个 p 电子形成大 π 键；易取代（溴代 FeBr3、硝化浓硫酸/浓硝酸加热）难加成；甲苯侧链可被氧化",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-aromatic.svg"
+  },
+  "kp-haloalkane": {
+    "title": "卤代烃：水解与消去，有机物转化的桥梁",
+    "caption": "水解：NaOH 水溶液、加热，生成醇；消去：NaOH 醇溶液、加热，生成烯；检验卤素先水解、再加稀 HNO3 酸化、加 AgNO3",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-haloalkane.svg"
+  },
+  "kp-alcohol-phenol": {
+    "title": "醇与酚：羟基的不同“性格”",
+    "caption": "醇：与 Na 置换、消去成烯、催化氧化成醛/酮、酯化；酚：弱酸性、苯环邻对位取代、FeCl3 显紫色、易氧化",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-alcohol-phenol.svg"
+  },
+  "kp-aldehyde-ketone": {
+    "title": "醛与酮：醛基的氧化与还原",
+    "caption": "醛基可被银氨溶液（银镜）、新制 Cu(OH)2（砖红 Cu2O）氧化，也能被 H2 还原为醇；甲醛相当于含两个醛基",
+    "accent": "#D4932A",
+    "file": "/diagrams/kp-aldehyde-ketone.svg"
+  },
+  "kp-carboxylic-acid": {
+    "title": "羧酸、酯与油脂",
+    "caption": "羧酸酸性强于碳酸；酯化：酸脱羟基、醇脱氢（浓硫酸催化可逆）；酯水解：酸性可逆、碱性皂化不可逆",
+    "accent": "#E0705A",
+    "file": "/diagrams/kp-carboxylic-acid.svg"
+  },
+  "kp-bio-macromolecule": {
+    "title": "糖类、蛋白质与核酸",
+    "caption": "单糖（葡萄糖/果糖）→ 二糖（蔗糖/麦芽糖）→ 多糖（淀粉/纤维素）；蛋白质由氨基酸脱水缩合，盐析可逆、变性不可逆",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-bio-macromolecule.svg"
+  },
+  "kp-polymer": {
+    "title": "合成高分子：加聚与缩聚",
+    "caption": "加聚：单体含 C=C/C≡C，产物只有高聚物；缩聚：单体含双官能团，产物为高聚物 + 小分子；找单体看主链与官能团",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-polymer.svg"
+  },
+  "kp-organic-synthesis": {
+    "title": "有机合成路线的设计与分析：转化网络与逆合成",
+    "caption": "官能团转化：烯 ↔ 卤代烃 ↔ 醇 → 醛 → 酸 → 酯；逆合成从目标倒推；注意保护基、反应条件与信息迁移",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-organic-synthesis.svg"
+  },
+  "kp-organic-spectroscopy": {
+    "title": "有机结构推断与波谱综合",
+    "caption": "综合推断四看：分子式算不饱和度 → 红外定官能团 → 核磁定氢的种类与数目 → 反应条件定反应类型",
+    "accent": "#2F8F8A",
+    "file": "/diagrams/kp-organic-spectroscopy.svg"
+  },
+  "kp-inorganic-comp": {
+    "title": "无机元素化合物综合：价—类二维图与框图推断",
+    "caption": "同种元素按化合价与类别建二维转化图；抓特征颜色、沉淀、气体与特殊反应；框图推断先找“题眼”",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-inorganic-comp.svg"
+  },
+  "kp-industrial-process": {
+    "title": "化学工艺流程题：通用思路与高频设问",
+    "caption": "原料→预处理→浸出→除杂→产品；看到 Ksp 想沉淀与 pH，看到 H2O2/KMnO4 想氧化还原，看到“循环”找母液",
+    "accent": "#2F8F8A",
+    "file": "/diagrams/kp-industrial-process.svg"
+  },
+  "kp-experiment-apparatus": {
+    "title": "化学实验基本操作、仪器与装置",
+    "caption": "发生→净化（饱和食盐水、浓硫酸、CuSO4）→干燥→收集/反应→尾气处理；防倒吸；操作先后：先查气密性、再装药、后加热",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-experiment-apparatus.svg"
+  },
+  "kp-experiment-design": {
+    "title": "实验方案设计与探究：控制变量与证据链",
+    "caption": "目的→假设→设计（对照/空白/控制变量）→操作→现象→结论→评价；验证性实验先排除干扰；定量看测定原理与误差",
+    "accent": "#E0705A",
+    "file": "/diagrams/kp-experiment-design.svg"
+  },
+  "kp-experiment-data": {
+    "title": "实验数据处理、滴定计算与误差分析",
+    "caption": "平行实验取平均、离群数据舍弃；关系式法找物质的量之比；误差分析盯 V标、指示剂与终点判断",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-experiment-data.svg"
+  },
+  "kp-reaction-principle-comp": {
+    "title": "化学反应原理综合：热、速、平、电",
+    "caption": "盖斯定律求 ΔH → 速率与图像 → 三段式求转化率与 Kp → Q/K 判方向 → 电极反应式；图像先定轴、再看拐点",
+    "accent": "#7462D0",
+    "file": "/diagrams/kp-reaction-principle-comp.svg"
+  },
+  "kp-aqueous-equilibrium-comp": {
+    "title": "水溶液中的离子平衡综合与图像",
+    "caption": "分布系数 δ–pH：交点看 pKa；滴定曲线：起点、半等当点（pH=pKa）、等当点、突跃；比较浓度用三大守恒",
+    "accent": "#3F7FB5",
+    "file": "/diagrams/kp-aqueous-equilibrium-comp.svg"
+  },
+  "kp-exam-strategy": {
+    "title": "规范答题与化学应考策略",
+    "caption": "化学用语规范（化学式/电子式/结构简式/方程式/条件/箭头）；文字题“因为……所以……”；先拿满基础分",
+    "accent": "#3E9B6D",
+    "file": "/diagrams/kp-exam-strategy.svg"
+  }
+}

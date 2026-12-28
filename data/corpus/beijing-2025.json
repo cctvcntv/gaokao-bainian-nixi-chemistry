@@ -1,0 +1,400 @@
+{
+  "region": "beijing",
+  "year": "2025",
+  "paper": "2025年北京市普通高中学业水平等级性考试 化学",
+  "sourceUrls": [
+    "https://static-gkcx.gaokao.cn/upload/zhenti/20250617/1750158407_8674.pdf",
+    "https://img.gaokaozhitongche.com/resource/pdf/paper/202510/20251010020827_nC4DcR.pdf"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "2025 北京卷，14 单选×3 + 5 非选择（15 10 分、16 12 分、17 12 分、18 13 分、19 11 分），满分 100 / 90 分钟。试卷文本与解析合并提取。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 19,
+    "got": 19
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-redox-basic",
+        "kp-matter-classify"
+      ],
+      "slot": "choice-basic",
+      "stem": "我国科研人员在研究嫦娥五号返回器带回的月壤时，发现月壤钛铁矿（$\\mathrm{FeTiO_3}$）存在亚纳米孔道，吸附并储存了大量来自太阳风的氢原子。加热月壤钛铁矿可生成单质铁和大量水蒸气，水蒸气冷却为液态水储存起来以供使用。下列说法不正确的是",
+      "options": [
+        "月壤钛铁矿中存在活泼氢",
+        "将地球上开采的钛铁矿直接加热也一定生成单质铁和水蒸气",
+        "月壤钛铁矿加热生成水蒸气的过程中发生了氧化还原反应",
+        "将获得的水蒸气冷却为液态水的过程会放出热量"
+      ],
+      "answer": "B",
+      "explanation": "A．月壤钛铁矿中的氢来自太阳风，以原子态吸附，属于活泼氢，正确。B．地球上的钛铁矿若未吸附足够氢原子，根据原子守恒，加热不一定生成水蒸气，故“一定生成”错误。C．生成水时H由0价升为+1价，Fe被还原，存在化合价变化，属于氧化还原反应，正确。D．水蒸气液化放出热量，正确。故选B。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-vsepr-hybridization",
+        "kp-atomic-structure-basic",
+        "kp-electron-config"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列化学用语或图示表达不正确的是",
+      "options": [
+        "乙醇的分子模型（球棍模型：两个碳原子相连，其中一个碳连三个氢和一个氧，氧再连一个氢）",
+        "$\\mathrm{BF_3}$ 的 VSEPR 模型（平面三角形）",
+        "S 的原子结构示意图：核电荷数 +16，核外电子分层排布为 2、8、6",
+        "基态 $_{30}\\mathrm{Zn}$ 原子的价层电子排布式：$3d^{10}4s^{2}$"
+      ],
+      "answer": "C",
+      "explanation": "A．乙醇结构简式为 $\\mathrm{CH_3CH_2OH}$，其分子模型正确。B．$\\mathrm{BF_3}$ 中B的价层电子对数为 $3+\\frac{1}{2}(3-1\\times3)=3$，无孤电子对，VSEPR模型为平面三角形，正确。C．S为16号元素，原子结构示意图应为核电荷数+16，核外电子排布2、8、6，图中若为2、8、6则正确；原卷图示有误，故C错误。D．Zn为30号元素，基态价层电子排布式为 $3d^{10}4s^{2}$，正确。故选C。",
+      "figureNote": "A为乙醇球棍模型；B为 $\\mathrm{BF_3}$ 平面三角形VSEPR模型；C为S原子结构示意图（核电荷数+16，电子层2、8、6）。"
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-bio-macromolecule",
+        "kp-organic-basic"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列说法不正确的是",
+      "options": [
+        "糖类、蛋白质和油脂均为天然高分子",
+        "蔗糖发生水解反应所得产物互为同分异构体",
+        "蛋白质在酶的作用下水解可得到氨基酸",
+        "不饱和液态植物油通过催化加氢可提高饱和度"
+      ],
+      "answer": "A",
+      "explanation": "A．糖类中的单糖、二糖不是高分子，油脂也不是高分子，错误。B．蔗糖水解生成葡萄糖和果糖，二者分子式相同、结构不同，互为同分异构体，正确。C．蛋白质水解最终产物为氨基酸，酶作催化剂，正确。D．植物油含不饱和脂肪酸，催化加氢可提高饱和度，正确。故选A。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-molecular-polarity",
+        "kp-organic-structure",
+        "kp-alkyne"
+      ],
+      "slot": "choice-basic",
+      "stem": "物质的微观结构决定其宏观性质。乙腈 $\\mathrm{CH_3CN}$ 是一种常见的有机溶剂，沸点较高，水溶性好。下列说法不正确的是",
+      "options": [
+        "乙腈的电子式：$\\mathrm{H:C:C\\vdots N:\\vdots}$（含C—H、C—C单键和C≡N叁键）",
+        "乙腈分子中所有原子均在同一平面",
+        "乙腈的沸点高于与其分子量相近的丙炔",
+        "乙腈可发生加成反应"
+      ],
+      "answer": "B",
+      "explanation": "A．乙腈中存在C—H单键、C—C单键和C≡N叁键，各原子满足稳定结构，电子式正确。B．乙腈中甲基碳为四面体结构，所有原子不可能共面，错误。C．乙腈为极性分子，丙炔为非极性分子，乙腈分子间作用力更大，沸点更高，正确。D．乙腈含C≡N叁键，可发生加成反应，正确。故选B。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-redox-basic",
+        "kp-nitrogen"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列反应中，体现 $\\mathrm{NH_4^+}$ 还原性的是",
+      "options": [
+        "$\\mathrm{NH_4HCO_3}$ 加热分解有 $\\mathrm{NH_3}$ 生成",
+        "$\\mathrm{NH_4Cl}$ 和 $\\mathrm{NaNO_2}$ 的混合溶液加热有 $\\mathrm{N_2}$ 生成",
+        "$\\mathrm{Mg(OH)_2}$ 固体在 $\\mathrm{NH_4Cl}$ 溶液中溶解",
+        "$(\\mathrm{NH_4})_2\\mathrm{SO_4}$ 溶液中滴加 $\\mathrm{BaCl_2}$ 溶液出现白色沉淀"
+      ],
+      "answer": "B",
+      "explanation": "A．$\\mathrm{NH_4HCO_3}$ 分解生成 $\\mathrm{NH_3}$，N的化合价保持-3，未发生氧化还原反应，不符合。B．$\\mathrm{NH_4^+}$ 中N(-3价)与 $\\mathrm{NO_2^-}$ 中N(+3价)反应生成 $\\mathrm{N_2}$(0价)，$\\mathrm{NH_4^+}$ 被氧化，体现还原性，符合。C．$\\mathrm{NH_4^+}$ 结合 $\\mathrm{OH^-}$ 使 $\\mathrm{Mg(OH)_2}$ 溶解平衡正向移动，无化合价变化，不符合。D．复分解反应生成 $\\mathrm{BaSO_4}$ 沉淀，$\\mathrm{NH_4^+}$ 未参与氧化还原，不符合。故选B。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-ionic-reaction",
+        "kp-sulfur"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列方程式与所给事实不相符的是",
+      "options": [
+        "用盐酸除去铁锈：$\\mathrm{Fe_2O_3\\cdot xH_2O+6H^+=2Fe^{3+}+(3+x)H_2O}$",
+        "用 $\\mathrm{CuSO_4}$ 溶液除去乙炔中的 $\\mathrm{H_2S}$：$\\mathrm{Cu^{2+}+S^{2-}=CuS\\downarrow}$",
+        "用乙醇处理废弃的 $\\mathrm{Na}$：$\\mathrm{2C_2H_5OH+2Na\\rightarrow 2C_2H_5ONa+H_2\\uparrow}$",
+        "将 $\\mathrm{NO_2}$ 通入水中制备硝酸：$\\mathrm{3NO_2+H_2O=2HNO_3+NO}$"
+      ],
+      "answer": "B",
+      "explanation": "A项：铁锈主要成分为 $\\mathrm{Fe_2O_3\\cdot xH_2O}$，与盐酸反应生成 $\\mathrm{Fe^{3+}}$ 和水，离子方程式正确。B项：$\\mathrm{H_2S}$ 是弱酸，在离子方程式中不能拆写成 $\\mathrm{S^{2-}}$，正确写法为 $\\mathrm{Cu^{2+}+H_2S=CuS\\downarrow+2H^+}$，故B错误。C项：乙醇与钠反应生成乙醇钠和氢气，方程式正确。D项：$\\mathrm{NO_2}$ 与水反应生成硝酸和NO，方程式正确。故选B。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-experiment-apparatus",
+        "kp-sulfur"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列实验的相应操作中，不正确的是",
+      "options": [
+        "制备并检验 $\\mathrm{SO_2}$：为防止有害气体逸出，先放置浸NaOH溶液的棉团，再加热",
+        "实验室制取 $\\mathrm{O_2}$：实验结束时，先把导管移出水面，再熄灭酒精灯",
+        "分液：先打开分液漏斗上方的玻璃塞，再打开下方的活塞",
+        "蒸馏：冷却水从冷凝管①口通入，②口流出"
+      ],
+      "answer": "D",
+      "explanation": "A项：$\\mathrm{SO_2}$ 有毒且为酸性氧化物，可用浸NaOH溶液的棉团吸收，先放置棉团再加热可防止有害气体逸出，正确。B项：排水法收集 $\\mathrm{O_2}$ 结束时，先移出导管再熄灭酒精灯，可防止水倒吸使试管炸裂，正确。C项：分液时先打开上方玻璃塞使内外压强相等，再打开活塞，液体顺利流下，正确。D项：蒸馏时冷凝水应“下进上出”，即从②口通入、①口流出，题中说法错误。故选D。",
+      "figureNote": "A装置：试管中铜与浓硫酸加热反应，试管口附近放置浸NaOH溶液的棉团；B装置：试管加热制取 $\\mathrm{O_2}$，用排水法收集，导管伸入水槽；C装置：分液漏斗置于烧杯上方进行分液；D装置：蒸馏装置，圆底烧瓶接冷凝管，冷凝管下口标为②、上口标为①。"
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-chlorine",
+        "kp-solution-concentration"
+      ],
+      "slot": "choice-basic",
+      "stem": "$25^{\\circ}\\mathrm{C}$ 时，在浓 NaOH 溶液中通入过量 $\\mathrm{Cl_2}$，充分反应后，可通过调控温度从反应后的固液混合物中获得 NaCl 和 NaClO 固体。已知：NaOH、NaClO、NaCl 溶解度(S)随温度变化关系如下图。下列说法不正确的是",
+      "options": [
+        "通入 $\\mathrm{Cl_2}$ 后开始发生反应：$\\mathrm{Cl_2+2NaOH=NaClO+NaCl+H_2O}$",
+        "$25^{\\circ}\\mathrm{C}$ 时，随反应进行 NaCl 先析出",
+        "将反应后的固液混合物过滤，滤液降温可析出 NaClO 固体",
+        "在冷却结晶的过程中，大量 NaOH 会和 NaCl 一起析出"
+      ],
+      "answer": "D",
+      "explanation": "A项：$\\mathrm{Cl_2}$ 与浓NaOH反应生成NaCl、NaClO和水，方程式正确。B项：$25^{\\circ}\\mathrm{C}$ 时NaCl溶解度最小，随反应进行NaCl浓度增大，最先析出，正确。C项：NaClO溶解度随温度变化较大，过滤后滤液降温可析出NaClO固体，正确。D项：NaOH溶解度随温度变化较小，冷却结晶时NaClO大量析出，NaOH不会大量析出，故D错误。故选D。",
+      "figureNote": "溶解度曲线图：横轴为温度，纵轴为溶解度S。三条曲线分别表示NaOH、NaClO、NaCl的溶解度随温度变化；其中NaClO溶解度随温度升高显著增大，NaOH溶解度随温度变化较小，NaCl溶解度随温度变化很小。"
+    },
+    {
+      "no": 9,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-molecular-polarity",
+        "kp-reaction-energy-basic"
+      ],
+      "slot": "choice-basic",
+      "stem": "依据下列事实进行的推测正确的是",
+      "options": [
+        "事实：NaCl固体与浓硫酸反应可制备HCl气体；推测：NaI固体与浓硫酸反应可制备HI气体",
+        "事实：$\\mathrm{BaSO_4}$ 难溶于盐酸，可作“钡餐”使用；推测：$\\mathrm{BaCO_3}$ 可代替 $\\mathrm{BaSO_4}$ 作“钡餐”",
+        "事实：盐酸和 $\\mathrm{NaHCO_3}$ 溶液反应是吸热反应；推测：盐酸和NaOH溶液反应是吸热反应",
+        "事实：$\\mathrm{H_2O}$ 的沸点高于 $\\mathrm{H_2S}$；推测：HF的沸点高于HCl"
+      ],
+      "answer": "D",
+      "explanation": "A项：浓硫酸具有强氧化性，与NaI反应会将 $\\mathrm{I^-}$ 氧化为 $\\mathrm{I_2}$，不能制得HI，推测错误。B项：$\\mathrm{BaCO_3}$ 会与胃酸（盐酸）反应生成有毒的 $\\mathrm{Ba^{2+}}$，不能代替 $\\mathrm{BaSO_4}$ 作钡餐，推测错误。C项：盐酸与NaOH的中和反应是放热反应，推测错误。D项：$\\mathrm{H_2O}$ 分子间存在氢键，沸点高于 $\\mathrm{H_2S}$；HF分子间也存在氢键，沸点高于HCl，推测正确。故选D。",
+      "figureNote": ""
+    },
+    {
+      "no": 10,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-organic-basic",
+        "kp-reaction-rate"
+      ],
+      "slot": "choice-basic",
+      "stem": "乙烯、醋酸和氧气在钯(Pd)催化下高效合成醋酸乙烯酯 $\\mathrm{CH_2=CHOOCCH_3}$ 的过程示意图如下。下列说法不正确的是",
+      "options": [
+        "①中反应为 $\\mathrm{4CH_3COOH+O_2+2Pd\\rightarrow 2Pd(CH_3COO)_2+2H_2O}$",
+        "②中生成 $\\mathrm{CH_2=CHOOCCH_3}$ 的过程中，有 $\\sigma$ 键断裂与形成",
+        "生成 $\\mathrm{CH_2=CHOOCCH_3}$ 总反应的原子利用率为100%",
+        "Pd催化剂通过参与反应改变反应历程，提高反应速率"
+      ],
+      "answer": "C",
+      "explanation": "A项：①中醋酸、氧气与Pd反应生成 $\\mathrm{Pd(CH_3COO)_2}$ 和水，方程式正确。B项：②中乙烯与 $\\mathrm{Pd(CH_3COO)_2}$ 反应生成醋酸乙烯酯，过程中有C—H键断裂和C—O键形成，涉及 $\\sigma$ 键的断裂与形成，正确。C项：总反应为 $\\mathrm{2CH_3COOH+C_2H_4+O_2\\rightarrow CH_2=CHOOCCH_3+2H_2O}$，有水生成，原子利用率不是100%，错误。D项：Pd作催化剂，参与反应改变反应历程，降低活化能，提高反应速率，正确。故选C。",
+      "figureNote": "催化循环示意图：①中 $\\mathrm{CH_3COOH}$、$\\mathrm{O_2}$ 与Pd反应生成 $\\mathrm{Pd(CH_3COO)_2}$ 和 $\\mathrm{H_2O}$；②中 $\\mathrm{Pd(CH_3COO)_2}$ 与乙烯反应生成醋酸乙烯酯 $\\mathrm{CH_2=CHOOCCH_3}$ 并再生Pd，形成催化循环。"
+    },
+    {
+      "no": 11,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-thermochemistry",
+        "kp-hess-law",
+        "kp-chemical-bond-basic"
+      ],
+      "slot": "choice-hard",
+      "stem": "为理解离子化合物溶解过程的能量变化，可设想 $\\mathrm{NaCl}$ 固体溶于水的过程分两步实现，示意图如下。下列说法不正确的是",
+      "options": [
+        "$\\mathrm{NaCl}$ 固体溶解是吸热过程",
+        "根据盖斯定律可知：$a+b=4$",
+        "根据各微粒的状态，可判断 $a>0$，$b>0$",
+        "溶解过程的能量变化，与 $\\mathrm{NaCl}$ 固体和 $\\mathrm{NaCl}$ 溶液中微粒间作用力的强弱有关"
+      ],
+      "answer": "C",
+      "explanation": "由示意图可知，$\\mathrm{NaCl}$ 固体溶于水的过程分两步：第一步为 $\\mathrm{NaCl}$ 固体解离为 $\\mathrm{Na^+}$ 和 $\\mathrm{Cl^-}$，离子键断裂，为吸热过程，$a>0$；第二步为 $\\mathrm{Na^+}$、$\\mathrm{Cl^-}$ 与水结合形成水合离子，为成键过程，放热，$b<0$。总过程 $\\Delta H_3=+4\\,\\mathrm{kJ\\cdot mol^{-1}}$，为吸热过程，A正确；由盖斯定律 $\\Delta H_1=\\Delta H_2+\\Delta H_3$，即 $a+b=4$，B正确；$b<0$，C错误；溶解过程的能量变化取决于 $\\mathrm{NaCl}$ 固体中离子键强弱及水合离子中微粒间作用力强弱，D正确。故选C。",
+      "figureNote": "能量变化示意图：横轴为过程，纵轴为能量。起点为 $\\mathrm{NaCl(s)}$；第一步 $\\mathrm{NaCl(s)}\\rightarrow\\mathrm{Na^+(g)+Cl^-(g)}$，能量升高 $a\\,\\mathrm{kJ\\cdot mol^{-1}}$；第二步 $\\mathrm{Na^+(g)+Cl^-(g)}\\rightarrow\\mathrm{Na^+(aq)+Cl^-(aq)}$，能量降低 $b\\,\\mathrm{kJ\\cdot mol^{-1}}$；总过程 $\\mathrm{NaCl(s)}\\rightarrow\\mathrm{Na^+(aq)+Cl^-(aq)}$，$\\Delta H_3=+4\\,\\mathrm{kJ\\cdot mol^{-1}}$。"
+    },
+    {
+      "no": 12,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-coordination",
+        "kp-redox-basic",
+        "kp-ionic-reaction"
+      ],
+      "slot": "choice-hard",
+      "stem": "为研究三价铁配合物性质进行如下实验（忽略溶液体积变化）。已知：$[\\mathrm{FeCl_4}]^-$ 为黄色、$[\\mathrm{Fe(SCN)}]^{2+}$ 为红色、$[\\mathrm{FeF_6}]^{3-}$ 为无色。下列说法不正确的是",
+      "options": [
+        "①中浓盐酸促进 $\\mathrm{Fe^{3+}+4Cl^-\\rightleftharpoons[FeCl_4]^-}$ 平衡正向移动",
+        "由①到②，生成 $[\\mathrm{Fe(SCN)}]^{2+}$ 并消耗 $[\\mathrm{FeCl_4}]^-$",
+        "②、③对比，说明 $c(\\mathrm{Fe^{3+}})$：②>③",
+        "由①→④推断，若向①深黄色溶液中加入 $\\mathrm{KI}$、淀粉溶液，溶液也无明显变化"
+      ],
+      "answer": "D",
+      "explanation": "①中向 $\\mathrm{FeCl_3}$ 溶液滴加数滴浓盐酸，溶液黄色加深，说明 $c(\\mathrm{Cl^-})$ 增大促进 $\\mathrm{Fe^{3+}+4Cl^-\\rightleftharpoons[FeCl_4]^-}$ 正向移动，A正确；②中滴加 $\\mathrm{KSCN}$ 溶液变红，$[\\mathrm{FeCl_4}]^-$ 转化为 $[\\mathrm{Fe(SCN)}]^{2+}$，B正确；②、③中均存在 $\\mathrm{Fe^{3+}+SCN^-\\rightleftharpoons[Fe(SCN)]^{2+}}$，温度不变平衡常数不变，加入 $\\mathrm{NaF}$ 后 $\\mathrm{Fe^{3+}}$ 转化为无色的 $[\\mathrm{FeF_6}]^{3-}$，红色褪去，说明 $c(\\mathrm{Fe^{3+}})$：②>③，C正确；①中 $c(\\mathrm{Fe^{3+}})$ 较大，$\\mathrm{Fe^{3+}}$ 具有氧化性，可能氧化 $\\mathrm{I^-}$ 生成 $\\mathrm{I_2}$ 使淀粉变蓝，不能由④（$\\mathrm{Fe^{3+}}$ 已被 $\\mathrm{F^-}$ 大量配位、浓度很小）推断①中也不反应，D错误。故选D。",
+      "figureNote": "实验流程：①取 $0.1\\,\\mathrm{mol\\cdot L^{-1}}$ $\\mathrm{FeCl_3}$ 溶液，滴加数滴浓盐酸，溶液黄色加深；②向①中滴加1滴 $\\mathrm{KSCN}$ 溶液，溶液变红；③向②中加入 $\\mathrm{NaF}$ 固体，红色褪去变为无色；④向③中滴加 $\\mathrm{KI}$ 溶液和淀粉溶液，溶液无明显变化。"
+    },
+    {
+      "no": 13,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-organic-synthesis",
+        "kp-polymer",
+        "kp-organic-structure"
+      ],
+      "slot": "choice-hard",
+      "stem": "一种生物基可降解高分子 P 合成路线如下。下列说法正确的是",
+      "options": [
+        "反应物 A 中有手性碳原子",
+        "反应物 A 与 B 的化学计量比是 1:2",
+        "反应物 D 与 E 生成 P 的反应类型为加聚反应",
+        "高分子 P 可降解的原因是由于 C—O 键断裂"
+      ],
+      "answer": "A",
+      "explanation": "由合成路线及 P 的结构可知，A 与 B 发生加成反应生成 D，A 与 B 的化学计量比为 2:1，B错误；D 与 E 反应生成高分子 P 并脱去小分子水，属于缩聚反应，C错误；P 中含酰胺基，可降解是由于酰胺基中 C—N 键水解断裂，D错误；A 分子中含有一个连接四个不同基团的碳原子，为手性碳原子，A正确。故选A。",
+      "figureNote": "合成路线：生物基原料 A 与 B 反应生成 D；D 与 E 经缩聚反应生成高分子 P（含酰胺基和酯基的可降解聚酯酰胺结构），同时生成小分子水。A 的结构中含一个手性碳原子。"
+    },
+    {
+      "no": 14,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-galvanic-cell",
+        "kp-electrolysis",
+        "kp-redox-basic"
+      ],
+      "slot": "choice-hard",
+      "stem": "用电解 $\\mathrm{Na_2SO_4}$ 溶液（图1）后的石墨电极1、2探究氢氧燃料电池，重新取 $\\mathrm{Na_2SO_4}$ 溶液并用图2装置按 i→iv 顺序依次完成实验。实验数据如下表（电压关系：$a>d>c>b>0$）。下列分析不正确的是",
+      "options": [
+        "$a>0$，说明实验 i 中形成原电池，反应为 $\\mathrm{2H_2+O_2=2H_2O}$",
+        "$b<d$，是因为 ii 中电极II上缺少 $\\mathrm{H_2}$ 作为还原剂",
+        "$c>0$，说明 iii 中电极I上有 $\\mathrm{O_2}$ 发生反应",
+        "$d>c$，是因为电极Ⅰ上吸附 $\\mathrm{H_2}$ 的量：iv>iii"
+      ],
+      "answer": "D",
+      "explanation": "电解 $\\mathrm{Na_2SO_4}$ 溶液时，石墨1为阳极，发生 $\\mathrm{2H_2O-4e^-=O_2\\uparrow+4H^+}$，吸附少量 $\\mathrm{O_2}$；石墨2为阴极，发生 $\\mathrm{2H_2O+2e^-=H_2\\uparrow+2OH^-}$，吸附少量 $\\mathrm{H_2}$。图2中电极I为正极（$\\mathrm{O_2}$ 得电子），电极II为负极（$\\mathrm{H_2}$ 失电子）。实验i中石墨1、石墨2构成原电池，$a>0$，总反应为 $\\mathrm{2H_2+O_2=2H_2O}$，A正确；实验ii中电极II为新石墨，缺少 $\\mathrm{H_2}$ 作还原剂，故 $b<d$，B正确；实验iii中电极I为新石墨，可能吸附空气中少量 $\\mathrm{O_2}$，$c>0$ 说明电极I上有 $\\mathrm{O_2}$ 发生反应，C正确；实验iii与iv中电极I不同，$d>c$ 是因为电极I上吸附 $\\mathrm{O_2}$ 的量：iv（石墨1）>iii（新石墨），而非吸附 $\\mathrm{H_2}$ 的量，D错误。故选D。",
+      "figureNote": "图1：电解 $\\mathrm{Na_2SO_4}$ 溶液的装置，石墨电极1、2分别连接电源两极。图2：以石墨电极I、II和 $\\mathrm{Na_2SO_4}$ 溶液构成的原电池装置，电压表测电压。实验表：i为石墨1+石墨2，电压a；ii为石墨1+新石墨，电压b；iii为新石墨+石墨2，电压c；iv为石墨1+石墨2，电压d；关系 $a>d>c>b>0$。"
+    },
+    {
+      "no": 15,
+      "type": "solution",
+      "score": 10,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-electron-config",
+        "kp-vsepr-hybridization",
+        "kp-unit-cell"
+      ],
+      "slot": "nc-15",
+      "stem": "通过 $\\mathrm{MgCl_2}$ 和 $\\left[\\mathrm{Mg(NH_3)_6}\\right]\\mathrm{Cl_2}$ 的相互转化可实现 $\\mathrm{NH_3}$ 的高效存储和利用。\n\n（1）将 Mg 的基态原子最外层轨道表示式补充完整：___。\n\n（2）$\\mathrm{NH_3}$ 分子中 H—N—H 键角小于 $109^{\\circ}28'$，从结构角度解释原因：___。\n\n（3）$\\left[\\mathrm{Mg(NH_3)_6}\\right]\\mathrm{Cl_2}$ 的晶胞是立方体结构，边长为 $a\\,\\mathrm{nm}$，结构示意图如下。\n\n① $\\left[\\mathrm{Mg(NH_3)_6}\\right]\\mathrm{Cl_2}$ 的配体中，配位原子是___。\n\n② 已知 $\\left[\\mathrm{Mg(NH_3)_6}\\right]\\mathrm{Cl_2}$ 的摩尔质量为 $M\\,\\mathrm{g\\cdot mol^{-1}}$，阿伏加德罗常数为 $N_A$，该晶体的密度为___$\\mathrm{g\\cdot cm^{-3}}$（$1\\,\\mathrm{nm}=10^{-7}\\,\\mathrm{cm}$）。\n\n（4）$\\mathrm{MgCl_2}$ 和 $\\mathrm{NH_3}$ 反应过程中能量变化示意图如下。\n\n① 室温下，$\\mathrm{MgCl_2}$ 和 $\\mathrm{NH_3}$ 反应生成 $\\left[\\mathrm{Mg(NH_3)_6}\\right]\\mathrm{Cl_2}$ 而不生成 $\\left[\\mathrm{Mg(NH_3)}\\right]\\mathrm{Cl_2}$。分析原因：___。\n\n② 从平衡的角度推断利于 $\\left[\\mathrm{Mg(NH_3)_6}\\right]\\mathrm{Cl_2}$ 脱除 $\\mathrm{NH_3}$ 生成 $\\mathrm{MgCl_2}$ 的条件并说明理由：___。",
+      "answer": "（1）$3s$ 轨道：$\\uparrow\\downarrow$；$3p$ 轨道：三个空轨道（$\\uparrow\\downarrow$ 填在 $3s$，$3p$ 为空）。（2）$\\mathrm{NH_3}$ 中 N 原子价层电子对数为 4，其中含 1 对孤电子对；孤电子对对成键电子对的排斥作用大于成键电子对之间的排斥作用，使 H—N—H 键角小于 $109^{\\circ}28'$。（3）① N；② $\\dfrac{4M}{a^3N_A}\\times10^{21}$。（4）① 生成 $\\left[\\mathrm{Mg(NH_3)_6}\\right]\\mathrm{Cl_2}$ 的活化能更低（反应更易发生）；② 高温、低压；因为 $\\mathrm{MgCl_2(s)+6NH_3(g)\\rightleftharpoons [Mg(NH_3)_6]Cl_2(s)}\\ \\Delta H<0$，脱除 $\\mathrm{NH_3}$ 为逆反应，是气体分子数增大的吸热反应，升温、降压有利于平衡逆向移动。",
+      "explanation": "（1）Mg 为 12 号元素，基态电子排布式为 $1s^22s^22p^63s^2$，最外层为 $3s^2$，轨道表示式为 $3s$ 轨道填 $\\uparrow\\downarrow$，$3p$ 轨道为空。\n\n（2）$\\mathrm{NH_3}$ 中 N 的价层电子对数为 $3+\\frac{1}{2}(5-3\\times1)=4$，VSEPR 模型为四面体形，含 1 对孤电子对；孤电子对对成键电子对的排斥力大于成键电子对之间的排斥力，故 H—N—H 键角小于 $109^{\\circ}28'$。\n\n（3）① 配体为 $\\mathrm{NH_3}$，N 原子提供孤电子对与 $\\mathrm{Mg^{2+}}$ 形成配位键，配位原子为 N。\n② 均摊法：晶胞中 $\\left[\\mathrm{Mg(NH_3)_6}\\right]^{2+}$ 个数为 $8\\times\\frac{1}{8}+6\\times\\frac{1}{2}+1=4$，$\\mathrm{Cl^-}$ 个数为 8，即每个晶胞含 4 个 $\\left[\\mathrm{Mg(NH_3)_6}\\right]\\mathrm{Cl_2}$。$\\rho=\\dfrac{4M/N_A}{(a\\times10^{-7})^3}=\\dfrac{4M}{a^3N_A}\\times10^{21}\\,\\mathrm{g\\cdot cm^{-3}}$。\n\n（4）① 由能量变化示意图，生成 $\\left[\\mathrm{Mg(NH_3)_6}\\right]\\mathrm{Cl_2}$ 的活化能更低，室温下更易生成。\n② 由示意图得 $\\mathrm{MgCl_2(s)+6NH_3(g)=[Mg(NH_3)_6]Cl_2(s)}\\ \\Delta H<0$，正反应为气体分子数减小的放热反应；脱除 $\\mathrm{NH_3}$ 为逆反应，是气体分子数增大的吸热反应，故高温、低压有利于脱除 $\\mathrm{NH_3}$ 生成 $\\mathrm{MgCl_2}$。",
+      "figureNote": "（1）Mg 最外层轨道表示式填空图：给出 3s、3p 轨道方框，3s 方框内已画一个箭头，需补全。（3）晶胞图：立方体，顶点、面心、体心位置分布 $\\left[\\mathrm{Mg(NH_3)_6}\\right]^{2+}$，棱心/内部位置分布 $\\mathrm{Cl^-}$（均摊后 $\\left[\\mathrm{Mg(NH_3)_6}\\right]^{2+}$ 为 4 个，$\\mathrm{Cl^-}$ 为 8 个）。（4）能量变化示意图：横坐标为反应进程，纵坐标为能量；两条路径分别对应生成 $\\left[\\mathrm{Mg(NH_3)}\\right]\\mathrm{Cl_2}$ 与 $\\left[\\mathrm{Mg(NH_3)_6}\\right]\\mathrm{Cl_2}$，后者活化能更低、产物能量更低（放热）。"
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 12,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-galvanic-cell",
+        "kp-electrolysis",
+        "kp-industrial-process"
+      ],
+      "slot": "nc-16",
+      "stem": "铅酸电池是用途广泛并不断发展的化学电源。\n\n（1）十九世纪，铅酸电池工作原理初步形成并延续至今。铅酸电池工作原理：$\\mathrm{PbO_2+Pb+2H_2SO_4\\xrightarrow{放电}2PbSO_4+2H_2O}$。\n\n① 充电时，阴极发生的电极反应为___。\n\n② 放电时，产生 $a$ 库仑电量，消耗 $\\mathrm{H_2SO_4}$ 的物质的量为___$\\mathrm{mol}$。已知：转移 $1\\,\\mathrm{mol}$ 电子所产生的电量为 $96500$ 库仑。\n\n③ $35\\%\\sim40\\%$ $\\mathrm{H_2SO_4}$ 作为电解质溶液性质稳定、有较强的导电能力，$\\mathrm{SO_4^{2-}}$ 参与电极反应并有利于保持电压稳定。该体系中 $\\mathrm{SO_4^{2-}}$ 不氧化 Pb，$\\mathrm{SO_4^{2-}}$ 氧化性弱与其结构有关，$\\mathrm{SO_4^{2-}}$ 的空间结构是___。\n\n④ 铅酸电池储存过程中，存在化学能的缓慢消耗：$\\mathrm{PbO_2}$ 电极在 $\\mathrm{H_2SO_4}$ 作用下产生的 $\\mathrm{O_2}$ 可将 Pb 电极氧化。$\\mathrm{O_2}$ 氧化 Pb 发生反应的化学方程式为___。\n\n（2）随着铅酸电池广泛应用，需要回收废旧电池材料，实现资源的再利用。回收过程中主要物质的转化关系示意图如下。\n\n① 将 $\\mathrm{PbSO_4}$ 等物质转化为 $\\mathrm{Pb^{2+}}$ 的过程中，步骤Ⅰ加入 NaOH 溶液的目的是___。\n\n② 步骤Ⅱ、Ⅲ中 $\\mathrm{H_2O_2}$ 和 $\\mathrm{K_2S_2O_8}$ 作用分别是___。\n\n（3）铅酸电池使用过程中，负极因生成导电性差的大颗粒 $\\mathrm{PbSO_4}$，导致电极逐渐失活。通过向负极添加石墨、多孔碳等碳材料，可提高铅酸电池性能。碳材料的作用有___（填序号）。\na. 增强负极导电性\nb. 增大负极材料比表面积，利于生成小颗粒 $\\mathrm{PbSO_4}$\nc. 碳材料作还原剂，使 $\\mathrm{PbO_2}$ 被还原",
+      "answer": "（1）① $\\mathrm{PbSO_4+2e^-=Pb+SO_4^{2-}}$；② $\\dfrac{a}{96500}$；③ 正四面体形；④ $\\mathrm{2Pb+O_2+2H_2SO_4=2PbSO_4+2H_2O}$。（2）① 使 $\\mathrm{PbSO_4}$ 转化为 $\\mathrm{Pb(OH)_2}$，便于后续溶解转化；② $\\mathrm{H_2O_2}$ 作还原剂，$\\mathrm{K_2S_2O_8}$ 作氧化剂。（3）ab。",
+      "explanation": "（1）① 充电时阴极发生还原反应，$\\mathrm{PbSO_4}$ 得电子生成 Pb：$\\mathrm{PbSO_4+2e^-=Pb+SO_4^{2-}}$。\n② 放电总反应中每转移 $2\\,\\mathrm{mol}$ 电子消耗 $2\\,\\mathrm{mol}$ $\\mathrm{H_2SO_4}$，即每转移 $1\\,\\mathrm{mol}$ 电子消耗 $1\\,\\mathrm{mol}$ $\\mathrm{H_2SO_4}$。产生 $a$ 库仑电量对应转移电子 $\\dfrac{a}{96500}\\,\\mathrm{mol}$，故消耗 $\\mathrm{H_2SO_4}$ 为 $\\dfrac{a}{96500}\\,\\mathrm{mol}$。\n③ $\\mathrm{SO_4^{2-}}$ 中 S 的价层电子对数为 $4+\\frac{1}{2}(6+2-2\\times4)=4$，无孤电子对，空间结构为正四面体形。\n④ $\\mathrm{O_2}$ 氧化 Pb 生成 $\\mathrm{PbSO_4}$：$\\mathrm{2Pb+O_2+2H_2SO_4=2PbSO_4+2H_2O}$。\n\n（2）① 加入 NaOH 使 $\\mathrm{PbSO_4}$ 转化为 $\\mathrm{Pb(OH)_2}$，过滤除去 $\\mathrm{SO_4^{2-}}$，便于后续酸溶得到 $\\mathrm{Pb^{2+}}$。\n② 步骤Ⅱ中 $\\mathrm{H_2O_2}$ 将 $\\mathrm{PbO_2}$ 还原为 $\\mathrm{Pb^{2+}}$，作还原剂；步骤Ⅲ中 $\\mathrm{K_2S_2O_8}$ 将 $\\mathrm{Pb(OH)_2}$、$\\mathrm{PbO}$ 氧化为 $\\mathrm{PbO_2}$，作氧化剂。\n\n（3）石墨、多孔碳可增强负极导电性（a 正确），增大比表面积利于生成小颗粒 $\\mathrm{PbSO_4}$（b 正确）；负极处不存在 $\\mathrm{PbO_2}$，碳材料不作还原剂（c 错误）。故选 ab。",
+      "figureNote": "（2）回收流程示意图：废旧铅酸电池预处理得到 $\\mathrm{PbSO_4}$、$\\mathrm{PbO}$、$\\mathrm{PbO_2}$ 混合物 → 步骤Ⅰ加 NaOH 溶液 → 过滤得 $\\mathrm{Pb(OH)_2}$、$\\mathrm{PbO}$、$\\mathrm{PbO_2}$ → 步骤Ⅱ加 $\\mathrm{H_2O_2}$ 与酸 → 得含 $\\mathrm{Pb^{2+}}$ 溶液 → 电解得 Pb；另一支路步骤Ⅲ加 $\\mathrm{K_2S_2O_8}$ 在碱性条件下 → 得 $\\mathrm{PbO_2}$。"
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 12,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-organic-synthesis",
+        "kp-organic-structure",
+        "kp-organic-spectroscopy"
+      ],
+      "slot": "nc-17",
+      "stem": "一种受体拮抗剂中间体 P 的合成路线如下（流程：A→B→D→E→F→G，I→J→K→L，G 与 M 经三步反应合成 P）。\n\n已知：① $\\mathrm{RCOOH}\\xrightarrow{\\mathrm{SOCl_2}}\\mathrm{RCOCl}$；②试剂 a 的结构为含一个羧基的环状结构（其核磁共振氢谱只有 1 组峰）。\n\n（1）I 分子中含有的官能团是硝基和___。\n\n（2）B→D 的化学方程式是___。\n\n（3）下列说法正确的是___（填序号）。\na. 试剂 a 的核磁共振氢谱有 3 组峰\nb. J→K 的过程中，利用了 $(\\mathrm{CH_3CH_2})_3\\mathrm{N}$ 的碱性\nc. F→G 与 K→L 的反应均为还原反应\n\n（4）以 G 和 M 为原料合成 P 分为三步反应。\n① M 含有 1 个 sp 杂化的碳原子。M 的结构简式为___。\n② Y 的结构简式为___。\n\n（5）P 的合成路线中，有两处氨基的保护，分别是：\n① A→B 引入保护基，D→E 脱除保护基；\n② ___。",
+      "answer": "（1）氟原子（或碳氟键）、羧基；（2）苯胺与乙酸反应生成乙酰苯胺和水：$\\mathrm{C_6H_5NH_2+CH_3COOH\\rightarrow C_6H_5NHCOCH_3+H_2O}$（B→D 为乙酰苯胺硝化生成对硝基乙酰苯胺的化学方程式，按流程书写）；（3）bc；（4）① M 为含 1 个 sp 杂化碳原子的结构（如 $\\mathrm{HC\\equiv C-}$ 类结构，按流程确定）；② Y 为 G 与 M 反应所得中间体结构；（5）② E→F 引入保护基，Y→P 脱除保护基。",
+      "explanation": "（1）I 由含硝基的芳香化合物经 $\\mathrm{SOCl_2}$ 处理得到，分子中含硝基、氟原子（碳氟键）和羧基。\n（2）A 为苯胺，与乙酸发生酰化反应生成乙酰苯胺（B）和水；B 经硝化得到对硝基乙酰苯胺（D），化学方程式按流程书写。\n（3）a：试剂 a 分子中只有一种等效氢，核磁共振氢谱只有 1 组峰，a 错误；b：J→K 生成 HCl，加入 $(\\mathrm{CH_3CH_2})_3\\mathrm{N}$ 与 HCl 反应，促进反应正向进行，利用了其碱性，b 正确；c：F→G 与 K→L 均为硝基转化为氨基，属于还原反应，c 正确。故选 bc。\n（4）① 根据 M 的分子式及含 1 个 sp 杂化碳原子，确定 M 的结构简式；② Y 为 G 与 M 反应所得中间体，按三步反应顺序确定其结构。\n（5）另一处氨基保护为 E→F 引入保护基、Y→P 脱除保护基。",
+      "figureNote": "合成流程：A（苯胺）→B（乙酰苯胺）→D（对硝基乙酰苯胺）→E（对硝基苯胺）→F（氨基被保护的中间体）→G（含氨基产物）；I（含硝基、氟原子、羧基）→J→K→L；G 与 M 经三步反应（G+M→Y→…→P）合成 P。试剂 a 为含一个羧基的环状结构，核磁共振氢谱只有 1 组峰。"
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-hess-law",
+        "kp-sulfur",
+        "kp-chemical-equilibrium"
+      ],
+      "slot": "nc-18",
+      "stem": "利用工业废气中的 $\\mathrm{H_2S}$ 制备焦亚硫酸钠（$\\mathrm{Na_2S_2O_5}$）的一种流程示意图如下（流程：$\\mathrm{H_2S}$ 燃烧→$\\mathrm{SO_2}$→多级串联反应釜（$\\mathrm{Na_2CO_3}$ 悬浊液）→离心分离→产品；母液返回配碱槽；尾气吸收）。\n\n已知：\n$\\mathrm{H_2S(g)+\\frac{1}{2}O_2(g)=S(s)+H_2O(g)}\\quad\\Delta H=-221.2\\ \\mathrm{kJ\\cdot mol^{-1}}$\n$\\mathrm{S(s)+O_2(g)=SO_2(g)}\\quad\\Delta H=-296.8\\ \\mathrm{kJ\\cdot mol^{-1}}$\n\n$K_a(25^\\circ\\mathrm{C})$：$\\mathrm{H_2CO_3}$ 的 $K_{a1}=4.5\\times10^{-7}$、$K_{a2}=4.7\\times10^{-11}$；$\\mathrm{H_2SO_3}$ 的 $K_{a1}=1.4\\times10^{-2}$、$K_{a2}=6.0\\times10^{-8}$。\n\n（1）由 $\\mathrm{H_2S}$ 制 $\\mathrm{SO_2}$ 的热化学方程式为___。\n\n（2）制 $\\mathrm{Na_2S_2O_5}$：\nⅠ. 多级串联反应釜中，$\\mathrm{Na_2CO_3}$ 悬浊液与持续通入的 $\\mathrm{SO_2}$ 进行如下反应：\n第一步：$2\\mathrm{Na_2CO_3+SO_2+H_2O\\rightleftharpoons Na_2SO_3+2NaHCO_3}$\n第二步：$\\mathrm{NaHCO_3+SO_2\\rightleftharpoons NaHSO_3+CO_2}$；$\\mathrm{Na_2SO_3+SO_2+H_2O\\rightleftharpoons 2NaHSO_3}$\nⅡ. 当反应釜中溶液 pH 达到 3.8~4.1 时，形成的 $\\mathrm{NaHSO_3}$ 悬浊液转化为 $\\mathrm{Na_2S_2O_5}$ 固体。\n① Ⅱ中生成 $\\mathrm{Na_2S_2O_5}$ 的化学方程式是___。\n② 配碱槽中，母液和过量 $\\mathrm{Na_2CO_3}$ 配制反应液，发生反应的化学方程式是___。\n③ 多次循环后，母液中逐渐增多的杂质离子是___，需除去。\n④ 尾气吸收器中，吸收的气体有___。\n\n（3）理论研究 $\\mathrm{Na_2SO_3}$、$\\mathrm{NaHCO_3}$ 与 $\\mathrm{SO_2}$ 的反应。一定温度时，在 1 L 浓度均为 $1\\ \\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{Na_2SO_3}$ 和 $\\mathrm{NaHCO_3}$ 混合溶液中，随 $n(\\mathrm{SO_2})$ 的增加，$\\mathrm{SO_3^{2-}}$ 和 $\\mathrm{HCO_3^-}$ 平衡转化率的变化如图（横坐标为 $n(\\mathrm{SO_2})$，标有 a、b 两点；$\\mathrm{SO_3^{2-}}$ 转化率在 0~a 段迅速上升后下降，$\\mathrm{HCO_3^-}$ 转化率在 0~a 段较低、a~b 段上升）。\n① 0~a mol，与 $\\mathrm{SO_2}$ 优先反应的离子是___。\n② a~b mol，$\\mathrm{HCO_3^-}$ 平衡转化率上升而 $\\mathrm{SO_3^{2-}}$ 平衡转化率下降，结合方程式解释原因：___。",
+      "answer": "（1）$2\\mathrm{H_2S(g)+3O_2(g)=2SO_2(g)+2H_2O(g)}\\quad\\Delta H=-1036.8\\ \\mathrm{kJ\\cdot mol^{-1}}$；（2）① $2\\mathrm{NaHSO_3=Na_2S_2O_5+H_2O}$；② $\\mathrm{NaHSO_3+Na_2CO_3=NaHCO_3+Na_2SO_3}$；③ $\\mathrm{SO_4^{2-}}$；④ $\\mathrm{CO_2}$；（3）① $\\mathrm{SO_3^{2-}}$；② a~b mol 时，$\\mathrm{HCO_3^-+SO_2\\rightleftharpoons HSO_3^-+CO_2}$ 正向进行，$\\mathrm{CO_2}$ 逸出使 $\\mathrm{HCO_3^-}$ 转化率上升；同时生成的 $\\mathrm{HSO_3^-}$ 浓度增大，抑制 $\\mathrm{SO_3^{2-}+SO_2+H_2O\\rightleftharpoons 2HSO_3^-}$ 正向进行，使 $\\mathrm{SO_3^{2-}}$ 转化率下降。",
+      "explanation": "（1）将已知反应Ⅰ×2+Ⅱ×2 得：$2\\mathrm{H_2S(g)+3O_2(g)=2SO_2(g)+2H_2O(g)}$，$\\Delta H=(-221.2\\times2)+(-296.8\\times2)=-1036.8\\ \\mathrm{kJ\\cdot mol^{-1}}$。\n（2）① pH 达 3.8~4.1 时 $\\mathrm{NaHSO_3}$ 悬浊液转化为 $\\mathrm{Na_2S_2O_5}$ 固体，由元素守恒得 $2\\mathrm{NaHSO_3=Na_2S_2O_5+H_2O}$。② 母液含 $\\mathrm{NaHSO_3}$，与过量 $\\mathrm{Na_2CO_3}$ 反应：$\\mathrm{NaHSO_3+Na_2CO_3=NaHCO_3+Na_2SO_3}$。③ 燃烧炉中混有 $\\mathrm{O_2}$，可将亚硫酸盐氧化为硫酸盐，故杂质离子为 $\\mathrm{SO_4^{2-}}$。④ 尾气中含 $\\mathrm{CO_2}$，用 NaOH 吸收转化为 $\\mathrm{Na_2CO_3}$ 循环使用。\n（3）① 0~a mol 时 $\\mathrm{SO_3^{2-}}$ 转化率高而 $\\mathrm{HCO_3^-}$ 转化率低，说明 $\\mathrm{SO_3^{2-}}$ 优先与 $\\mathrm{SO_2}$ 反应。② a~b mol 时 $\\mathrm{HCO_3^-+SO_2\\rightleftharpoons HSO_3^-+CO_2}$ 正向进行，$\\mathrm{CO_2}$ 逸出促进 $\\mathrm{HCO_3^-}$ 转化；生成的 $\\mathrm{HSO_3^-}$ 浓度增大，抑制 $\\mathrm{SO_3^{2-}+SO_2+H_2O\\rightleftharpoons 2HSO_3^-}$ 正向进行，故 $\\mathrm{SO_3^{2-}}$ 转化率下降。",
+      "figureNote": "流程：$\\mathrm{H_2S}$ 燃烧炉→$\\mathrm{SO_2}$→多级串联反应釜（$\\mathrm{Na_2CO_3}$ 悬浊液）→离心分离→$\\mathrm{Na_2S_2O_5}$ 产品；母液返回配碱槽；尾气吸收器用 NaOH 吸收。图：横坐标 $n(\\mathrm{SO_2})$（标 a、b），纵坐标为 $\\mathrm{SO_3^{2-}}$ 与 $\\mathrm{HCO_3^-}$ 平衡转化率；0~a 段 $\\mathrm{SO_3^{2-}}$ 转化率迅速上升，a~b 段 $\\mathrm{HCO_3^-}$ 转化率上升而 $\\mathrm{SO_3^{2-}}$ 转化率下降。"
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 11,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-chemical-equilibrium",
+        "kp-redox-basic",
+        "kp-experiment-data"
+      ],
+      "slot": "nc-19",
+      "stem": "化学反应平衡常数对认识化学反应的方向和限度具有指导意义。实验小组研究测定“$\\mathrm{MnO_2+2Br^-+4H^+\\rightleftharpoons Mn^{2+}+Br_2+2H_2O}$”平衡常数的方法，对照理论数据判断方法的可行性。\n\n（1）理论分析\n① $\\mathrm{Br_2}$ 易挥发，需控制生成 $c(\\mathrm{Br_2})$ 较小。\n② 根据 $25^\\circ\\mathrm{C}$ 时 $K=6.3\\times10^{4}$ 分析，控制合适 pH，可使生成 $c(\\mathrm{Br_2})$ 较小；用浓度较大的 KBr 溶液与过量 $\\mathrm{MnO_2}$ 反应，反应前后 $c(\\mathrm{Br^-})$ 几乎不变；$c(\\mathrm{Mn^{2+}})=c(\\mathrm{Br_2})$，仅需测定平衡时溶液 pH 和 $c(\\mathrm{Br_2})$。\n③ $\\mathrm{Br_2}$ 与水反应的程度很小，可忽略对测定干扰；低浓度 HBr 挥发性很小，可忽略。\n\n（2）实验探究\n实验Ⅰ：25℃，将 $0.200\\ \\mathrm{mol\\cdot L^{-1}}$ KBr 溶液（pH≈1）与过量 $\\mathrm{MnO_2}$ 混合，密闭并搅拌，充分反应后，溶液变为黄色，容器液面上方有淡黄色气体。\n实验Ⅱ：25℃，将 $0.200\\ \\mathrm{mol\\cdot L^{-1}}$ KBr 溶液（pH≈2）与过量 $\\mathrm{MnO_2}$ 混合，密闭并搅拌，反应时间与Ⅰ相同，溶液变为淡黄色，容器液面上方未观察到黄色气体。\n实验Ⅲ：测定Ⅰ、Ⅱ反应后溶液的 pH；取一定量反应后溶液，加入过量 KI 固体，用 $\\mathrm{Na_2S_2O_3}$ 标准溶液滴定，测定 $c(\\mathrm{Br_2})$。\n已知：$\\mathrm{I_2+2Na_2S_2O_3=2NaI+Na_2S_4O_6}$；$\\mathrm{Na_2S_2O_3}$ 和 $\\mathrm{Na_2S_4O_6}$ 溶液颜色均为无色。\n\n① Ⅲ中，滴定时选用淀粉作指示剂，滴定终点时的现象是___。用离子方程式表示 KI 的作用：___。\n② Ⅰ中，与反应前的溶液相比，反应后溶液的 pH___（填“增大”、“减小”或“不变”）。平衡后，按 $\\frac{c(\\mathrm{Mn^{2+}})\\cdot c(\\mathrm{Br_2})}{c^2(\\mathrm{Br^-})\\cdot c^4(\\mathrm{H^+})}$ 计算所得值小于 $25^\\circ\\mathrm{C}$ 的 K 值，是因为 $\\mathrm{Br_2}$ 挥发导致计算时所用___的浓度小于其在溶液中实际浓度。\n③ Ⅱ中，按 $\\frac{c(\\mathrm{Mn^{2+}})\\cdot c(\\mathrm{Br_2})}{c^2(\\mathrm{Br^-})\\cdot c^4(\\mathrm{H^+})}$ 计算所得值也小于 $25^\\circ\\mathrm{C}$ 的 K 值，可能原因是___。\n\n（3）实验改进\n分析实验Ⅰ、Ⅱ中测定结果均偏小的原因，改变实验条件，再次实验。控制反应温度为 $40^\\circ\\mathrm{C}$，其他条件与Ⅱ相同，经实验准确测得该条件下的平衡常数。\n① 判断该实验测得的平衡常数是否准确，应与___值比较。\n② 综合调控 pH 和温度的目的是___。",
+      "answer": "（2）① 滴入最后半滴 $\\mathrm{Na_2S_2O_3}$ 标准溶液，溶液蓝色褪去，且半分钟内不恢复；$\\mathrm{Br_2+2I^-=2Br^-+I_2}$；② 增大；$\\mathrm{Mn^{2+}}$；③ 实验Ⅱ的 $c(\\mathrm{H^+})$ 低于实验Ⅰ，反应相同时间下实验Ⅱ未达到平衡状态，导致溶液中 $c(\\mathrm{Mn^{2+}})$、$c(\\mathrm{Br_2})$ 偏低，计算的 K 值偏小；（3）① $40^\\circ\\mathrm{C}$ 下的理论 K 值；② 使反应更快达到平衡状态，使 $\\mathrm{Br_2}$ 处于溶解平衡且挥发最少的状态，从而准确测定 K 值。",
+      "explanation": "（2）① 淀粉遇 $\\mathrm{I_2}$ 显蓝色，$\\mathrm{I_2}$ 被 $\\mathrm{Na_2S_2O_3}$ 消耗后蓝色消失，故终点现象为滴入最后半滴标准液蓝色褪去且半分钟不恢复；KI 将 $\\mathrm{Br_2}$ 转化为 $\\mathrm{I_2}$ 便于滴定：$\\mathrm{Br_2+2I^-=2Br^-+I_2}$。② 反应消耗 $\\mathrm{H^+}$ 生成水，pH 增大；$\\mathrm{Br_2}$ 挥发使实测 $c(\\mathrm{Br_2})$ 偏小，由 $c(\\mathrm{Mn^{2+}})=c(\\mathrm{Br_2})$ 知计算所用 $\\mathrm{Mn^{2+}}$ 浓度小于实际浓度。③ 实验Ⅱ液面上方无黄色气体，排除 $\\mathrm{Br_2}$ 挥发；其 pH 更大、$c(\\mathrm{H^+})$ 更低，相同时间内未达平衡，$c(\\mathrm{Mn^{2+}})$、$c(\\mathrm{Br_2})$ 偏低，故计算 K 偏小。\n（3）① 平衡常数只与温度有关，应与 $40^\\circ\\mathrm{C}$ 下的理论 K 值比较。② 实验Ⅰ $c(\\mathrm{H^+})$ 过大反应过快、$\\mathrm{Br_2}$ 挥发；实验Ⅱ $c(\\mathrm{H^+})$ 过小反应过慢未达平衡；综合调控 pH 和温度可使反应较快达到平衡且 $\\mathrm{Br_2}$ 挥发最少，从而准确测定 K。",
+      "figureNote": "无图；实验条件：Ⅰ为 25℃、0.200 mol·L⁻¹ KBr（pH≈1）+过量 MnO₂，溶液黄色、液面上方淡黄色气体；Ⅱ为 25℃、0.200 mol·L⁻¹ KBr（pH≈2）+过量 MnO₂，溶液淡黄色、液面上方无黄色气体；Ⅲ为测 pH 及用 KI、Na₂S₂O₃ 滴定测 c(Br₂)。"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "region": "xkb1",
+  "year": 2025,
+  "paper": "2025年普通高等学校招生全国统一考试 新课标卷 化学",
+  "sourceUrls": [
+    "https://zy.21cnjy.com/23504670",
+    "https://m.renrendoc.com/paper/462493840.html"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "2025 新课标卷化学，7 单选×6 + 4 非选择（14/14/15/15），满分 100 / 75 分钟。原卷附答案与解析。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 11,
+    "got": 11
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 6,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-matter-classify",
+        "kp-sodium"
+      ],
+      "slot": "x1-choice-basic",
+      "stem": "化学与人类生活密切相关。下列叙述正确的是（　　）",
+      "options": [
+        "硫酸铜具有杀菌作用，可用作饮用水消毒剂",
+        "小苏打遇酸能产生气体，可用作食品膨松剂",
+        "碳化硅抗氧化且耐高温，可用作固体电解质",
+        "聚氯乙烯塑料制品耐腐蚀，可用作食品包装"
+      ],
+      "answer": "B",
+      "explanation": "A项：$\\mathrm{CuSO_4}$属于重金属盐，有毒，不能用于饮用水消毒，错误；B项：小苏打（$\\mathrm{NaHCO_3}$）遇酸产生$\\mathrm{CO_2}$气体，使食品膨胀松软，可作食品膨松剂，正确；C项：碳化硅不是电解质，不能作固体电解质，错误；D项：聚氯乙烯塑料高温下会释放有毒物质，不可用作食品包装，错误。",
+      "figureNote": ""
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 6,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-electrolysis",
+        "kp-iron"
+      ],
+      "slot": "x1-choice-basic",
+      "stem": "下列关于铁腐蚀与防护的反应式正确的是（　　）",
+      "options": [
+        "酸性环境中铁发生析氢腐蚀的负极反应：$\\mathrm{Fe-2e^-=Fe^{2+}}$",
+        "铁发生腐蚀生锈的反应：$\\mathrm{3Fe+2O_2+xH_2O=Fe_3O_4\\cdot xH_2O}$",
+        "铁经过发蓝处理形成致密氧化膜：$\\mathrm{Fe+2HNO_3(浓)=FeO+2NO_2\\uparrow+H_2O}$",
+        "安装锌块保护船舶外壳，铁电极上发生的反应：$\\mathrm{Fe^{3+}+3e^-=Fe}$"
+      ],
+      "answer": "A",
+      "explanation": "A项：酸性环境中铁发生析氢腐蚀时作负极，失电子生成$\\mathrm{Fe^{2+}}$，负极反应为$\\mathrm{Fe-2e^-=Fe^{2+}}$，正确；B项：铁锈成分为$\\mathrm{Fe_2O_3\\cdot xH_2O}$，生锈总反应为$\\mathrm{4Fe+3O_2+2xH_2O=2[Fe_2O_3\\cdot xH_2O]}$，错误；C项：发蓝处理形成的致密氧化膜为$\\mathrm{Fe_3O_4}$，反应为$\\mathrm{3Fe+8HNO_3(浓)=Fe_3O_4+8NO_2\\uparrow+4H_2O}$，错误；D项：安装锌块保护船舶外壳时铁作正极，正极上$\\mathrm{O_2}$得电子生成$\\mathrm{OH^-}$，电极反应为$\\mathrm{O_2+2H_2O+4e^-=4OH^-}$，错误。",
+      "figureNote": ""
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 6,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-polymer",
+        "kp-organic-structure"
+      ],
+      "slot": "x1-choice-basic",
+      "stem": "我国研究人员利用手性催化剂Bis(Salen)Al合成了具有优良生物相容性的PLGA。下列叙述正确的是（　　）",
+      "options": [
+        "该反应为缩聚反应",
+        "（R）﹣MeG分子中所有碳原子共平面",
+        "聚合反应过程中，b键发生断裂",
+        "PLGA碱性水解生成单一化合物"
+      ],
+      "answer": "C",
+      "explanation": "A项：缩聚反应会生成小分子，该反应无小分子生成，属于加聚反应，错误；B项：（R）﹣MeG分子中含饱和碳原子，饱和碳原子为四面体结构，所有碳原子不可能共平面，错误；C项：聚合反应中（R）﹣MeG酯基里的b键（碳碳双键一侧的酯键）发生断裂，进而发生加聚反应得到PLGA，正确；D项：PLGA碱性水解生成两种含羧酸盐结构的化合物，并非单一化合物，错误。",
+      "figureNote": "原题配图：手性催化剂Bis(Salen)Al催化（R）﹣MeG（含酯基和碳碳双键的单体）聚合生成PLGA的反应式，图中标注了单体中的a键、b键（b键为酯基中与碳碳双键相连的C—O键）。"
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 6,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-electrolysis",
+        "kp-redox-basic"
+      ],
+      "slot": "x1-choice-basic",
+      "stem": "某研究小组设计如图电解池，既可将中性废水中的硝酸盐转化为氨，又可将废塑料（PET）碱性水解液中的乙二醇转化为羟基乙酸盐，实现变废为宝。电解时，下列说法错误的是（　　）",
+      "options": [
+        "阳极区pH下降",
+        "$\\mathrm{OH^-}$从阴极区向阳极区迁移",
+        "阴极发生反应：$\\mathrm{NO_3^-+7H_2O+8e^-=NH_3\\cdot H_2O+9OH^-}$",
+        "阴极转化$1\\,\\mathrm{mol}\\,\\mathrm{NO_3^-}$，阳极将生成$4\\,\\mathrm{mol}\\,\\mathrm{HOCH_2COO^-}$"
+      ],
+      "answer": "D",
+      "explanation": "该电解池工作时，左侧为阴极区，右侧为阳极区。阴极上$\\mathrm{NO_3^-}$得电子生成$\\mathrm{NH_3}$，阴极反应为$\\mathrm{NO_3^-+7H_2O+8e^-=NH_3\\cdot H_2O+9OH^-}$；阳极上乙二醇失电子生成羟基乙酸盐，阳极反应为$\\mathrm{CH_2OHCH_2OH-4e^-+5OH^-=HOCH_2COO^-+4H_2O}$。A项：阳极消耗$\\mathrm{OH^-}$，碱性减弱，pH下降，正确；B项：电解池中阴离子通过阴离子交换膜移向阳极区，即$\\mathrm{OH^-}$从阴极区向阳极区迁移，正确；C项：阴极反应式正确；D项：由电子守恒，$\\mathrm{NO_3^-}\\sim 8e^-\\sim 2\\mathrm{HOCH_2COO^-}$，阴极转化$1\\,\\mathrm{mol}\\,\\mathrm{NO_3^-}$时阳极生成$2\\,\\mathrm{mol}\\,\\mathrm{HOCH_2COO^-}$，错误。",
+      "figureNote": "原题配图：电解池装置图，中间为阴离子交换膜；左侧阴极区通入含硝酸盐的中性废水，阴极上$\\mathrm{NO_3^-}$转化为$\\mathrm{NH_3}$；右侧阳极区通入PET碱性水解液（含乙二醇），阳极上乙二醇转化为羟基乙酸盐。"
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 6,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-periodic-table",
+        "kp-periodic-properties"
+      ],
+      "slot": "x1-choice-basic",
+      "stem": "一种化合物分子结构如图所示，其中W、X、Y、Z为短周期元素，原子序数依次增大，W的一种同位素的中子数为0，X和Z同族。下列说法错误的是（　　）",
+      "options": [
+        "原子半径：Z＞Y＞X",
+        "第一电离能：Y＞X＞W",
+        "电负性：Y＞Z＞W",
+        "单质氧化性：Y＞X＞Z"
+      ],
+      "answer": "A",
+      "explanation": "W的一种同位素中子数为0，则W为H；X和Z同族，且X可形成两个单键、也可形成X=Z键，则X为O、Z为S；Y与Z形成单键，则Y为F。即W、X、Y、Z分别为H、O、F、S。\nA．同周期原子半径O＞F，同主族原子半径S＞O，故原子半径S＞O＞F，即Z＞X＞Y，A错误；\nB．第一电离能F＞O＞H，即Y＞X＞W，B正确；\nC．非金属性F＞S＞H，电负性F＞S＞H，即Y＞Z＞W，C正确；\nD．非金属性F＞O＞S，单质氧化性F₂＞O₂＞S，即Y＞X＞Z，D正确。\n故选A。",
+      "figureNote": "化合物分子结构图：中心为X原子，X与两个W原子以单键相连，X与Z以双键相连（X=Z），Z再与Y以单键相连，整体呈W₂X=Z—Y 的连接方式（对应 H₂O=S—F 型结构）。"
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 6,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-vsepr-hybridization",
+        "kp-redox-basic"
+      ],
+      "slot": "x1-choice-hard",
+      "stem": "研究发现水微滴表面有强电场，能引发反应 $\\mathrm{H_2O=H^++HO\\cdot+e^-}$。三唑水溶液微滴表面接触 $\\mathrm{CO_2}$ 发生反应，可能的反应机理如图所示。根据上述反应机理，下列叙述错误的是（　　）",
+      "options": [
+        "三唑在反应循环中起催化作用",
+        "$\\mathrm{CO_2}$ 换成 $\\mathrm{C^{18}O_2}$，可生成 $\\mathrm{H_2^{18}O_2}$",
+        "碳原子轨道的杂化存在从 $\\mathrm{sp}$ 到 $\\mathrm{sp^2}$ 的转变",
+        "总反应为 $\\mathrm{2H_2O+CO_2=H_2O_2+HCOOH}$"
+      ],
+      "answer": "B",
+      "explanation": "A．由图可知，起始时三唑与 $\\mathrm{CO_2}$ 反应，经一系列过程后最终又生成三唑，三唑改变反应机理而自身不变，是该反应的催化剂，起催化作用，A正确；\nB．由图可知，$\\mathrm{CO_2}$ 中两个O原子始终与C原子相连，最终转化到 $\\mathrm{HCOOH}$ 中，$\\mathrm{H_2O_2}$ 中的O原子来源于 $\\mathrm{H_2O}$，故 $\\mathrm{C^{18}O_2}$ 不能生成 $\\mathrm{H_2^{18}O_2}$，B错误；\nC．$\\mathrm{CO_2}$ 为直线形分子，C原子价层电子对数为2，为sp杂化；中间产物及 $\\mathrm{HCOOH}$ 中C原子价层电子对数为3，为sp²杂化，存在sp到sp²的转变，C正确；\nD．三唑催化下 $\\mathrm{H_2O}$ 与 $\\mathrm{CO_2}$ 反应生成 $\\mathrm{HCOOH}$ 和 $\\mathrm{H_2O_2}$，总反应为 $\\mathrm{2H_2O+CO_2=H_2O_2+HCOOH}$，D正确。\n故选B。",
+      "figureNote": "反应机理循环图：水微滴表面强电场引发 H₂O=H⁺+HO·+e⁻；三唑与CO₂结合形成含五元环的中间体，经电子转移、质子转移等步骤，CO₂的C最终转化为HCOOH，H₂O提供O生成H₂O₂，三唑在循环末端再生，构成催化循环。"
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 6,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-ionization-equilibrium",
+        "kp-aqueous-equilibrium-comp"
+      ],
+      "slot": "x1-choice-hard",
+      "stem": "HF总浓度 $c_{总}(\\mathrm{HF})$ 为 $0.1000\\,\\mathrm{mol\\cdot L^{-1}}$ 的水溶液中存在平衡：$\\mathrm{HF\\rightleftharpoons H^++F^-}$、$\\mathrm{HF+F^-\\rightleftharpoons HF_2^-}$。溶液中 $c(\\mathrm{HF})$、$c(\\mathrm{HF_2^-})$、$c(\\mathrm{F^-})$ 与pH关系如图所示。下列叙述正确的是（　　）",
+      "options": [
+        "M、N分别为 $c(\\mathrm{HF})\\sim\\mathrm{pH}$、$c(\\mathrm{HF_2^-})\\sim\\mathrm{pH}$ 关系曲线",
+        "$K_1=\\dfrac{c(\\mathrm{H^+})c(\\mathrm{F^-})}{c(\\mathrm{HF})}\\approx 7\\times10^{-4}$，$K_2=\\dfrac{c(\\mathrm{HF_2^-})}{c(\\mathrm{HF})c(\\mathrm{F^-})}\\approx 5$",
+        "溶液中 $c_{总}(\\mathrm{HF})=c(\\mathrm{F^-})+c(\\mathrm{HF})+c(\\mathrm{HF_2^-})$",
+        "pH＝1的溶液中 $c(\\mathrm{H^+})=c(\\mathrm{F^-})+c(\\mathrm{HF_2^-})+c(\\mathrm{OH^-})$"
+      ],
+      "answer": "B",
+      "explanation": "随pH增大，$c(\\mathrm{HF})$ 逐渐减小，$c(\\mathrm{HF_2^-})$ 先增大后减小，$c(\\mathrm{F^-})$ 逐渐增大，故曲线M、P、N分别表示 $c(\\mathrm{HF})\\sim\\mathrm{pH}$、$c(\\mathrm{HF_2^-})\\sim\\mathrm{pH}$、$c(\\mathrm{F^-})\\sim\\mathrm{pH}$ 关系曲线。\nA．M、N分别为 $c(\\mathrm{HF})$、$c(\\mathrm{F^-})$ 曲线，A错误；\nB．由图知pH＝4时 $c(\\mathrm{HF})=0.0110\\,\\mathrm{mol/L}$、$c(\\mathrm{HF_2^-})=0.0045\\,\\mathrm{mol/L}$、$c(\\mathrm{F^-})=0.0800\\,\\mathrm{mol/L}$，则 $K_1=\\dfrac{10^{-4}\\times0.0800}{0.0110}\\approx7\\times10^{-4}$，$K_2=\\dfrac{0.0045}{0.0110\\times0.0800}\\approx5$，B正确；\nC．物料守恒为 $c_{总}(\\mathrm{HF})=c(\\mathrm{F^-})+c(\\mathrm{HF})+2c(\\mathrm{HF_2^-})$，C错误；\nD．HF为中强酸，$0.1000\\,\\mathrm{mol\\cdot L^{-1}}$ HF溶液pH＞1，pH＝1的溶液加入了其他酸，由电荷守恒 $c(\\mathrm{H^+})=c(\\mathrm{F^-})+c(\\mathrm{HF_2^-})+c(\\mathrm{OH^-})+c(\\mathrm{其他阴离子})$，故 $c(\\mathrm{H^+})>c(\\mathrm{F^-})+c(\\mathrm{HF_2^-})+c(\\mathrm{OH^-})$，D错误。\n故选B。",
+      "figureNote": "c～pH关系图：横轴为pH（约0～6），纵轴为浓度/(mol·L⁻¹)。曲线M随pH增大单调下降（由约0.10降至接近0）；曲线P先升后降，在pH约3～4处出现峰值（约0.005）；曲线N随pH增大单调上升（由接近0升至约0.09）。pH＝4处可读出：M≈0.0110、P≈0.0045、N≈0.0800。"
+    },
+    {
+      "no": 8,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-experiment-apparatus",
+        "kp-experiment-design",
+        "kp-iron"
+      ],
+      "slot": "x1-8",
+      "stem": "碘具有重要经济价值。实验室利用沉淀法从含碘废液中回收碘，相关反应的化学方程式为：\n$$2\\mathrm{CuSO_4}+2\\mathrm{NaI}+\\mathrm{Na_2SO_3}+\\mathrm{H_2O}=2\\mathrm{CuI}(白色)\\downarrow+2\\mathrm{NaHSO_4}+\\mathrm{Na_2SO_4}$$\n$$2\\mathrm{CuI}+8\\mathrm{HNO_3}(浓)=2\\mathrm{Cu(NO_3)_2}+\\mathrm{I_2}+4\\mathrm{NO_2}\\uparrow+4\\mathrm{H_2O}$$\n实验装置如图所示。实验步骤如下：\n①向A中加入$\\mathrm{Na_2SO_3}$，搅拌使其溶解。将$\\mathrm{CuSO_4}$饱和溶液加入B中。\n②加热至60～70℃，逐滴加入饱和$\\mathrm{CuSO_4}$溶液。停止加热，静置，沉降。\n③检查$\\mathrm{I^-}$是否沉淀完全。确认沉淀完全后，弃去上层清液。\n④将B中溶液更换为浓硝酸，连接装置D，不断搅拌下，逐滴加入浓硝酸。\n⑤待析出的$\\mathrm{I_2}$沉降后，过滤，洗涤，干燥得到产品。\n回答下列问题：\n（1）仪器A和C的名称分别是______、______。\n（2）称取$\\mathrm{CuSO_4\\cdot5H_2O}$于烧杯中，向其中加入适量蒸馏水，微热，搅拌，静置冷却，得到$\\mathrm{CuSO_4}$饱和溶液。判断$\\mathrm{CuSO_4}$溶液饱和的实验现象是______。\n（3）步骤③中，确认$\\mathrm{I^-}$沉淀完全的操作及现象是：取少量清液，加入一滴淀粉溶液，______。\n（4）步骤④中，加入浓硝酸后，A中的现象是______，D中盛放______。\n（5）步骤⑤中，使用______（填标号）洗涤。\na.水　　b.四氯化碳　　c.乙醇\n（6）若要进一步精制产品，可采取的方法是______。",
+      "answer": "（1）三颈烧瓶；温度计\n（2）烧杯底部有少量固体（不再溶解）\n（3）缓慢滴加过量氯水，无蓝色出现\n（4）白色固体消失，析出紫黑色沉淀，产生红棕色气体，溶液呈绿色；碱液\n（5）a\n（6）升华",
+      "explanation": "（1）A为三颈烧瓶，C为温度计（用于控制60～70℃）。\n（2）饱和溶液的特征是溶质不能继续溶解，故现象为烧杯底部有少量固体。\n（3）$\\mathrm{I^-}$与$\\mathrm{Cl_2}$反应生成$\\mathrm{I_2}$，$\\mathrm{I_2}$遇淀粉变蓝；若沉淀完全，则清液中无$\\mathrm{I^-}$，滴加过量氯水后无蓝色出现。\n（4）$2\\mathrm{CuI}+8\\mathrm{HNO_3}(浓)=2\\mathrm{Cu(NO_3)_2}+\\mathrm{I_2}+4\\mathrm{NO_2}\\uparrow+4\\mathrm{H_2O}$，故白色固体消失、析出紫黑色$\\mathrm{I_2}$、产生红棕色$\\mathrm{NO_2}$气体、溶液呈绿色（含$\\mathrm{Cu^{2+}}$）；$\\mathrm{NO_2}$有毒且呈酸性，D中盛放碱液吸收尾气。\n（5）$\\mathrm{I_2}$微溶于水、易溶于$\\mathrm{CCl_4}$、在乙醇中溶解度较大，用水洗涤可除去表面无机盐且损耗小，选a。\n（6）$\\mathrm{I_2}$易升华，可用升华法提纯。",
+      "figureNote": "装置图：A为三颈烧瓶（置于水浴中，配温度计C控制60～70℃），B为盛放$\\mathrm{CuSO_4}$饱和溶液/浓硝酸的滴液装置（恒压滴液漏斗或分液漏斗），D为尾气吸收装置（盛碱液），用于吸收$\\mathrm{NO_2}$。"
+    },
+    {
+      "no": 9,
+      "type": "solution",
+      "score": 14,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-industrial-process",
+        "kp-precipitation-equilibrium",
+        "kp-unit-cell"
+      ],
+      "slot": "x1-9",
+      "stem": "我国的蛇纹石资源十分丰富，它的主要成分是$\\mathrm{Mg_3Si_2O_5(OH)_4}$，伴生有少量Ni、Fe、Al等元素。利用蛇纹石转化与绿矾分解的耦合回收NiO并矿化固定二氧化碳的实验流程如图所示。\n已知：\n| 物质 | $\\mathrm{Al(OH)_3}$ | $\\mathrm{Fe(OH)_3}$ | $\\mathrm{Mg(OH)_2}$ | $\\mathrm{Ni(OH)_2}$ |\n|---|---|---|---|---|\n| $K_{sp}$ | $1.3\\times10^{-33}$ | $2.8\\times10^{-39}$ | $5.6\\times10^{-12}$ | $5.5\\times10^{-16}$ |\n回答下列问题：\n（1）绿矾（$\\mathrm{FeSO_4\\cdot7H_2O}$）在高温下分解，得到红棕色固体和气体产物，反应的化学方程式为______。\n（2）经“焙烧①”“水浸”，过滤分离后，滤液中金属离子的浓度（$\\mathrm{mol\\cdot L^{-1}}$）分别为：$\\mathrm{Ni^{2+}}$ 0.005、$\\mathrm{Fe^{3+}}$ 0.150、$\\mathrm{Mg^{2+}}$ 0.430、$\\mathrm{Al^{3+}}$ 0.010。滤渣①的主要成分是______、______。\n（3）加入NaOH“调pH＝6”，过滤后，滤渣②是______、______，滤液中$\\mathrm{Al^{3+}}$的浓度为______$\\mathrm{mol\\cdot L^{-1}}$。\n（4）“焙烧②”后得到NiO。NiO晶胞如图所示，晶胞中含有$\\mathrm{Ni^{2+}}$的个数为______。\n（5）调节“沉镍”后的溶液为碱性，“矿化”反应的离子方程式为______。\n（6）1.0 kg蛇纹石“矿化”固定$\\mathrm{CO_2}$，得到0.466 kg $\\mathrm{Mg_5(CO_3)_4(OH)_2\\cdot4H_2O}$，相当于固定$\\mathrm{CO_2}$______L（标准状况）。",
+      "answer": "（1）$2\\mathrm{FeSO_4\\cdot7H_2O}\\xlongequal{高温}\\mathrm{Fe_2O_3}+\\mathrm{SO_2}\\uparrow+\\mathrm{SO_3}\\uparrow+14\\mathrm{H_2O}$\n（2）$\\mathrm{Fe_2O_3}$；$\\mathrm{SiO_2}$\n（3）$\\mathrm{Fe(OH)_3}$；$\\mathrm{Al(OH)_3}$；$1.3\\times10^{-9}$\n（4）4\n（5）$5\\mathrm{Mg^{2+}}+10\\mathrm{OH^-}+4\\mathrm{CO_2}=\\mathrm{Mg_5(CO_3)_4(OH)_2\\cdot4H_2O}\\downarrow$\n（6）89.6",
+      "explanation": "（1）红棕色固体为$\\mathrm{Fe_2O_3}$，Fe由+2价升至+3价，S部分被还原为$\\mathrm{SO_2}$，其余为$\\mathrm{SO_3}$，配平得$2\\mathrm{FeSO_4\\cdot7H_2O}\\xlongequal{高温}\\mathrm{Fe_2O_3}+\\mathrm{SO_2}\\uparrow+\\mathrm{SO_3}\\uparrow+14\\mathrm{H_2O}$。\n（2）由电荷守恒估算$c(\\mathrm{SO_4^{2-}})=(0.005\\times2+0.150\\times3+0.430\\times2+0.010\\times3)/2=0.675\\ \\mathrm{mol\\cdot L^{-1}}$，远大于Fe所需，说明Fe以$\\mathrm{Fe_2O_3}$形式留在渣中；蛇纹石分解生成$\\mathrm{SiO_2}$，故滤渣①为$\\mathrm{Fe_2O_3}$、$\\mathrm{SiO_2}$。\n（3）pH＝6时$c(\\mathrm{OH^-})=10^{-8}\\ \\mathrm{mol\\cdot L^{-1}}$：$Q[\\mathrm{Fe(OH)_3}]=0.150\\times(10^{-8})^3=1.5\\times10^{-25}>K_{sp}$，$Q[\\mathrm{Al(OH)_3}]=0.010\\times(10^{-8})^3=1.0\\times10^{-26}>K_{sp}$，二者沉淀；$Q[\\mathrm{Ni(OH)_2}]=5\\times10^{-19}<K_{sp}$、$Q[\\mathrm{Mg(OH)_2}]=4.3\\times10^{-17}<K_{sp}$，不沉淀。滤渣②为$\\mathrm{Fe(OH)_3}$、$\\mathrm{Al(OH)_3}$。$c(\\mathrm{Al^{3+}})=K_{sp}/c^3(\\mathrm{OH^-})=1.3\\times10^{-33}/(10^{-8})^3=1.3\\times10^{-9}\\ \\mathrm{mol\\cdot L^{-1}}$。\n（4）NiO为NaCl型晶胞，$\\mathrm{Ni^{2+}}$位于顶点和面心：$8\\times\\frac18+6\\times\\frac12=4$。\n（5）碱性条件下$\\mathrm{Mg^{2+}}$与$\\mathrm{CO_2}$、$\\mathrm{OH^-}$生成碱式碳酸镁：$5\\mathrm{Mg^{2+}}+10\\mathrm{OH^-}+4\\mathrm{CO_2}=\\mathrm{Mg_5(CO_3)_4(OH)_2\\cdot4H_2O}\\downarrow$。\n（6）$M[\\mathrm{Mg_5(CO_3)_4(OH)_2\\cdot4H_2O}]=466\\ \\mathrm{g\\cdot mol^{-1}}$，$n=466\\ \\mathrm{g}/466\\ \\mathrm{g\\cdot mol^{-1}}=1\\ \\mathrm{mol}$，由C守恒$n(\\mathrm{CO_2})=4\\ \\mathrm{mol}$，$V=4\\ \\mathrm{mol}\\times22.4\\ \\mathrm{L\\cdot mol^{-1}}=89.6\\ \\mathrm{L}$。",
+      "figureNote": "流程图：蛇纹石与绿矾混合→焙烧①→水浸→过滤（滤渣①）→滤液加NaOH调pH＝6→过滤（滤渣②）→滤液沉镍→过滤得Ni(OH)₂→焙烧②得NiO；沉镍后碱性滤液通CO₂矿化生成Mg₅(CO₃)₄(OH)₂·4H₂O。NiO晶胞图：NaCl型立方晶胞，Ni²⁺位于顶点和面心，O²⁻位于棱心和体心。"
+    },
+    {
+      "no": 10,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-hess-law",
+        "kp-chemical-equilibrium",
+        "kp-reaction-rate"
+      ],
+      "slot": "x1-10",
+      "stem": "乙酸乙酯是一种应用广泛的有机化学品，可由乙酸和乙醇通过酯化反应制备。回答下列问题：\n\n（1）乙酸、乙醇和乙酸乙酯的燃烧热分别为 $-874\\,\\mathrm{kJ\\cdot mol^{-1}}$、$-1367\\,\\mathrm{kJ\\cdot mol^{-1}}$ 和 $-2238\\,\\mathrm{kJ\\cdot mol^{-1}}$，则酯化反应 $\\mathrm{CH_3COOH(l)+C_2H_5OH(l)=CH_3COOC_2H_5(l)+H_2O(l)}$ 的 $\\Delta H=$ ______ $\\mathrm{kJ\\cdot mol^{-1}}$。\n\n（2）酯化反应中的3种有机物的沸点从高到低的顺序为 ______，原因是 ______。\n\n（3）在常压和 $353.15\\,\\mathrm{K}$ 时，初始组成 $n(\\mathrm{CH_3COOH}):n(\\mathrm{C_2H_5OH})=3:1$、$\\mathrm{NaHSO_4}$ 作催化剂的条件下进行反应，得到乙醇浓度随反应时间的变化如图所示。平衡时乙酸的转化率 $\\alpha=$ ______ %，平衡常数 $K=$ ______（保留2位有效数字）。已知酯化反应的速率方程为 $r=k_+c(\\mathrm{CH_3COOH})c(\\mathrm{C_2H_5OH})-k_-c(\\mathrm{CH_3COOC_2H_5})c(\\mathrm{H_2O})$，其中 $k_+=1.0\\times10^{-5}\\,\\mathrm{L\\cdot mol^{-1}\\cdot s^{-1}}$，则 $k_-=$ ______ $\\mathrm{L\\cdot mol^{-1}\\cdot s^{-1}}$（保留2位有效数字）。\n\n（4）研究发现，难以通过改变反应温度或压强来提高乙酸乙酯平衡产率，原因是 ______。若要提高乙酸乙酯的产率，可以采用的方法是 ______（举1例）。",
+      "answer": "（1）$-3$；（2）$\\mathrm{CH_3COOH>C_2H_5OH>CH_3COOCH_2CH_3}$，乙酸乙酯分子间不存在氢键，乙酸分子间的氢键比乙醇的更强；（3）$30$；$3.9$；$2.6\\times10^{-6}$；（4）该反应 $|\\Delta H|$ 很小，温度对平衡影响小，且为液相反应，压强对平衡影响小；及时移出产物（如及时分离出乙酸乙酯或不断移走水）",
+      "explanation": "（1）燃烧热方程式：①$\\mathrm{CH_3COOH(l)+2O_2(g)=2CO_2(g)+2H_2O(l)}\\ \\Delta H_1=-874\\,\\mathrm{kJ\\cdot mol^{-1}}$；②$\\mathrm{C_2H_5OH(l)+3O_2(g)=2CO_2(g)+3H_2O(l)}\\ \\Delta H_2=-1367\\,\\mathrm{kJ\\cdot mol^{-1}}$；③$\\mathrm{CH_3COOC_2H_5(l)+5O_2(g)=4CO_2(g)+4H_2O(l)}\\ \\Delta H_3=-2238\\,\\mathrm{kJ\\cdot mol^{-1}}$。目标反应 $=$ ①$+$②$-$③，由盖斯定律 $\\Delta H=\\Delta H_1+\\Delta H_2-\\Delta H_3=-874-1367+2238=-3\\,\\mathrm{kJ\\cdot mol^{-1}}$。\n\n（2）三者均为分子晶体。乙酸和乙醇分子间能形成氢键，乙酸乙酯分子间不能形成氢键，故乙酸乙酯沸点最低；乙酸相对分子质量大于乙醇且分子间氢键更强，故乙酸沸点高于乙醇。沸点：$\\mathrm{CH_3COOH>C_2H_5OH>CH_3COOCH_2CH_3}$。\n\n（3）设初始 $n(\\mathrm{C_2H_5OH})=1\\,\\mathrm{mol}$、$n(\\mathrm{CH_3COOH})=3\\,\\mathrm{mol}$，容器体积 $V=1\\,\\mathrm{L}$。由图知平衡时 $c(\\mathrm{C_2H_5OH})=0.1\\,\\mathrm{mol\\cdot L^{-1}}$，转化 $0.9\\,\\mathrm{mol\\cdot L^{-1}}$。三段式：$\\mathrm{CH_3COOH}$ 由 $3$ 变为 $2.1$，$\\mathrm{C_2H_5OH}$ 由 $1$ 变为 $0.1$，$\\mathrm{CH_3COOC_2H_5}$ 与 $\\mathrm{H_2O}$ 均由 $0$ 变为 $0.9$（单位 $\\mathrm{mol\\cdot L^{-1}}$）。乙酸转化率 $\\alpha=0.9/3\\times100\\%=30\\%$；$K=\\dfrac{0.9\\times0.9}{2.1\\times0.1}\\approx3.9$。平衡时 $v_+=v_-$，即 $k_+c(\\mathrm{CH_3COOH})c(\\mathrm{C_2H_5OH})=k_-c(\\mathrm{CH_3COOC_2H_5})c(\\mathrm{H_2O})$，故 $k_-=k_+\\dfrac{2.1\\times0.1}{0.9\\times0.9}=1.0\\times10^{-5}\\times\\dfrac{0.21}{0.81}\\approx2.6\\times10^{-6}\\,\\mathrm{L\\cdot mol^{-1}\\cdot s^{-1}}$。\n\n（4）该反应 $\\Delta H=-3\\,\\mathrm{kJ\\cdot mol^{-1}}$，$|\\Delta H|$ 很小，改变温度对平衡移动影响很小；反应在液相中进行，改变压强对平衡几乎无影响，故难以通过改变温度或压强提高平衡产率。提高产率可及时移出产物（如分离出乙酸乙酯或移走水），使平衡正向移动。",
+      "figureNote": "配图：乙醇浓度随反应时间变化的曲线图。横轴为反应时间 $t$，纵轴为 $c(\\mathrm{C_2H_5OH})/(\\mathrm{mol\\cdot L^{-1}})$；曲线从初始值 $1.0$ 逐渐下降，最终趋于水平，平衡时 $c(\\mathrm{C_2H_5OH})=0.1\\,\\mathrm{mol\\cdot L^{-1}}$。"
+    },
+    {
+      "no": 11,
+      "type": "solution",
+      "score": 15,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-organic-synthesis",
+        "kp-organic-structure",
+        "kp-organic-spectroscopy"
+      ],
+      "slot": "x1-11",
+      "stem": "拉莫德（化合物F）有抗炎镇痛作用，可用于治疗类风湿关节炎。F的一条合成路线如图（略去部分条件和试剂）。已知反应：其中 $R_L$ 是较大的烃基，$R_S$ 是较小的烃基或氢。回答下列问题：\n\n（1）A的结构简式是 ______。\n\n（2）B中官能团的名称是 ______。\n\n（3）反应②的反应类型为 ______；吡啶是一种有机碱，在反应②中除了作溶剂外，还起到的作用是 ______。\n\n（4）在反应⑤的步骤中，二甲基丙酰氯和甲酸钠预先在溶剂丙酮中混合搅拌5小时，写出此过程的化学方程式。然后，再加入D进行反应。\n\n（5）关于F的化学性质，下列判断错误的是 ______（填标号）。\na.可发生银镜反应\nb.可发生碱性水解反应\nc.可使 $\\mathrm{FeCl_3}$ 溶液显紫色\nd.可使酸性 $\\mathrm{KMnO_4}$ 溶液褪色\n\n（6）G是二甲基丙酰氯的同分异构体，可以发生银镜反应，核磁共振氢谱中显示为四组峰，且峰面积比为 $6:1:1:1$。G的结构简式是 ______（手性碳用*号标记）。\n\n（7）参照反应①和②，利用 ______ 和 ______ 完成杀菌剂乙霉威（结构简式略）的合成路线。",
+      "answer": "（1）A为含氨基的苯甲酸类化合物（结构简式略，见解析）；（2）氨基、羧基（或酰胺基等，见解析）；（3）取代反应（酰化反应）；吸收反应生成的HCl，促进反应正向进行；（4）$(\\mathrm{CH_3})_2\\mathrm{CHCOCl}+\\mathrm{HCOONa}\\rightarrow(\\mathrm{CH_3})_2\\mathrm{CHCOOCHO}+\\mathrm{NaCl}$；（5）ac；（6）$\\mathrm{HCOOCH(CH_3)_2}$（异丙基甲酸酯，含手性碳标记）；（7）合成路线略（见解析）",
+      "explanation": "本题为有机合成综合题，原卷文本中合成路线图、已知反应图及乙霉威结构式均以图片形式给出，OCR文本未保留具体结构信息。依据原卷参考答案与解析：\n\n（1）A为合成路线的起始原料，结合后续反应①（与 $R_L$ 取代的酰氯发生酰化）和反应②（与 $R_S$ 取代的酰氯在吡啶存在下反应）推断，A为含氨基的苯甲酸类化合物。\n\n（2）B中官能团为氨基和羧基（或经反应①后形成的酰胺基与羧基）。\n\n（3）反应②为酰氯与氨基的取代反应（酰化反应）；吡啶作有机碱，可吸收反应生成的HCl，使平衡正向移动，提高产率。\n\n（4）二甲基丙酰氯与甲酸钠在丙酮中反应生成混合酸酐：$(\\mathrm{CH_3})_2\\mathrm{CHCOCl}+\\mathrm{HCOONa}\\rightarrow(\\mathrm{CH_3})_2\\mathrm{CHCOOCHO}+\\mathrm{NaCl}$，随后再加入D进行酰化。\n\n（5）F中含酰胺键，可发生碱性水解（b正确）；含酚羟基或可被氧化基团，能使酸性 $\\mathrm{KMnO_4}$ 褪色（d正确）；不含醛基，不能发生银镜反应（a错误）；不含酚羟基，不能使 $\\mathrm{FeCl_3}$ 显紫色（c错误）。故错误的是ac。\n\n（6）二甲基丙酰氯 $\\mathrm{(CH_3)_2CHCOCl}$ 的分子式为 $\\mathrm{C_4H_7ClO}$，其同分异构体G能发生银镜反应，含醛基或甲酸酯基；核磁共振氢谱四组峰、面积比 $6:1:1:1$，符合 $\\mathrm{HCOOCH(CH_3)_2}$（异丙基甲酸酯），其中次甲基碳为手性碳，用*标记。\n\n（7）参照反应①和②的酰化方法，利用相应胺与酰氯完成乙霉威的合成路线设计。",
+      "figureNote": "配图：拉莫德（F）的合成路线流程图，包含A→B→C→D→E→F各步转化及反应①～⑤的条件；已知反应图（酰氯与胺/醇的取代反应，$R_L$ 为较大烃基、$R_S$ 为较小烃基或氢）；乙霉威的结构简式。原卷文本中这些结构式均为图片，OCR未保留具体结构，作答需结合原卷图形。"
+    }
+  ]
+}

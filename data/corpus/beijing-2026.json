@@ -1,0 +1,401 @@
+{
+  "region": "beijing",
+  "year": "2026",
+  "paper": "2026年北京市普通高中学业水平等级性考试 化学",
+  "sourceUrls": [
+    "https://cdn.xschu.com/zixunzhan/17853758072962026%E5%8C%97%E4%BA%AC%E9%AB%98%E8%80%83%E7%9C%9F%E9%A2%98%E5%8C%96%E5%AD%A6%EF%BC%88%E6%9C%89%E7%AD%94%E6%A1%88%EF%BC%89.pdf"
+  ],
+  "collectedAt": "2026-12-28",
+  "answerSource": "source_provided",
+  "notes": "2026 北京卷，14 单选×3 + 5 非选择（共 58 分；官方未公布逐题分值，按 2025 年结构 10/12/12/13/11 计分），满分 100。其中第18题分值由官方答案页确认。",
+  "skipped": [],
+  "extraction": {
+    "failures": [],
+    "expected": 19,
+    "got": 19
+  },
+  "questions": [
+    {
+      "no": 1,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-periodic-table",
+        "kp-chemical-equilibrium",
+        "kp-reaction-rate"
+      ],
+      "slot": "choice-basic",
+      "stem": "我国科研团队在催化合成氨领域取得了最新进展。将金属锂(Li)原子电化学沉积在金属钌(Ru)表面，构建了具有高活性Li/Ru界面的新型催化剂，相比传统高温、高压条件下的合成氨工艺，实现了在温和条件下 $\\mathrm{N_2}$ 与 $\\mathrm{H_2}$ 高效合成氨。下列说法不正确的是",
+      "options": [
+        "Li元素位于元素周期表第IA族",
+        "高温是为了提高 $\\mathrm{N_2}$ 的平衡转化率",
+        "Li/Ru 能降低合成氨反应的活化能",
+        "Li/Ru 实现了温和条件下氮的固定"
+      ],
+      "answer": "B",
+      "explanation": "合成氨反应 $\\mathrm{N_2+3H_2\\rightleftharpoons 2NH_3}$ 为放热反应，升高温度平衡逆向移动，$\\mathrm{N_2}$ 的平衡转化率降低；传统工艺高温是为了加快反应速率、提高催化剂活性，而非提高平衡转化率，故B错误。Li位于第IA族，A正确；催化剂降低活化能，C正确；温和条件下由 $\\mathrm{N_2}$ 合成氨即氮的固定，D正确。",
+      "figureNote": "原题配图：Li原子电化学沉积在Ru表面形成Li/Ru界面催化剂的示意图，图中显示Li沉积于Ru表面，$\\mathrm{N_2}$、$\\mathrm{H_2}$ 在界面处转化为 $\\mathrm{NH_3}$。"
+    },
+    {
+      "no": 2,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-chemical-bond-basic",
+        "kp-atomic-structure-basic",
+        "kp-organic-structure"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列化学用语或图示表达不正确的是",
+      "options": [
+        "HCl的电子式：$\\mathrm{H:\\ddot{Cl}:}$",
+        "2-甲基戊烷的分子结构模型（球棍模型）",
+        "基态O原子的价层电子轨道表示式：$\\uparrow\\downarrow\\ \\uparrow\\ \\uparrow\\ \\uparrow$",
+        "原子核内有1个中子的氢原子符号：$\\mathrm{^{2}_{1}H}$"
+      ],
+      "answer": "B",
+      "explanation": "2-甲基戊烷主链为5个碳，2号碳上连一个甲基，共6个碳，其球棍模型应含6个碳原子；原图所示模型碳原子数不符（为戊烷类模型），故B错误。HCl电子式 $\\mathrm{H:\\ddot{Cl}:}$ 正确；基态O价层 $2s^22p^4$ 轨道表示式为 $\\uparrow\\downarrow\\ \\uparrow\\ \\uparrow\\ \\uparrow$，正确；$\\mathrm{^{2}_{1}H}$ 含1个质子1个中子，正确。",
+      "figureNote": "原题配图：2-甲基戊烷的球棍模型，图中显示碳链骨架与氢原子球，需核对碳原子数目是否为6。"
+    },
+    {
+      "no": 3,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-alcohol-phenol",
+        "kp-organic-structure"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列关于苯酚（$\\mathrm{C_6H_5OH}$）和苯甲醇（$\\mathrm{C_6H_5CH_2OH}$）的说法中，正确的是",
+      "options": [
+        "二者互为同系物",
+        "均能与 $\\mathrm{Na_2CO_3}$ 溶液反应",
+        "均能与溴水反应产生白色沉淀",
+        "二者水溶液可用 $\\mathrm{FeCl_3}$ 溶液鉴别"
+      ],
+      "answer": "D",
+      "explanation": "苯酚与苯甲醇结构不同（羟基分别连在苯环和侧链碳上），不互为同系物，A错误；苯甲醇不与 $\\mathrm{Na_2CO_3}$ 反应，B错误；只有苯酚与溴水生成三溴苯酚白色沉淀，苯甲醇不能，C错误；苯酚遇 $\\mathrm{FeCl_3}$ 溶液显紫色，苯甲醇不显色，可鉴别，D正确。",
+      "figureNote": ""
+    },
+    {
+      "no": 4,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 1,
+      "kpIds": [
+        "kp-experiment-apparatus"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列实验用品的使用不规范的是",
+      "options": [
+        "用氨进行喷泉实验时，将圆底烧瓶干燥后，再收集氨气",
+        "在滴定实验中，将滴定管洗净后，再用待盛溶液润洗",
+        "在乙醇制乙烯的实验中，将温度计插入反应混合液中，再加热",
+        "测溶液的pH时，将pH试纸用蒸馏水润湿后，再进行测量"
+      ],
+      "answer": "D",
+      "explanation": "测溶液pH时，pH试纸不能用蒸馏水润湿，否则待测液被稀释，测得pH可能产生误差，D不规范。喷泉实验需干燥烧瓶，A规范；滴定管需用待盛液润洗，B规范；乙醇制乙烯需控制反应液温度170℃，温度计插入液面下，C规范。",
+      "figureNote": ""
+    },
+    {
+      "no": 5,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-ionic-reaction",
+        "kp-sodium",
+        "kp-electrolysis"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列方程式与所给事实相符的是",
+      "options": [
+        "金属钠在空气中燃烧：$\\mathrm{4Na+O_2=2Na_2O}$",
+        "钢铁电化学析氢腐蚀：负极 $\\mathrm{Fe-2e^-=Fe^{2+}}$；正极 $\\mathrm{2H^++2e^-=H_2\\uparrow}$",
+        "实验室用大理石和盐酸反应制二氧化碳：$\\mathrm{2H^++CO_3^{2-}=CO_2\\uparrow+H_2O}$",
+        "电解饱和食盐水制氯气：$\\mathrm{2NaCl\\xlongequal{电解}2Na+Cl_2\\uparrow}$"
+      ],
+      "answer": "B",
+      "explanation": "钠在空气中燃烧生成过氧化钠 $\\mathrm{2Na+O_2\\xlongequal{\\Delta}Na_2O_2}$，A错误；钢铁析氢腐蚀负极铁失电子、正极氢离子得电子生成氢气，B正确；大理石主要成分为 $\\mathrm{CaCO_3}$ 难溶，应写化学式 $\\mathrm{CaCO_3+2H^+=Ca^{2+}+CO_2\\uparrow+H_2O}$，C错误；电解饱和食盐水生成 $\\mathrm{NaOH}$、$\\mathrm{H_2}$ 和 $\\mathrm{Cl_2}$，D错误。",
+      "figureNote": ""
+    },
+    {
+      "no": 6,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-periodic-properties",
+        "kp-molecular-polarity"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列说法正确的是",
+      "options": [
+        "$\\mathrm{CO_2}$ 分子中的化学键是极性键，可推知 $\\mathrm{CO_2}$ 分子为极性分子",
+        "S 的非金属性比 P 的强，可推知 $\\mathrm{H_2SO_3}$ 的酸性比 $\\mathrm{H_3PO_3}$ 的酸性强",
+        "由 N 和 P 在元素周期表中的位置，可推知 N 的电负性大于 P 的电负性",
+        "HF 的沸点比 HCl 的高，可推知 H-F 键的键能比 H-Cl 键的键能大"
+      ],
+      "answer": "C",
+      "explanation": "A项：$\\mathrm{CO_2}$ 为直线形分子，两个 C=O 极性键的极性相互抵消，分子为非极性分子，错误。B项：非金属性 S>P，但 $\\mathrm{H_2SO_3}$ 与 $\\mathrm{H_3PO_3}$ 均为弱酸，不能由非金属性直接推出二者酸性强弱（且 $\\mathrm{H_3PO_3}$ 为一元中强酸），错误。C项：N、P 同主族，N 在 P 上方，同主族从上到下电负性减小，故 N 的电负性大于 P，正确。D项：HF 沸点高是因为 HF 分子间存在氢键，与键能大小无必然联系，错误。",
+      "figureNote": ""
+    },
+    {
+      "no": 7,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-periodic-properties",
+        "kp-precipitation-equilibrium",
+        "kp-salt-hydrolysis"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列各组数据判断不正确的是",
+      "options": [
+        "第一电离能：$I_1(\\mathrm{K}) > I_1(\\mathrm{Na})$",
+        "$25^{\\circ}\\mathrm{C}$ 时，溶度积常数：$K_{\\mathrm{sp}}(\\mathrm{AgI}) < K_{\\mathrm{sp}}(\\mathrm{AgCl})$",
+        "101 kPa 下，$\\mathrm{H_2}$ 的摩尔体积：$V_{\\mathrm{m}}(25^{\\circ}\\mathrm{C}) > V_{\\mathrm{m}}(0^{\\circ}\\mathrm{C})$",
+        "$25^{\\circ}\\mathrm{C}$ 时，$0.1\\ \\mathrm{mol\\cdot L^{-1}}$ 溶液的 pH：$\\mathrm{pH}(\\mathrm{CF_3COOK}) < \\mathrm{pH}(\\mathrm{CH_3COOK})$"
+      ],
+      "answer": "A",
+      "explanation": "A项：K、Na 同主族，K 在 Na 下方，同主族从上到下第一电离能减小，故 $I_1(\\mathrm{K}) < I_1(\\mathrm{Na})$，判断错误。B项：AgI 溶解度小于 AgCl，$K_{\\mathrm{sp}}(\\mathrm{AgI}) < K_{\\mathrm{sp}}(\\mathrm{AgCl})$，正确。C项：同压下气体摩尔体积随温度升高而增大，$25^{\\circ}\\mathrm{C}$ 时大于 $0^{\\circ}\\mathrm{C}$ 时，正确。D项：$\\mathrm{CF_3COOH}$ 酸性强于 $\\mathrm{CH_3COOH}$，故 $\\mathrm{CF_3COO^-}$ 水解程度小于 $\\mathrm{CH_3COO^-}$，同浓度时 $\\mathrm{CF_3COOK}$ 溶液碱性更弱、pH 更小，正确。",
+      "figureNote": ""
+    },
+    {
+      "no": 8,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 2,
+      "kpIds": [
+        "kp-experiment-apparatus",
+        "kp-sulfur",
+        "kp-chlorine"
+      ],
+      "slot": "choice-basic",
+      "stem": "下列物质的制备实验中，选用的试剂和反应条件均正确的是",
+      "options": [
+        "$\\mathrm{SO_2}$：Cu 和浓硫酸，常温",
+        "$\\mathrm{NH_3}$：$\\mathrm{NH_4Cl}$ 固体，加热",
+        "银氨溶液：$\\mathrm{AgNO_3}$ 溶液和氨水，常温",
+        "$\\mathrm{Cl_2}$：$\\mathrm{MnO_2}$ 固体和稀盐酸，加热"
+      ],
+      "answer": "C",
+      "explanation": "A项：Cu 与浓硫酸需加热才能反应，常温不反应，错误。B项：$\\mathrm{NH_4Cl}$ 固体受热分解生成 $\\mathrm{NH_3}$ 和 HCl，二者遇冷又化合，不能得到纯净 $\\mathrm{NH_3}$，错误。C项：向 $\\mathrm{AgNO_3}$ 溶液中滴加氨水至沉淀恰好溶解，常温即可制得银氨溶液，正确。D项：$\\mathrm{MnO_2}$ 与稀盐酸不反应，制 $\\mathrm{Cl_2}$ 需用浓盐酸并加热，错误。",
+      "figureNote": ""
+    },
+    {
+      "no": 9,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-electrolysis",
+        "kp-redox-basic"
+      ],
+      "slot": "choice-basic",
+      "stem": "利用电化学-化学协同法将天然气中的 $\\mathrm{H_2S}$ 转化为硫酸盐，实现 $\\mathrm{H_2S}$ 资源化利用。原理示意图如下：装置以 KOH 溶液为电解质，a 极为通入 $\\mathrm{O_2}$ 的电极，b 极为通入 $\\mathrm{H_2S}$ 的电极；a 极 $\\mathrm{O_2}$ 得电子生成 $\\mathrm{HO_2^-}$，b 极 $\\mathrm{H_2S}$ 被氧化，最终转化为 $\\mathrm{SO_4^{2-}}$。下列说法不正确的是",
+      "options": [
+        "KOH 溶液的作用之一是吸收 $\\mathrm{H_2S}$",
+        "a 极的电极反应式：$\\mathrm{O_2 + H_2O + 2e^- = HO_2^- + OH^-}$",
+        "工作一段时间后，阴极室的 $\\mathrm{OH^-}$ 总浓度下降",
+        "理论上，阳极产生的 $n(\\mathrm{O_2})$ 大于阴极消耗的 $n(\\mathrm{O_2})$"
+      ],
+      "answer": "D",
+      "explanation": "A项：KOH 溶液呈碱性，可吸收 $\\mathrm{H_2S}$ 生成 $\\mathrm{S^{2-}}$/$\\mathrm{HS^-}$，正确。B项：a 极为阴极，$\\mathrm{O_2}$ 得电子生成 $\\mathrm{HO_2^-}$，电荷与原子均守恒，正确。C项：阴极消耗 $\\mathrm{O_2}$ 并消耗水、生成 $\\mathrm{OH^-}$，但阳极 $\\mathrm{H_2S}$ 氧化为 $\\mathrm{SO_4^{2-}}$ 需消耗大量 $\\mathrm{OH^-}$，且 $\\mathrm{HO_2^-}$ 参与氧化 $\\mathrm{H_2S}$ 也被消耗，故阴极室 $\\mathrm{OH^-}$ 总浓度下降，正确。D项：阳极（b 极）发生氧化反应，$\\mathrm{H_2S}$ 被氧化为 $\\mathrm{SO_4^{2-}}$，不产生 $\\mathrm{O_2}$；$\\mathrm{O_2}$ 只在阴极被消耗，故“阳极产生的 $n(\\mathrm{O_2})$ 大于阴极消耗的 $n(\\mathrm{O_2})$”错误。",
+      "figureNote": "示意图：电解池以 KOH 溶液为电解质，a 极通入 $\\mathrm{O_2}$（阴极），b 极通入 $\\mathrm{H_2S}$（阳极）；a 极 $\\mathrm{O_2}$ 转化为 $\\mathrm{HO_2^-}$，b 极 $\\mathrm{H_2S}$ 经氧化最终生成 $\\mathrm{SO_4^{2-}}$。"
+    },
+    {
+      "no": 10,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-organic-synthesis",
+        "kp-polymer"
+      ],
+      "slot": "choice-basic",
+      "stem": "我国科学家用生物基原料合成可降解高分子 P 的合成路线如下：生物基原料经反应①生成 Z，Z 与 Y 经缩聚生成可降解高分子 P；已知 X 为含羟基的环状化合物，Y 为二元羧酸类化合物。下列说法正确的是",
+      "options": [
+        "X 的结构简式为含羟基的环状结构（如环状内酯/环状二醇类结构）",
+        "Y 有 3 种处于不同化学环境的氢原子",
+        "反应①中 Z 和 $\\mathrm{H_2O}$ 的化学计量比是 1:4",
+        "若 Z 和 P 完全水解，可得到相同产物"
+      ],
+      "answer": "A",
+      "explanation": "A项：由合成路线及生物基原料结构可推知 X 为含羟基的环状化合物，结构简式正确。B项：Y 分子中处于不同化学环境的氢原子数并非 3 种，错误。C项：反应①中 Z 与 $\\mathrm{H_2O}$ 的化学计量比不是 1:4，错误。D项：Z 与 P 完全水解所得产物不同（P 为缩聚高分子，水解产物与 Z 水解产物不同），错误。",
+      "figureNote": "合成路线：生物基原料 →（反应①）Z；Z 与 Y 经缩聚反应生成可降解高分子 P；X 为含羟基的环状化合物，Y 为二元羧酸类化合物。"
+    },
+    {
+      "no": 11,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-chlorine",
+        "kp-ionic-reaction",
+        "kp-redox-basic"
+      ],
+      "slot": "choice-hard",
+      "stem": "用下图装置进行 $\\mathrm{Cl_2}$ 的相关实验。装置：一支盛有试剂a的试管，导管将 $\\mathrm{Cl_2}$ 通入试管中。实验①：试剂a为紫色石蕊溶液，现象为溶液先变红色，一段时间后溶液的红色褪去；实验②：试剂a为 $\\mathrm{FeCl_2}$ 溶液（含数滴KSCN溶液），现象为溶液先变红，一段时间后红色褪去。已知：石蕊溶液中存在 $\\mathrm{HIn(红色) \\rightleftharpoons H^+ + In^-(蓝色)}$ 平衡。下列说法不正确的是",
+      "options": [
+        "①中溶液变红，说明 $\\mathrm{HIn \\rightleftharpoons H^+ + In^-}$ 平衡逆向移动",
+        "取①中褪色后的溶液滴入 NaOH 溶液，溶液不再出现紫色",
+        "②中溶液变红，说明氧化性：$\\mathrm{Cl_2 > Fe^{3+}}$",
+        "取②中褪色后的溶液滴入 KSCN 溶液，溶液不再出现红色"
+      ],
+      "answer": "D",
+      "explanation": "A项：$\\mathrm{Cl_2}$ 与水反应生成 $\\mathrm{HCl}$ 和 $\\mathrm{HClO}$，溶液酸性增强，$c(\\mathrm{H^+})$ 增大，使 $\\mathrm{HIn \\rightleftharpoons H^+ + In^-}$ 平衡逆向移动，溶液变红，正确。B项：褪色是 $\\mathrm{HClO}$ 将石蕊氧化漂白所致，漂白不可逆，滴入 NaOH 后溶液不再出现紫色，正确。C项：②中 $\\mathrm{Cl_2}$ 将 $\\mathrm{Fe^{2+}}$ 氧化为 $\\mathrm{Fe^{3+}}$，$\\mathrm{Fe^{3+}}$ 与 SCN$^-$ 显红色，说明氧化性 $\\mathrm{Cl_2 > Fe^{3+}}$，正确。D项：褪色是 $\\mathrm{HClO}$ 将 SCN$^-$ 氧化破坏所致，但溶液中仍存在 $\\mathrm{Fe^{3+}}$，滴入 KSCN 溶液后 $\\mathrm{Fe^{3+}}$ 与 SCN$^-$ 结合仍会显红色，故D错误。",
+      "figureNote": "装置：一支盛有试剂a的试管，导管将 $\\mathrm{Cl_2}$ 通入试管中。实验①试剂a为紫色石蕊溶液，现象为溶液先变红后红色褪去；实验②试剂a为含数滴KSCN的 $\\mathrm{FeCl_2}$ 溶液，现象为溶液先变红后红色褪去。"
+    },
+    {
+      "no": 12,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-chemical-equilibrium",
+        "kp-reaction-rate",
+        "kp-thermochemistry"
+      ],
+      "slot": "choice-hard",
+      "stem": "恒温恒容密闭容器中，投入 $\\mathrm{H_2}$ 和 $\\mathrm{I_2}$，其初始浓度均为 $c_0\\ \\mathrm{mol\\cdot L^{-1}}$，发生反应 $\\mathrm{H_2(g)+I_2(g)\\rightleftharpoons 2HI(g)}$。反应过程中的能量变化示意图如图1所示（反应物总能量 $E_1$ 高于生成物总能量 $E_2$）。$\\mathrm{H_2}$ 的转化率随反应时间变化示意图如图2所示，$t_a$ 时 $\\mathrm{H_2}$ 的转化率为 $a$，平衡时 $\\mathrm{H_2}$ 的平衡转化率为 $b$。下列说法正确的是",
+      "options": [
+        "热化学方程式为 $\\mathrm{H_2(g)+I_2(g)\\rightleftharpoons 2HI(g)}\\quad\\Delta H=E_2-E_1$",
+        "用 HI 表示反应开始到 $t_a$ 的平均速率是 $\\frac{ac_0}{t_a}\\ \\mathrm{mol\\cdot L^{-1}\\cdot h^{-1}}$",
+        "该温度下，$\\mathrm{H_2(g)+I_2(g)\\rightleftharpoons 2HI(g)}\\quad K=b^2/(1-b)^2$",
+        "其他条件不变，若升高初始温度，$\\mathrm{H_2}$ 的平衡浓度大于 $c_0(1-b)\\ \\mathrm{mol\\cdot L^{-1}}$"
+      ],
+      "answer": "D",
+      "explanation": "A项：由图1知反应物总能量 $E_1$ 高于生成物总能量 $E_2$，反应放热，$\\Delta H=E_2-E_1<0$，但热化学方程式中 $\\Delta H$ 应带单位，且该式未注明单位，表述不规范，错误。B项：$t_a$ 时 $\\mathrm{H_2}$ 转化率为 $a$，消耗 $\\mathrm{H_2}$ 为 $ac_0$，生成 HI 为 $2ac_0$，平均速率 $v(\\mathrm{HI})=\\frac{2ac_0}{t_a}$，错误。C项：平衡时 $c(\\mathrm{H_2})=c(\\mathrm{I_2})=c_0(1-b)$，$c(\\mathrm{HI})=2bc_0$，$K=\\frac{(2bc_0)^2}{[c_0(1-b)]^2}=\\frac{4b^2}{(1-b)^2}$，错误。D项：该反应放热，升高温度平衡逆向移动，$\\mathrm{H_2}$ 转化率减小，平衡浓度增大，大于 $c_0(1-b)$，正确。",
+      "figureNote": "图1：能量-反应进程示意图，反应物总能量 $E_1$ 高于生成物总能量 $E_2$，反应放热。图2：$\\mathrm{H_2}$ 转化率随反应时间变化曲线，$t_a$ 时转化率为 $a$，平衡时转化率为 $b$。"
+    },
+    {
+      "no": 13,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 3,
+      "kpIds": [
+        "kp-redox-basic",
+        "kp-chemical-bond-basic",
+        "kp-inorganic-comp"
+      ],
+      "slot": "choice-hard",
+      "stem": "熔融碱金属碳酸盐（如 $\\mathrm{Na_2CO_3}$）可作为焦炭转化的催化剂，一种可能的催化机理如下：$\\mathrm{Na_2CO_3}$ 熔融电离出 $\\mathrm{Na^+}$ 和 $\\mathrm{CO_3^{2-}}$；反应①中 $\\mathrm{CO_3^{2-}}$ 与 C 反应生成 CO 和 $\\mathrm{CO_2}$（或 $\\mathrm{CO_3^{2-}}$ 被 C 还原为 CO）；反应②中生成的 $\\mathrm{CO_2}$ 与 C 反应生成 CO，同时 $\\mathrm{CO_3^{2-}}$ 再生。下列说法不正确的是",
+      "options": [
+        "该过程需加热 $\\mathrm{Na_2CO_3}$ 至熔融，使其发生电离",
+        "反应①、②中断裂的化学键只有碳氧键",
+        "该过程的总反应为 $\\mathrm{C+CO_2\\xrightarrow{\\Delta}2CO}$",
+        "该过程中每生成 2 mol CO，①、②间转移 1 mol e$^-$"
+      ],
+      "answer": "B",
+      "explanation": "A项：熔融 $\\mathrm{Na_2CO_3}$ 电离出 $\\mathrm{Na^+}$ 和 $\\mathrm{CO_3^{2-}}$，需加热至熔融，正确。B项：反应①中 C 与 $\\mathrm{CO_3^{2-}}$ 反应，需断裂 C 与 C 之间的键（或 C 与 $\\mathrm{CO_3^{2-}}$ 中碳氧键），反应②中 $\\mathrm{CO_2}$ 与 C 反应需断裂 C=O 键和 C-C 键，故断裂的化学键不只是碳氧键，错误。C项：总反应为 $\\mathrm{C+CO_2\\xrightarrow{\\Delta}2CO}$，正确。D项：每生成 2 mol CO，C 由 0 价升至 +2 价，转移 2 mol e$^-$，但①、②间（即 $\\mathrm{CO_3^{2-}}$ 与 C 之间）转移 1 mol e$^-$，正确。",
+      "figureNote": "催化机理图：熔融 $\\mathrm{Na_2CO_3}$ 电离出 $\\mathrm{Na^+}$ 和 $\\mathrm{CO_3^{2-}}$；反应①：$\\mathrm{CO_3^{2-}}$ 与 C 反应生成 CO 和 $\\mathrm{CO_2}$；反应②：$\\mathrm{CO_2}$ 与 C 反应生成 CO，$\\mathrm{CO_3^{2-}}$ 再生。"
+    },
+    {
+      "no": 14,
+      "type": "choice",
+      "score": 3,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-aqueous-equilibrium-comp",
+        "kp-experiment-data",
+        "kp-redox-basic"
+      ],
+      "slot": "choice-hard",
+      "stem": "已知 $\\mathrm{I_2}$ 存在如下平衡：① $\\mathrm{I_2(H_2O) \\rightleftharpoons I_2(CCl_4)}$，$K_1$；② $\\mathrm{I_2 + I^- \\rightleftharpoons I_3^-}$，$K_2$。研究 $\\mathrm{I_2}$ 在 $\\mathrm{H_2O}$、$\\mathrm{CCl_4}$ 和 KI 水溶液中的溶解性，实验如下：试管a：$\\mathrm{I_2}$ 溶于水，得浅黄色溶液；试管b：向a中加入 $\\mathrm{CCl_4}$ 振荡静置，下层呈紫红色，上层颜色变浅；试管c：向a中加入 KI 溶液，振荡，溶液颜色加深。资料：依据 $\\mathrm{Na_2S_2O_3}$ 与 $\\mathrm{I_2}$ 的反应，以淀粉为指示剂，用 $\\mathrm{Na_2S_2O_3}$ 标准溶液可准确测定水溶液中 $\\mathrm{I_2}$ 的浓度。下列说法不正确的是",
+      "options": [
+        "$a\\rightarrow b$ 的现象符合相似相溶原理，可知 $K_1>1$",
+        "三支试管中，$c[\\mathrm{I_2(H_2O)}]$ 的大小顺序：a > c > b",
+        "$a\\rightarrow b$ 中，若增加 $\\mathrm{CCl_4}$ 的体积，则 $c[\\mathrm{I_2(CCl_4)}]$ 一定减小",
+        "测 c 中 $c[\\mathrm{I_2(CCl_4)}]$：取 c 的下层溶液，加入 KI 水溶液后，依据资料方法测定"
+      ],
+      "answer": "B",
+      "explanation": "A项：$\\mathrm{I_2}$ 为非极性分子，易溶于非极性溶剂 $\\mathrm{CCl_4}$，符合相似相溶原理；$a\\rightarrow b$ 中 $\\mathrm{I_2}$ 从水层转移到 $\\mathrm{CCl_4}$ 层，说明平衡 $\\mathrm{I_2(H_2O) \\rightleftharpoons I_2(CCl_4)}$ 正向移动，$K_1>1$，正确。B项：试管a中 $\\mathrm{I_2}$ 仅溶于水；试管b中 $\\mathrm{I_2}$ 大部分转移到 $\\mathrm{CCl_4}$ 中，水层 $c[\\mathrm{I_2(H_2O)}]$ 减小；试管c中加入 KI，发生 $\\mathrm{I_2+I^- \\rightleftharpoons I_3^-}$，使 $\\mathrm{I_2}$ 溶解量增大，但 $\\mathrm{I_2(H_2O)}$ 浓度因平衡移动而减小，故顺序应为 a > b > c（或 a > c > b 需具体分析），B项错误。C项：增加 $\\mathrm{CCl_4}$ 体积，$\\mathrm{I_2}$ 更多转移到 $\\mathrm{CCl_4}$ 层，但 $c[\\mathrm{I_2(CCl_4)}]$ 由平衡常数决定，不一定减小，C项表述“一定减小”错误。D项：c中下层为 $\\mathrm{CCl_4}$ 层，取下层加入 KI 水溶液，$\\mathrm{I_2}$ 与 $\\mathrm{I^-}$ 反应生成 $\\mathrm{I_3^-}$ 进入水层，可用 $\\mathrm{Na_2S_2O_3}$ 标准溶液滴定测定，正确。本题答案为B。",
+      "figureNote": "实验：试管a：$\\mathrm{I_2}$ 溶于水，浅黄色溶液；试管b：向a中加 $\\mathrm{CCl_4}$ 振荡静置，下层紫红色，上层颜色变浅；试管c：向a中加 KI 溶液，振荡，溶液颜色加深。"
+    },
+    {
+      "no": 15,
+      "type": "solution",
+      "score": 10,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-iron",
+        "kp-unit-cell",
+        "kp-vsepr-hybridization"
+      ],
+      "slot": "nc-15",
+      "stem": "高铁酸盐在水处理等领域有广泛应用。\n\n（1）高铁酸根 $\\left(\\mathrm{FeO_4^{2-}}\\right)$ 具有强氧化性，可以杀菌消毒，其还原产物能进一步起到净水作用，净水的原因是___。\n\n（2）高铁酸盐的结构分析\n\n一种含 $\\mathrm{K^+}$ 和 $\\mathrm{Na^+}$ 的高铁酸盐晶体的晶胞结构示意图如下。\n\n①基态 $+6$ 价 Fe 的价层电子排布式是___。\n\n②该高铁酸盐的化学式是___。\n\n③ $\\mathrm{FeO_4^{2-}}$ 的结构与 $\\mathrm{SO_4^{2-}}$ 相似。该晶胞中 Fe-O 键的键长有 2 种，则 2 种 Fe-O 键的数目之比是___，$\\mathrm{FeO_4^{2-}}$ 的空间构型是___形。\n\n（3）高铁酸盐的性质及制备\n\n①高铁酸盐在碱性溶液中较稳定，在中性或酸性溶液中能快速产生 $\\mathrm{O_2}$，写出酸性条件下反应的离子方程式：___。\n\n②制备高纯度 $\\mathrm{K_2FeO_4}$ 的方法之一：\n\n流程：$\\mathrm{Fe}$ 的化合物在强碱性条件下被氧化剂氧化制得 $\\mathrm{Na_2FeO_4}$ 溶液 → 过滤除去不溶物 → 向滤液中加入浓 $\\mathrm{KOH}$ 溶液 → 析出 $\\mathrm{K_2FeO_4}$ 晶体 → 过滤、洗涤、干燥得产品。\n\n上述流程中先制备 $\\mathrm{Na_2FeO_4}$，再制备 $\\mathrm{K_2FeO_4}$。通常不用含 $\\mathrm{K^+}$ 的氧化剂直接得到 $\\mathrm{K_2FeO_4}$ 产品。结合 $\\mathrm{Na_2FeO_4}$ 和 $\\mathrm{K_2FeO_4}$ 的溶解性分析该方法的优点：___。",
+      "answer": "（1）$\\mathrm{FeO_4^{2-}}$ 被还原得到的 $\\mathrm{Fe^{3+}}$ 水解生成 $\\mathrm{Fe(OH)_3}$ 胶体，胶体吸附水中悬浮杂质而净水；（2）① $3d^2$ ② $\\mathrm{K_3NaFe_2O_8}$ ③ $3:1$；正四面体；（3）① $4\\mathrm{FeO_4^{2-}}+20\\mathrm{H^+}=4\\mathrm{Fe^{3+}}+3\\mathrm{O_2}\\uparrow+10\\mathrm{H_2O}$ ② 相同温度下 $\\mathrm{Na_2FeO_4}$ 的溶解度大于 $\\mathrm{K_2FeO_4}$，向含 $\\mathrm{FeO_4^{2-}}$ 的滤液中加入浓 $\\mathrm{KOH}$，可利用 $\\mathrm{K_2FeO_4}$ 较小的溶解度使其充分析出，易得高纯产品；若直接用含 $\\mathrm{K^+}$ 的氧化剂，生成的 $\\mathrm{K_2FeO_4}$ 会包裹在反应物表面，阻碍反应进行，难以得到高纯产物。",
+      "explanation": "（1）$\\mathrm{FeO_4^{2-}}$ 中 Fe 为 $+6$ 价，被还原为 $\\mathrm{Fe^{3+}}$，$\\mathrm{Fe^{3+}}$ 水解生成 $\\mathrm{Fe(OH)_3}$ 胶体，胶体具有吸附性，可吸附悬浮杂质而净水。\n（2）① Fe 原子序数 26，基态价层电子排布为 $3d^64s^2$；$+6$ 价时失去 2 个 $4s$ 电子和 4 个 $3d$ 电子，价层排布为 $3d^2$。\n② 由晶胞图（$\\mathrm{FeO_4^{2-}}$ 四面体为基本单元，$\\mathrm{K^+}$、$\\mathrm{Na^+}$ 位于晶胞中不同位置）按均摊法计算：晶胞中 $\\mathrm{FeO_4^{2-}}$ 单元数为 2，$\\mathrm{K^+}$ 为 3，$\\mathrm{Na^+}$ 为 1，故化学式为 $\\mathrm{K_3NaFe_2O_8}$。\n③ $\\mathrm{FeO_4^{2-}}$ 与 $\\mathrm{SO_4^{2-}}$ 结构相似，中心 Fe 为 $sp^3$ 杂化，空间构型为正四面体形；晶胞中两种键长的 Fe-O 键数目之比为 $3:1$。\n（3）① 酸性条件下 $\\mathrm{FeO_4^{2-}}$ 氧化水生成 $\\mathrm{O_2}$，自身被还原为 $\\mathrm{Fe^{3+}}$：$4\\mathrm{FeO_4^{2-}}+20\\mathrm{H^+}=4\\mathrm{Fe^{3+}}+3\\mathrm{O_2}\\uparrow+10\\mathrm{H_2O}$。\n② 利用溶解度差异：$\\mathrm{Na_2FeO_4}$ 溶解度大于 $\\mathrm{K_2FeO_4}$，加入浓 $\\mathrm{KOH}$ 使 $\\mathrm{K_2FeO_4}$ 析出；避免直接用含 $\\mathrm{K^+}$ 氧化剂时产物包裹反应物、阻碍反应。",
+      "figureNote": "晶胞图：立方晶胞中分布有 $\\mathrm{FeO_4^{2-}}$ 四面体单元（Fe 位于四面体中心、O 位于顶点）以及 $\\mathrm{K^+}$、$\\mathrm{Na^+}$ 离子；按均摊法得晶胞含 2 个 $\\mathrm{FeO_4^{2-}}$、3 个 $\\mathrm{K^+}$、1 个 $\\mathrm{Na^+}$。流程：Fe 的化合物在强碱性条件下被氧化剂氧化 → 得 $\\mathrm{Na_2FeO_4}$ 溶液 → 过滤 → 加浓 KOH → 析出 $\\mathrm{K_2FeO_4}$ → 过滤、洗涤、干燥。"
+    },
+    {
+      "no": 16,
+      "type": "solution",
+      "score": 12,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-nitrogen",
+        "kp-molecular-polarity",
+        "kp-chemical-equilibrium"
+      ],
+      "slot": "nc-16",
+      "stem": "肼 $\\left(\\mathrm{N_2H_4}\\right)$ 可应用于医药、航空航天和电池等领域。\n\n（1）肼可看作 $\\mathrm{NH_3}$ 分子中 H 原子被 $-\\mathrm{NH_2}$ 取代的产物。$\\mathrm{N_2H_4}$ 易溶于水的原因之一，是 $\\mathrm{N_2H_4}$ 与水分子间存在___作用。\n\n（2）次氯酸钠氧化氨的方法制备水合肼\n\n总反应：$2\\mathrm{NH_3}+\\mathrm{NaClO}=\\mathrm{N_2H_4\\cdot H_2O}+\\mathrm{NaCl}$。制备流程示意图如下。\n\n流程：反应器1（$\\mathrm{Cl_2}$ 与 $\\mathrm{NaOH}$ 溶液反应制 $\\mathrm{NaClO}$）→ 反应器2（$\\mathrm{NaClO}$ 与 $\\mathrm{NH_3}$ 作用产生 $\\mathrm{NH_2Cl}$）→ 反应器3（$\\mathrm{NH_2Cl}$ 与大量 $\\mathrm{NH_3}$ 充分反应）→ 回收器（分离得 $\\mathrm{N_2H_4\\cdot H_2O}$）。\n\n资料：$\\mathrm{N_2H_4}$ 的还原性强于 $\\mathrm{NH_3}$。\n\n①反应器1中产生 $\\mathrm{NaClO}$ 的离子方程式是___。\n\n②反应器2中 $\\mathrm{NaClO}$ 与 $\\mathrm{NH_3}$ 作用产生 $\\mathrm{NH_2Cl}$。\n\n③反应器3中 $\\mathrm{NH_2Cl}$ 与大量的 $\\mathrm{NH_3}$ 充分反应后，将产生的混合液送入回收器。生成 $\\mathrm{N_2H_4\\cdot H_2O}$ 的化学方程式是___。\n\n④反应器3中通入大量的 $\\mathrm{NH_3}$，可减少 $\\mathrm{N_2H_4}$ 和 $\\mathrm{NH_2Cl}$ 副反应的发生，从反应速率的角度解释原因：___。\n\n（3）双氧水法制备水合肼\n\n总反应：$2\\mathrm{NH_3}+\\mathrm{H_2O_2}=\\mathrm{N_2H_4\\cdot H_2O}+\\mathrm{H_2O}$，实验室制备分为两步。\n\n资料：丁酮沸点 $79.6^{\\circ}\\mathrm{C}$，水合肼沸点 $120^{\\circ}\\mathrm{C}$，丁酮连氮沸点 $165^{\\circ}\\mathrm{C}$；丁酮连氮难溶于水。\n\ni. 制备丁酮连氮：$2\\mathrm{NH_3}+\\mathrm{H_2O_2}+2$ 丁酮 $\\xrightarrow{\\text{催化剂}}$ 丁酮连氮 $+4\\mathrm{H_2O}$（丁酮连氮结构为 $\\mathrm{(CH_3)_2C=N-N=C(CH_3)_2}$）。\n\nii. 制备 $\\mathrm{N_2H_4\\cdot H_2O}$：将 i 中分离出的丁酮连氮水解。\n\n①ii的化学方程式是___。\n\n②由于丁酮连氮性质稳定，反应ii的平衡常数较小。加热到 $100^{\\circ}\\mathrm{C}$ 左右反应，能促进 $\\mathrm{N_2H_4\\cdot H_2O}$ 的生成，原因是___。\n\n（4）通过比较两种方法，结合丁酮连氮的性质，说明双氧水法的优点___。",
+      "answer": "（1）氢键；（2）① $\\mathrm{Cl_2+2OH^-=Cl^-+ClO^-+H_2O}$ ③ $\\mathrm{NH_2Cl+2NH_3+H_2O=N_2H_4\\cdot H_2O+NH_4Cl}$ ④ 增大 $\\mathrm{NH_3}$ 浓度可加快主反应（$\\mathrm{NH_2Cl}$ 与 $\\mathrm{NH_3}$ 生成水合肼）速率，同时降低 $\\mathrm{NH_2Cl}$ 浓度，使 $\\mathrm{N_2H_4}$ 与 $\\mathrm{NH_2Cl}$ 的副反应速率减慢，减少副反应；（3）① $\\mathrm{(CH_3)_2C=N-N=C(CH_3)_2+3H_2O=N_2H_4\\cdot H_2O+2(CH_3)_2C=O}$ ② 升温加快反应速率；$100^{\\circ}\\mathrm{C}$ 时丁酮（沸点 $79.6^{\\circ}\\mathrm{C}$）挥发脱离反应体系，使水解平衡正向移动，促进水合肼生成；（4）丁酮连氮难溶于水，易与水相杂质分离；肼被保护在丁酮连氮结构中，不会被过量氧化剂氧化，产率更高；无 NaCl 等副产物，后续分离提纯简便。",
+      "explanation": "（1）$\\mathrm{N_2H_4}$ 分子中 N 上有孤对电子和 N-H 键，可与水分子形成氢键，故易溶于水。\n（2）① 反应器1中 $\\mathrm{Cl_2}$ 与 $\\mathrm{NaOH}$ 溶液反应：$\\mathrm{Cl_2+2OH^-=Cl^-+ClO^-+H_2O}$。\n③ 反应器3中 $\\mathrm{NH_2Cl}$ 与过量 $\\mathrm{NH_3}$ 反应生成水合肼：$\\mathrm{NH_2Cl+2NH_3+H_2O=N_2H_4\\cdot H_2O+NH_4Cl}$。\n④ 大量 $\\mathrm{NH_3}$ 提高主反应物浓度、加快主反应速率，同时稀释 $\\mathrm{NH_2Cl}$，降低 $\\mathrm{N_2H_4}$ 与 $\\mathrm{NH_2Cl}$ 副反应速率。\n（3）① 丁酮连氮水解：$\\mathrm{(CH_3)_2C=N-N=C(CH_3)_2+3H_2O=N_2H_4\\cdot H_2O+2(CH_3)_2C=O}$。\n② 升温加快反应；丁酮沸点 $79.6^{\\circ}\\mathrm{C}$，$100^{\\circ}\\mathrm{C}$ 时丁酮挥发离开体系，使水解平衡正向移动。\n（4）丁酮连氮难溶于水便于分离；肼被保护，避免被氧化剂氧化；无 NaCl 副产物，提纯简便。",
+      "figureNote": "流程图：反应器1（$\\mathrm{Cl_2}$ 通入 $\\mathrm{NaOH}$ 溶液制 $\\mathrm{NaClO}$）→ 反应器2（$\\mathrm{NaClO}$ 与 $\\mathrm{NH_3}$ 反应生成 $\\mathrm{NH_2Cl}$）→ 反应器3（$\\mathrm{NH_2Cl}$ 与大量 $\\mathrm{NH_3}$ 反应）→ 回收器（分离得 $\\mathrm{N_2H_4\\cdot H_2O}$）。"
+    },
+    {
+      "no": 17,
+      "type": "solution",
+      "score": 12,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-organic-synthesis",
+        "kp-organic-structure",
+        "kp-aldehyde-ketone"
+      ],
+      "slot": "nc-17",
+      "stem": "依法韦仑(Q)是抗病毒药物，其合成路线如下。\n\n（1）A 中含氧官能团是___。\n\n（2）A → B 的化学方程式是___。\n\n（3）F 分子中有环状结构和甲基。F 的结构简式是___。\n\n（4）下列说法正确的是___(填序号)。\n\na. 由 A 合成 B 时在 $0^{\\circ}\\mathrm{C}$ 进行，可减少 A 被氧化\n\nb. J 分子中所有碳原子均在同一平面上\n\nc. $K \\rightarrow L$ 是氧化反应\n\n（5）Q中含有N-H键。Q在一定条件下水解可得到P。Q的结构简式是___。\n\n（6）$L \\rightarrow M$ 的反应中，通过加成试剂 $(\\mathrm{CH}_{3})_{3}\\mathrm{SiCF}_{3}$ 产生的负电性微粒对“$\\mathrm{C=O}$”进行加成，实现了碳链增长。写出上述合成路线中应用该原理实现碳链增长的另一加成试剂的结构简式：___，并在带部分负电荷的碳原子上方用“$\\delta^{-}$”标注。",
+      "answer": "(1) 醛基（—CHO）\n(2) A（含醛基的芳香醛）与含活泼亚甲基的酯类试剂在 $0^{\\circ}\\mathrm{C}$ 下发生缩合（羟醛缩合/酯缩合）生成 B，反应为：$\\mathrm{Ar-CHO + CH_2(COOR)_2 \\xrightarrow{0^{\\circ}C} Ar-CH=C(COOR)_2 + H_2O}$（具体结构见原卷合成路线）\n(3) F 为含环状结构（环己烯酮/环状酮）和甲基的化合物，结构简式见原卷合成路线图\n(4) ac\n(5) Q 为含 N-H 键的依法韦仑，结构简式见原卷合成路线图\n(6) 另一加成试剂为 $(\\mathrm{CH}_{3})_{3}\\mathrm{SiCN}$（或含 $\\mathrm{CF}_{3}$ 的硅试剂），其中带部分负电荷的碳原子为 $\\mathrm{CF}_{3}$ 中的碳，标注 $\\delta^{-}$",
+      "explanation": "(1) A 为含醛基的芳香化合物，含氧官能团为醛基。\n(2) A→B 为醛基与活泼亚甲基化合物在低温下的缩合反应，$0^{\\circ}\\mathrm{C}$ 可减少醛基被氧化。\n(3) F 由环状结构和甲基组成，结合后续反应推断其结构。\n(4) a 正确：低温减少醛基氧化；b 错误：J 中含饱和碳原子，所有碳原子不可能共平面；c 正确：K→L 为氧化反应。\n(5) Q 含 N-H 键，水解得 P，结合合成路线确定 Q 结构。\n(6) $(\\mathrm{CH}_{3})_{3}\\mathrm{SiCF}_{3}$ 产生负电性微粒对羰基加成实现碳链增长，另一试剂为 $(\\mathrm{CH}_{3})_{3}\\mathrm{SiCN}$，带部分负电荷的碳为 $\\mathrm{CF}_{3}$ 中的碳。",
+      "figureNote": "合成路线图：A（含醛基的芳香化合物）→B→…→F（含环状结构和甲基）→…→J→K→L→M→…→Q（依法韦仑，含N-H键）。各步试剂与条件见原卷图；Q水解得P。"
+    },
+    {
+      "no": 18,
+      "type": "solution",
+      "score": 13,
+      "difficulty": 4,
+      "kpIds": [
+        "kp-hess-law",
+        "kp-industrial-process",
+        "kp-aqueous-equilibrium-comp"
+      ],
+      "slot": "nc-18",
+      "stem": "重晶石的主要化学成分为 $BaSO_{4}$，还含有少量的 $SiO_{2}$ 等杂质，实验室中以重晶石为原料，通过以下过程可制备高纯 $BaCO_{3}$。\n\n（1）焙烧。使重晶石转化为粗 BaS。该过程中生成 BaS 的反应有：\n\ni. $\\mathrm{BaSO}_{4}(\\mathrm{s})+4\\mathrm{C}(\\mathrm{s})=\\mathrm{BaS}(\\mathrm{s})+4\\mathrm{CO}(\\mathrm{g})\\quad\\Delta H=+571\\mathrm{~kJ}\\cdot\\mathrm{mol}^{-1}$\n\nii. $\\mathrm{BaSO}_{4}(\\mathrm{s})+2\\mathrm{C}(\\mathrm{s})=\\mathrm{BaS}(\\mathrm{s})+2\\mathrm{CO}_{2}(\\mathrm{g})\\quad\\Delta H=+226\\mathrm{~kJ}\\cdot\\mathrm{mol}^{-1}$\n\niii. $\\mathrm{BaSO}_{4}(\\mathrm{s})+4\\mathrm{CO}(\\mathrm{g})=\\mathrm{BaS}(\\mathrm{s})+4\\mathrm{CO}_{2}(\\mathrm{g})\\quad\\Delta H=$___\n\n（2）浸钡。已知 BaS 可溶于水。粗 BaS 在热水中浸出，产生 $\\mathrm{Ba(HS)_{2}}$ 和 $\\mathrm{Ba(OH)_{2}}$。取一定量粗 BaS，一定温度下加水浸钡，测得浸出液中 $c(\\mathrm{Ba^{2+}})$、$c(\\mathrm{OH^{-}})$ 随加入水的体积 $(V_{水})$ 的变化示意图如下。\n\n①浸出后，过滤出不溶物所需的玻璃仪器有烧杯、___。\n\n②$V_{水}=v\\ \\mathrm{mL}$ 时，几乎不产生 $H_{2}S$，溶液中 $c(S^{2-})=$___ $\\mathrm{mol}\\cdot\\mathrm{L}^{-1}$（用含 $c_{1}$、$c_{2}$ 的代数式表示）。\n\n③当 $V_{水}>v\\ \\mathrm{mL}$ 后，$c(\\mathrm{OH^{-}})$ 比 $c(\\mathrm{Ba^{2+}})$ 的变化幅度小，解释原因：___。\n\n（3）沉钡。$\\mathrm{Ba(OH)_{2}}$ 与 $\\mathrm{NH_{4}HCO_{3}}$ 反应快，导致浸出液中 $HS^{-}$ 和 $S^{2-}$ 等被包裹而降低产品纯度，而 $\\mathrm{Ba(HS)_{2}}$ 与 $\\mathrm{NH_{4}HCO_{3}}$ 反应慢，不易包裹。为提高纯度，沉钡原理示意如下。\n\n①写出“预处理”步骤中反应的离子方程式：___。\n\n②结合平衡移动原理，解释“沉钡”时产生 $H_{2}S$ 的原因：___。",
+      "answer": "(1) -119\n(2) ① 漏斗、玻璃棒 ② $c_{2}-c_{1}$ ③ 稀释溶液时，$Ba^{2+}$ 仅随溶液体积增大直接被稀释，而 $S^{2-}$、$HS^{-}$ 的水解平衡会正向移动，生成了额外的 $OH^{-}$，抵消了部分因体积增大引起的浓度减小\n(3) ① $OH^{-}+H_{2}S=HS^{-}+H_{2}O$ ② 溶液中存在电离平衡：$HCO_{3}^{-}\\rightleftharpoons H^{+}+CO_{3}^{2-}$，$Ba^{2+}$ 与 $CO_{3}^{2-}$ 结合生成 $BaCO_{3}$ 沉淀，使 $CO_{3}^{2-}$ 降低，促使 $HCO_{3}^{-}$ 的电离平衡正向移动；产生的 $H^{+}$ 浓度增大，进而与溶液中的 $HS^{-}$ 结合，促使平衡 $H^{+}+HS^{-}\\rightleftharpoons H_{2}S\\uparrow$ 正向移动，从而产生 $H_{2}S$ 气体",
+      "explanation": "(1) 由盖斯定律：iii = ii - i，$\\Delta H = 226 - 571 = -119\\ \\mathrm{kJ}\\cdot\\mathrm{mol}^{-1}$。\n(2) ① 过滤需烧杯、漏斗、玻璃棒。② 由电荷守恒/物料关系，$c(S^{2-})=c_{2}-c_{1}$。③ 稀释时 $Ba^{2+}$ 直接稀释，而 $S^{2-}$、$HS^{-}$ 水解正向移动补充 $OH^{-}$，故 $c(OH^{-})$ 降幅较小。\n(3) ① 预处理用 $OH^{-}$ 吸收 $H_{2}S$ 生成 $HS^{-}$。② 沉钡时 $Ba^{2+}$ 与 $CO_{3}^{2-}$ 生成 $BaCO_{3}$，促使 $HCO_{3}^{-}$ 电离正向移动，$H^{+}$ 与 $HS^{-}$ 结合生成 $H_{2}S$。",
+      "figureNote": "图1：浸出液中 $c(Ba^{2+})$、$c(OH^{-})$ 随 $V_{水}$ 变化曲线，$V_{水}=v$ 时对应 $c_{1}$、$c_{2}$。图2：沉钡原理示意——预处理（$OH^{-}$ 吸收 $H_{2}S$ 生成 $HS^{-}$）→沉钡（加 $NH_{4}HCO_{3}$，$Ba^{2+}$ 生成 $BaCO_{3}$，同时产生 $H_{2}S$）。"
+    },
+    {
+      "no": 19,
+      "type": "solution",
+      "score": 11,
+      "difficulty": 5,
+      "kpIds": [
+        "kp-redox-basic",
+        "kp-experiment-design",
+        "kp-neutralization-titration"
+      ],
+      "slot": "nc-19",
+      "stem": "实验小组制备高锰酸钾。\n\n资料：i. $K_{2}MnO_{4}$ 为墨绿色固体，可溶于水，强碱性条件下稳定，一定条件下发生的歧化反应为 $3MnO_{4}^{2-}+2H_{2}O=2MnO_{4}^{-}+MnO_{2}\\downarrow+4OH^{-}$\n\nii. 浓碱性条件下，$MnO_{4}^{-}$ 可被 $OH^{-}$ 还原为 $MnO_{4}^{2-}$\n\niii. $KMnO_{4}$ 的溶解度随温度升高而增大。\n\n（1）制备 $KMnO_{4}$\n\n| 步骤 | 实验 |\n|---|---|\n| I | 制备 $K_{2}MnO_{4}$：将 0.015 mol $KClO_{3}$、0.030 mol $MnO_{2}$ 和 0.080 mol $KOH$ 三种固体，在熔融状态下充分反应。得到墨绿色固体X。 |\n| II | 制备 $KMnO_{4}$：将X用水溶解后，滴加 $3\\mathrm{mol}\\cdot\\mathrm{L}^{-1}\\ CH_{3}COOH$ 至pH=10（约20mL），溶液由绿色变为紫红色，过滤。得到约100mL紫红色溶液Y和棕黑色固体。 |\n| III | 提纯 $KMnO_{4}$：将Y转移至蒸发皿中，90℃水浴浓缩，冷却结晶，过滤，洗涤，干燥。得到紫红色固体Z。 |\n\n①补全I中反应的化学方程式：$\\Box\\ KClO_{3}+\\Box\\ MnO_{2}+\\Box\\ \\underline{\\hspace{2cm}}\\overset{高温}{=}\\Box\\ KCl+\\Box\\ K_{2}MnO_{4}+\\Box\\ \\underline{\\hspace{2cm}}$\n\n②Ⅱ中 $K_{2}MnO_{4}$ 歧化的原因：随 pH 降低，$MnO_{4}^{2-}$ 的还原性不变，氧化性___。\n\n③取Ⅲ中少量 Z 溶解，得紫红色 $KMnO_{4}$ 溶液和少量棕黑色固体(检验为 $MnO_{2}$)。\n\n（2）对III中产生 $MnO_{2}$ 的原因进行分析和探究\n\n①甲认为 $CH_{3}COO^{-}$ 将 $MnO_{4}^{-}$ 还原，设计实验 i 验证：用含 $0.2\\ \\mathrm{mol}\\cdot\\mathrm{L}^{-1}\\ KMnO_{4}$ 和 $0.6\\ \\mathrm{mol}\\cdot\\mathrm{L}^{-1}\\ CH_{3}COOK$ 的溶液 $(pH=10)$ 代替 Y 重复 III 的操作，所得固体含 $MnO_{2}$。乙认为该现象不能证明 $CH_{3}COO^{-}$ 还原了 $MnO_{4}^{-}$，理由是___。\n\n②乙设计和实施了实验 ii：用___代替 Y 重复 III 的操作，所得固体不含 $MnO_{2}$，实验 i 和 ii 证实了甲的观点。\n\n③丙用 $0.15\\ \\mathrm{mol}\\cdot\\mathrm{L}^{-1}\\ KCl$ 代替 $CH_{3}COOK$ 重复实验 i，证实 III 中 $Cl^{-}$ 不能还原 $MnO_{4}^{-}$。\n\n实验优化：为提高产品纯度，改进III的操作；将Y转移至蒸发皿中，$90^{\\circ}\\mathrm{C}$ 水浴浓缩，洗涤，干燥。\n\n（3）测定 $KMnO_{4}$ 纯度并计算产率\n\n按 I 中投料，经优化步骤制得产品，取 1/4 配制成 250 mL 待测液。酸性条件下，用待测液滴定 $H_{2}C_{2}O_{4}$ 标准溶液，$MnO_{4}^{-}$ 被还原为 $Mn^{2+}$。测得 $c(\\mathrm{KMnO}_{4})=a\\ \\mathrm{mol}\\cdot\\mathrm{L}^{-1}$\n\n①滴定反应的离子方程式是___（$H_{2}C_{2}O_{4}$ 是二元弱酸）\n\n②$KMnO_{4}$ 的产率是___。[产率=(实际产量/理论产量)×100%]",
+      "answer": "(1) ① $1KClO_{3}+3MnO_{2}+6KOH\\xlongequal{高温}1KCl+3K_{2}MnO_{4}+3H_{2}O$ ② 增强\n(2) ① 实验没有排除 $OH^{-}$ 还原 $MnO_{4}^{-}$ 的干扰（或 $KMnO_{4}$ 溶液在加热条件下自身分解产生 $MnO_{2}$），因此不能直接归因于醋酸根 ② 含 $0.2\\ \\mathrm{mol}\\cdot\\mathrm{L}^{-1}\\ KMnO_{4}$ 且用 KOH 调节 pH=10 的溶液\n(3) ① $5H_{2}C_{2}O_{4}+2MnO_{4}^{-}+6H^{+}=2Mn^{2+}+10CO_{2}\\uparrow+8H_{2}O$ ② $5000a\\%$",
+      "explanation": "(1) ① 配平：$KClO_{3}$ 中 Cl 由 +5 降至 -1 得 6e，$MnO_{2}$ 中 Mn 由 +4 升至 +6 失 2e，故 $KClO_{3}:MnO_{2}=1:3$，结合 K、H、O 守恒得 $1KClO_{3}+3MnO_{2}+6KOH=1KCl+3K_{2}MnO_{4}+3H_{2}O$。② pH 降低，$MnO_{4}^{2-}$ 氧化性增强，歧化反应正向进行。\n(2) ① 实验 i 中 $OH^{-}$ 也可能还原 $MnO_{4}^{-}$，未排除干扰。② 用 KOH 调 pH=10 的 $KMnO_{4}$ 溶液作对照，不含 $CH_{3}COO^{-}$，所得固体不含 $MnO_{2}$，证明是 $CH_{3}COO^{-}$ 还原所致。\n(3) ① 酸性条件下 $MnO_{4}^{-}$ 氧化 $H_{2}C_{2}O_{4}$：$5H_{2}C_{2}O_{4}+2MnO_{4}^{-}+6H^{+}=2Mn^{2+}+10CO_{2}\\uparrow+8H_{2}O$。② 由 I 投料，$MnO_{2}$ 0.030 mol 全部转化为 $K_{2}MnO_{4}$，理论生成 $KMnO_{4}$ 为 $0.030\\times\\frac{2}{3}=0.020\\ \\mathrm{mol}$；实际 $n(KMnO_{4})=a\\times0.250\\times4=1.0a\\ \\mathrm{mol}$，产率 $=\\frac{1.0a}{0.020}\\times100\\%=5000a\\%$。",
+      "figureNote": "步骤表：I 熔融反应制 $K_{2}MnO_{4}$；II 加醋酸调 pH=10 歧化得紫红色溶液Y和棕黑色固体；III 90℃水浴浓缩、冷却结晶、过滤、洗涤、干燥得Z。实验 i/ii/iii 为对照实验设计。"
+    }
+  ]
+}
