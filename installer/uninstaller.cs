@@ -7,7 +7,7 @@ using System.Windows.Forms;
 
 [assembly: System.Reflection.AssemblyTitle("百日逆袭 · 高考化学 卸载程序")]
 [assembly: System.Reflection.AssemblyDescription("卸载百日逆袭 · 高考化学")]
-[assembly: System.Reflection.AssemblyCompany("吴兵")]
+[assembly: System.Reflection.AssemblyCompany("乐呵")]
 [assembly: System.Reflection.AssemblyProduct("百日逆袭 · 高考化学")]
 [assembly: System.Reflection.AssemblyVersion("1.2.0.0")]
 [assembly: System.Reflection.AssemblyFileVersion("1.2.0.0")]

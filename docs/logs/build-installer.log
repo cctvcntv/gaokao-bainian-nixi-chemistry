@@ -1,13 +1,13 @@
-[installer] 版本 v1.0.0，构建目录 C:\Users\Administrator\AppData\Local\Temp\gkchem-installer-build-4Hpvz2
+[installer] 版本 v1.0.0，构建目录 C:\Users\Administrator\AppData\Local\Temp\gkchem-installer-build-I2pTxa
 [installer] 准备基线数据库…
 [installer] 安装运行时依赖（express + multer）…
 [installer] 内置 Node 运行时：C:\Users\Administrator\AppData\Local\hermes\node\node.exe
 [installer] 启动器 编译完成
 [installer] 卸载器 编译完成
 [installer] 打包应用载荷…
-[installer] 载荷大小：37.43 MB
+[installer] 载荷大小：37.45 MB
 [installer] 编译安装程序…
 [installer] 安装程序 编译完成
 [installer] 安装包已生成：D:\高考百日逆袭\安装包\高考百日逆袭（化学）安装包.exe
-[installer] 大小：37.45 MB
-[installer] SHA256：d7cb60707d4b203b82b7953f9fa0ea4ed4f9c3014d5df173c1200ec5bd980f43
+[installer] 大小：37.47 MB
+[installer] SHA256：8876c7653e268b4e77b72fc6e513e8bc3eeec3afa49dc724f9ba6d44457192dd

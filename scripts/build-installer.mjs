@@ -170,8 +170,8 @@ const readme = `# 百日逆袭 · 高考化学 v${VERSION} 安装说明
 SHA256：\`${sha256}\`
 
 ## 七、版权与许可
-- Copyright (c) 2026 吴兵 (Wu Bing). All rights reserved. 版权归作者所有，不得用于商业用途。
-- 本项目采用 PolyForm Noncommercial License 1.0.0 非商业许可，完整条款见安装目录下 \`LICENSE\` 文件；商业授权请联系作者吴兵（13520011319、17611186113）。
+- Copyright (c) 2026 乐呵 (Le He). All rights reserved. 版权归作者所有，不得用于商业用途。
+- 本项目采用 PolyForm Noncommercial License 1.0.0 非商业许可，完整条款见安装目录下 \`LICENSE\` 文件；商业授权请联系作者乐呵（13520011319、17611186113）。
 `;
 fs.writeFileSync(path.join(OUT_DIR, '安装说明-化学.md'), readme);
 

@@ -8,7 +8,7 @@ using System.Windows.Forms;
 
 [assembly: AssemblyTitle("百日逆袭 · 高考化学 安装程序")]
 [assembly: AssemblyDescription("百日逆袭 · 高考化学（五地区）安装程序")]
-[assembly: AssemblyCompany("吴兵")]
+[assembly: AssemblyCompany("乐呵")]
 [assembly: AssemblyProduct("百日逆袭 · 高考化学")]
 [assembly: AssemblyVersion("1.2.0.0")]
 [assembly: AssemblyFileVersion("1.2.0.0")]
