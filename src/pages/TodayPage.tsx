@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ResponsiveContainer, BarChart, Bar, XAxis, Tooltip, CartesianGrid } from 'recharts';
-import { ArrowRight, BookOpen, CheckCircle2, Clock3, Flame, RotateCcw, Sparkles, Swords, Target, Trophy, Zap, ChevronRight, CalendarCheck, Plus, Circle, Layers, Flag, Share2, Shield } from 'lucide-react';
+import { ArrowRight, BookOpen, CheckCircle2, Clock3, Flame, RotateCcw, Sparkles, Swords, Target, Timer, Trophy, Zap, ChevronRight, CalendarCheck, Plus, Circle, Layers, Flag, Share2, Shield } from 'lucide-react';
 import { apiGet, apiPut, greeting, todayLabel, pct } from '../api';
 import { useAuth } from '../auth';
 import { Bar as MiniBar, Loading, Ring, Stars, StatusDot, useToast } from '../components/ui';
@@ -78,6 +78,9 @@ export default function TodayPage() {
               </button>
               <button className="btn btn-outline-light" onClick={() => nav('/tutor')}>
                 <Sparkles size={15} /> 问问 AI 助教
+              </button>
+              <button className="btn btn-outline-light" onClick={() => window.dispatchEvent(new CustomEvent('pet:open'))} title="打开番茄时钟与陪学宠物小化">
+                <Timer size={15} /> 番茄钟 · 陪学小化
               </button>
               <button className="btn btn-outline-light" onClick={() => setPosterOpen(true)}>
                 <Share2 size={15} /> 生成今日战报

@@ -71,6 +71,9 @@ async function shot(name) {
   fs.writeFileSync(file, Buffer.from(r.data, 'base64'));
   console.log('saved', name);
 }
+async function evalJs(expression) {
+  return send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
+}
 await send('Page.enable');
 await send('Network.enable');
 await metrics(1440, 900, false);
@@ -98,6 +101,12 @@ const pages = [
   ['/bridge/bridge-chem-symbols', '16-bridge-detail.jpg'],
 ];
 for (const [p, f] of pages) { await navigate(`${BASE}${p}`, 1500); await shot(f); }
+
+// 番茄时钟 + 陪学宠物面板（从首页快捷入口或右下角悬浮宠物打开）
+await navigate(`${BASE}/`, 1500);
+await evalJs("document.querySelector('.pet-fab')?.click()");
+await sleep(900);
+await shot('19-pet.jpg');
 
 // 示意图与移动端
 await metrics(760, 440, false);

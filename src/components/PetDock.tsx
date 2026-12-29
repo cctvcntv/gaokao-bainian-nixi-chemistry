@@ -193,6 +193,13 @@ export default function PetDock() {
     return () => window.removeEventListener('pet:cheer', fn);
   }, []);
 
+  // 首页快捷入口等外部触发：打开番茄钟与陪学宠物面板
+  useEffect(() => {
+    const openFn = () => { setOpen(true); refreshPet(); };
+    window.addEventListener('pet:open', openFn);
+    return () => window.removeEventListener('pet:open', openFn);
+  }, [refreshPet]);
+
   const switchMode = (m: Mode) => {
     if (running && !window.confirm('正在计时中，切换模式会重置本次计时，确定吗？')) return;
     setMode(m); setRunning(false); endRef.current = 0; setRemaining(MODES[m].minutes * 60);
